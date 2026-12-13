@@ -1,0 +1,209 @@
+{
+  "disagreements": {
+    "KACST": [
+      {
+        "csv_lines": [
+          275
+        ],
+        "key": [
+          26.37,
+          49.82,
+          "2015-06.-17",
+          "T"
+        ],
+        "paper_n": 0
+      }
+    ],
+    "Yallop": []
+  },
+  "duplicates": [
+    {
+      "first": {
+        "normalized_sha256": "0e3f15963d2045235700a2e5fc0e2c33fc54230a23e183276cdb59262e947a1c",
+        "page": 271,
+        "pdf_page": 5,
+        "row_on_page": 15,
+        "table": "I"
+      },
+      "reason": "重复印行，保留首行",
+      "repeated": [
+        {
+          "normalized_sha256": "0e3f15963d2045235700a2e5fc0e2c33fc54230a23e183276cdb59262e947a1c",
+          "page": 271,
+          "pdf_page": 5,
+          "row_on_page": 18,
+          "table": "I"
+        }
+      ]
+    },
+    {
+      "first": {
+        "normalized_sha256": "3c093041c1be0e600f7f4070b39aa9b904323a947748ed2c69e5b1633071b71d",
+        "page": 275,
+        "pdf_page": 9,
+        "row_on_page": 40,
+        "table": "I"
+      },
+      "reason": "重复印行，保留首行",
+      "repeated": [
+        {
+          "normalized_sha256": "3c093041c1be0e600f7f4070b39aa9b904323a947748ed2c69e5b1633071b71d",
+          "page": 275,
+          "pdf_page": 9,
+          "row_on_page": 41,
+          "table": "I"
+        }
+      ]
+    },
+    {
+      "first": {
+        "normalized_sha256": "2280f3baec5129617f066e0d4fece47fac9b4338a139d5107cc86e4ef06d1e14",
+        "page": 275,
+        "pdf_page": 9,
+        "row_on_page": 49,
+        "table": "II"
+      },
+      "reason": "重复印行，保留首行",
+      "repeated": [
+        {
+          "normalized_sha256": "2280f3baec5129617f066e0d4fece47fac9b4338a139d5107cc86e4ef06d1e14",
+          "page": 276,
+          "pdf_page": 10,
+          "row_on_page": 1,
+          "table": "II"
+        },
+        {
+          "normalized_sha256": "2280f3baec5129617f066e0d4fece47fac9b4338a139d5107cc86e4ef06d1e14",
+          "page": 276,
+          "pdf_page": 10,
+          "row_on_page": 3,
+          "table": "II"
+        }
+      ]
+    },
+    {
+      "first": {
+        "normalized_sha256": "7e3e1fd33a5a9e3569e6a81186d1cc3690c7caba1de801f3d41d9d40a95c4883",
+        "page": 275,
+        "pdf_page": 9,
+        "row_on_page": 50,
+        "table": "II"
+      },
+      "reason": "重复印行，保留首行",
+      "repeated": [
+        {
+          "normalized_sha256": "7e3e1fd33a5a9e3569e6a81186d1cc3690c7caba1de801f3d41d9d40a95c4883",
+          "page": 276,
+          "pdf_page": 10,
+          "row_on_page": 2,
+          "table": "II"
+        }
+      ]
+    },
+    {
+      "first": [
+        {
+          "entry": 141,
+          "normalized_sha256": "b690d8ed8aa5481846fe83df417d0092abe5c3d00806c08dcbafcf0947d664ad",
+          "pdf_page": 8,
+          "row_on_page": 30,
+          "table": "4"
+        }
+      ],
+      "reason": "同站同一场，合并报告",
+      "repeated": [
+        {
+          "entry": 140,
+          "normalized_sha256": "3c8e6569549d464a53b2a0029b2766d3e4b11562b798117bf41a7b3284af563e",
+          "pdf_page": 8,
+          "row_on_page": 31,
+          "table": "4"
+        }
+      ]
+    },
+    {
+      "first": [
+        {
+          "entry": 183,
+          "normalized_sha256": "3ab77a7103f884283c42a20c4382ec57d2407e1299048d1808e2d8707d96da30",
+          "pdf_page": 9,
+          "row_on_page": 7,
+          "table": "4"
+        }
+      ],
+      "reason": "同站同一场，合并报告",
+      "repeated": [
+        {
+          "entry": 182,
+          "normalized_sha256": "9cf743b56e18885ceb25bbf89f1876f61d3c0828a67fded21e99489423ba3561",
+          "pdf_page": 9,
+          "row_on_page": 8,
+          "table": "4"
+        }
+      ]
+    },
+    {
+      "first": [
+        {
+          "entry": 173,
+          "normalized_sha256": "4f13810fec5690de147c9798daf65fb491dc94c625934a18d54a373cf8654a56",
+          "pdf_page": 9,
+          "row_on_page": 16,
+          "table": "4"
+        }
+      ],
+      "reason": "同站同一场，合并报告",
+      "repeated": [
+        {
+          "entry": 171,
+          "normalized_sha256": "004c132922095a6739e50a1678cccb2f411c3c3604fd9c94068bab8a3b8cdf7d",
+          "pdf_page": 9,
+          "row_on_page": 20,
+          "table": "4"
+        }
+      ]
+    },
+    {
+      "first": [
+        {
+          "entry": 152,
+          "normalized_sha256": "05118b9ce58176579dd53d5203a13675aba715c063487e7180d838f54f8b7453",
+          "pdf_page": 9,
+          "row_on_page": 26,
+          "table": "4"
+        }
+      ],
+      "reason": "同站同一场，合并报告",
+      "repeated": [
+        {
+          "entry": 153,
+          "normalized_sha256": "94fdd3c2b94bcda7baafef7d57f72b612f31feace46fa53476a65a20baec3dc6",
+          "pdf_page": 9,
+          "row_on_page": 27,
+          "table": "4"
+        }
+      ]
+    },
+    {
+      "first": [
+        {
+          "entry": 151,
+          "normalized_sha256": "36ffcb9101e004d81d04d6b17197896f4d6541507045bf39768caa5babae8997",
+          "pdf_page": 9,
+          "row_on_page": 28,
+          "table": "4"
+        }
+      ],
+      "reason": "同站同一场，合并报告",
+      "repeated": [
+        {
+          "entry": 154,
+          "normalized_sha256": "16a290f20d4a9114f2f8acb7f49975c269cf531969a657a873bb4057b0b1fce5",
+          "pdf_page": 9,
+          "row_on_page": 29,
+          "table": "4"
+        }
+      ]
+    }
+  ]
+}

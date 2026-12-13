@@ -1,0 +1,14 @@
+{
+  "archived": 0,
+  "assets": 46,
+  "by_family": {
+    "Esmer25": 22,
+    "MAST": 12,
+    "NASA_Exoplanet_Archive": 2,
+    "Prsa22": 3,
+    "SIMBAD": 2,
+    "TESS_MIT": 1,
+    "publication": 4
+  },
+  "sha256": "24a6f22743f165c54ddeac2d3e8bef45ad82887fceafe19661de6025f369256c"
+}

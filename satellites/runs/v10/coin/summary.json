@@ -1,0 +1,707 @@
+{
+  "partitions": [
+    {
+      "family": "Catani21",
+      "split": "test",
+      "strata": {
+        "eclipse": {
+          "abstained": 0,
+          "answered": 3,
+          "bias_seconds": 21030.0,
+          "conditional_score": 0.0,
+          "coverage": 1.0,
+          "event_macro": 0.0,
+          "events": 3,
+          "hit_by_seconds": {
+            "1": 0.0,
+            "10": 0.0,
+            "120": 0.0,
+            "3": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_seconds": 21030.0,
+          "mean_score": 0.0,
+          "median_abs_seconds": 20730.0,
+          "missing": 0,
+          "n": 3,
+          "net_utility": -1.0,
+          "p90_seconds": 27870.0,
+          "strict_hits": 0,
+          "timed": 3
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 3,
+        "bias_seconds": 21030.0,
+        "conditional_score": 0.0,
+        "coverage": 1.0,
+        "event_ci95": null,
+        "event_macro": 0.0,
+        "events": 3,
+        "hit_by_seconds": {
+          "1": 0.0,
+          "10": 0.0,
+          "120": 0.0,
+          "3": 0.0,
+          "30": 0.0,
+          "5": 0.0,
+          "60": 0.0
+        },
+        "invalid": 0,
+        "mae_seconds": 21030.0,
+        "mean_score": 0.0,
+        "median_abs_seconds": 20730.0,
+        "missing": 0,
+        "n": 3,
+        "net_utility": -1.0,
+        "p90_seconds": 27870.0,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": null,
+            "covered_items": 3,
+            "macro": 0.0,
+            "max_rows_per_block": 1,
+            "n": 3
+          },
+          "month_block": {
+            "block_ci95": null,
+            "covered_items": 3,
+            "macro": 0.0,
+            "max_rows_per_block": 1,
+            "n": 3
+          },
+          "pair_block": {
+            "block_ci95": null,
+            "covered_items": 3,
+            "macro": 0.0,
+            "max_rows_per_block": 2,
+            "n": 2
+          },
+          "station_block": {
+            "block_ci95": null,
+            "covered_items": 3,
+            "macro": 0.0,
+            "max_rows_per_block": 2,
+            "n": 2
+          }
+        },
+        "strict_hits": 0,
+        "timed": 3
+      },
+      "track": "satellites"
+    },
+    {
+      "family": "PHEMU21",
+      "split": "test",
+      "strata": {
+        "eclipse": {
+          "abstained": 0,
+          "answered": 14,
+          "bias_seconds": 5417.142857,
+          "conditional_score": 0.0,
+          "coverage": 1.0,
+          "event_macro": 0.0,
+          "events": 14,
+          "hit_by_seconds": {
+            "1": 0.0,
+            "10": 0.0,
+            "120": 0.0,
+            "3": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_seconds": 24578.571429,
+          "mean_score": 0.0,
+          "median_abs_seconds": 25230.0,
+          "missing": 0,
+          "n": 14,
+          "net_utility": -1.0,
+          "p90_seconds": 32970.0,
+          "strict_hits": 0,
+          "timed": 14
+        },
+        "occultation": {
+          "abstained": 0,
+          "answered": 2,
+          "bias_seconds": -16980.0,
+          "conditional_score": 0.0,
+          "coverage": 1.0,
+          "event_macro": 0.0,
+          "events": 2,
+          "hit_by_seconds": {
+            "1": 0.0,
+            "10": 0.0,
+            "120": 0.0,
+            "3": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_seconds": 24330.0,
+          "mean_score": 0.0,
+          "median_abs_seconds": 24330.0,
+          "missing": 0,
+          "n": 2,
+          "net_utility": -1.0,
+          "p90_seconds": 41310.0,
+          "strict_hits": 0,
+          "timed": 2
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 16,
+        "bias_seconds": 2617.5,
+        "conditional_score": 0.0,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.0,
+          0.0
+        ],
+        "event_macro": 0.0,
+        "events": 16,
+        "hit_by_seconds": {
+          "1": 0.0,
+          "10": 0.0,
+          "120": 0.0,
+          "3": 0.0,
+          "30": 0.0,
+          "5": 0.0,
+          "60": 0.0
+        },
+        "invalid": 0,
+        "mae_seconds": 24547.5,
+        "mean_score": 0.0,
+        "median_abs_seconds": 25230.0,
+        "missing": 0,
+        "n": 16,
+        "net_utility": -1.0,
+        "p90_seconds": 37290.0,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": [
+              0.0,
+              0.0
+            ],
+            "covered_items": 16,
+            "macro": 0.0,
+            "max_rows_per_block": 2,
+            "n": 15
+          },
+          "month_block": {
+            "block_ci95": null,
+            "covered_items": 16,
+            "macro": 0.0,
+            "max_rows_per_block": 5,
+            "n": 5
+          },
+          "pair_block": {
+            "block_ci95": null,
+            "covered_items": 16,
+            "macro": 0.0,
+            "max_rows_per_block": 6,
+            "n": 5
+          },
+          "station_block": {
+            "block_ci95": [
+              0.0,
+              0.0
+            ],
+            "covered_items": 16,
+            "macro": 0.0,
+            "max_rows_per_block": 2,
+            "n": 12
+          }
+        },
+        "strict_hits": 0,
+        "timed": 16
+      },
+      "track": "satellites"
+    },
+    {
+      "family": "PHEMU73-79",
+      "split": "test",
+      "strata": {
+        "occultation": {
+          "abstained": 0,
+          "answered": 2,
+          "bias_seconds": -2940.0,
+          "conditional_score": 0.0,
+          "coverage": 1.0,
+          "event_macro": 0.0,
+          "events": 2,
+          "hit_by_seconds": {
+            "1": 0.0,
+            "10": 0.0,
+            "120": 0.0,
+            "3": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_seconds": 30330.0,
+          "mean_score": 0.0,
+          "median_abs_seconds": 30330.0,
+          "missing": 0,
+          "n": 2,
+          "net_utility": -1.0,
+          "p90_seconds": 33270.0,
+          "strict_hits": 0,
+          "timed": 2
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 2,
+        "bias_seconds": -2940.0,
+        "conditional_score": 0.0,
+        "coverage": 1.0,
+        "event_ci95": null,
+        "event_macro": 0.0,
+        "events": 2,
+        "hit_by_seconds": {
+          "1": 0.0,
+          "10": 0.0,
+          "120": 0.0,
+          "3": 0.0,
+          "30": 0.0,
+          "5": 0.0,
+          "60": 0.0
+        },
+        "invalid": 0,
+        "mae_seconds": 30330.0,
+        "mean_score": 0.0,
+        "median_abs_seconds": 30330.0,
+        "missing": 0,
+        "n": 2,
+        "net_utility": -1.0,
+        "p90_seconds": 33270.0,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": null,
+            "covered_items": 2,
+            "macro": 0.0,
+            "max_rows_per_block": 1,
+            "n": 2
+          },
+          "month_block": {
+            "block_ci95": null,
+            "covered_items": 2,
+            "macro": 0.0,
+            "max_rows_per_block": 1,
+            "n": 2
+          },
+          "pair_block": {
+            "block_ci95": null,
+            "covered_items": 2,
+            "macro": 0.0,
+            "max_rows_per_block": 2,
+            "n": 1
+          },
+          "station_block": {
+            "block_ci95": null,
+            "covered_items": 2,
+            "macro": 0.0,
+            "max_rows_per_block": 1,
+            "n": 2
+          }
+        },
+        "strict_hits": 0,
+        "timed": 2
+      },
+      "track": "satellites"
+    },
+    {
+      "family": "PHESAT09",
+      "split": "test",
+      "strata": {
+        "eclipse": {
+          "abstained": 0,
+          "answered": 8,
+          "bias_seconds": -720.0,
+          "conditional_score": 0.0,
+          "coverage": 1.0,
+          "event_macro": 0.0,
+          "events": 8,
+          "hit_by_seconds": {
+            "1": 0.0,
+            "10": 0.0,
+            "120": 0.0,
+            "3": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_seconds": 25065.0,
+          "mean_score": 0.0,
+          "median_abs_seconds": 24600.0,
+          "missing": 0,
+          "n": 8,
+          "net_utility": -1.0,
+          "p90_seconds": 42690.0,
+          "strict_hits": 0,
+          "timed": 8
+        },
+        "occultation": {
+          "abstained": 0,
+          "answered": 4,
+          "bias_seconds": 23025.0,
+          "conditional_score": 0.0,
+          "coverage": 1.0,
+          "event_macro": 0.0,
+          "events": 4,
+          "hit_by_seconds": {
+            "1": 0.0,
+            "10": 0.0,
+            "120": 0.0,
+            "3": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_seconds": 23025.0,
+          "mean_score": 0.0,
+          "median_abs_seconds": 27420.0,
+          "missing": 0,
+          "n": 4,
+          "net_utility": -1.0,
+          "p90_seconds": 35310.0,
+          "strict_hits": 0,
+          "timed": 4
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 12,
+        "bias_seconds": 7195.0,
+        "conditional_score": 0.0,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.0,
+          0.0
+        ],
+        "event_macro": 0.0,
+        "events": 12,
+        "hit_by_seconds": {
+          "1": 0.0,
+          "10": 0.0,
+          "120": 0.0,
+          "3": 0.0,
+          "30": 0.0,
+          "5": 0.0,
+          "60": 0.0
+        },
+        "invalid": 0,
+        "mae_seconds": 24385.0,
+        "mean_score": 0.0,
+        "median_abs_seconds": 26040.0,
+        "missing": 0,
+        "n": 12,
+        "net_utility": -1.0,
+        "p90_seconds": 37170.0,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": [
+              0.0,
+              0.0
+            ],
+            "covered_items": 12,
+            "macro": 0.0,
+            "max_rows_per_block": 1,
+            "n": 12
+          },
+          "month_block": {
+            "block_ci95": null,
+            "covered_items": 12,
+            "macro": 0.0,
+            "max_rows_per_block": 4,
+            "n": 6
+          },
+          "pair_block": {
+            "block_ci95": null,
+            "covered_items": 12,
+            "macro": 0.0,
+            "max_rows_per_block": 6,
+            "n": 5
+          },
+          "station_block": {
+            "block_ci95": null,
+            "covered_items": 12,
+            "macro": 0.0,
+            "max_rows_per_block": 4,
+            "n": 8
+          }
+        },
+        "strict_hits": 0,
+        "timed": 12
+      },
+      "track": "satellites"
+    },
+    {
+      "family": "PHESAT95",
+      "split": "test",
+      "strata": {
+        "eclipse": {
+          "abstained": 0,
+          "answered": 11,
+          "bias_seconds": 471.818182,
+          "conditional_score": 0.0,
+          "coverage": 1.0,
+          "event_macro": 0.0,
+          "events": 11,
+          "hit_by_seconds": {
+            "1": 0.0,
+            "10": 0.0,
+            "120": 0.0,
+            "3": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_seconds": 29010.0,
+          "mean_score": 0.0,
+          "median_abs_seconds": 30330.0,
+          "missing": 0,
+          "n": 11,
+          "net_utility": -1.0,
+          "p90_seconds": 38610.0,
+          "strict_hits": 0,
+          "timed": 11
+        },
+        "occultation": {
+          "abstained": 0,
+          "answered": 4,
+          "bias_seconds": 28155.0,
+          "conditional_score": 0.0,
+          "coverage": 1.0,
+          "event_macro": 0.0,
+          "events": 4,
+          "hit_by_seconds": {
+            "1": 0.0,
+            "10": 0.0,
+            "120": 0.0,
+            "3": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_seconds": 28155.0,
+          "mean_score": 0.0,
+          "median_abs_seconds": 30600.0,
+          "missing": 0,
+          "n": 4,
+          "net_utility": -1.0,
+          "p90_seconds": 36690.0,
+          "strict_hits": 0,
+          "timed": 4
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 15,
+        "bias_seconds": 7854.0,
+        "conditional_score": 0.0,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.0,
+          0.0
+        ],
+        "event_macro": 0.0,
+        "events": 15,
+        "hit_by_seconds": {
+          "1": 0.0,
+          "10": 0.0,
+          "120": 0.0,
+          "3": 0.0,
+          "30": 0.0,
+          "5": 0.0,
+          "60": 0.0
+        },
+        "invalid": 0,
+        "mae_seconds": 28782.0,
+        "mean_score": 0.0,
+        "median_abs_seconds": 30330.0,
+        "missing": 0,
+        "n": 15,
+        "net_utility": -1.0,
+        "p90_seconds": 38610.0,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": [
+              0.0,
+              0.0
+            ],
+            "covered_items": 15,
+            "macro": 0.0,
+            "max_rows_per_block": 2,
+            "n": 14
+          },
+          "month_block": {
+            "block_ci95": null,
+            "covered_items": 15,
+            "macro": 0.0,
+            "max_rows_per_block": 6,
+            "n": 6
+          },
+          "pair_block": {
+            "block_ci95": null,
+            "covered_items": 15,
+            "macro": 0.0,
+            "max_rows_per_block": 4,
+            "n": 7
+          },
+          "station_block": {
+            "block_ci95": null,
+            "covered_items": 15,
+            "macro": 0.0,
+            "max_rows_per_block": 4,
+            "n": 8
+          }
+        },
+        "strict_hits": 0,
+        "timed": 15
+      },
+      "track": "satellites"
+    },
+    {
+      "family": "PHEURA07",
+      "split": "test",
+      "strata": {
+        "eclipse": {
+          "abstained": 0,
+          "answered": 6,
+          "bias_seconds": 8540.0,
+          "conditional_score": 0.0,
+          "coverage": 1.0,
+          "event_macro": 0.0,
+          "events": 6,
+          "hit_by_seconds": {
+            "1": 0.0,
+            "10": 0.0,
+            "120": 0.0,
+            "3": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_seconds": 21990.0,
+          "mean_score": 0.0,
+          "median_abs_seconds": 24750.0,
+          "missing": 0,
+          "n": 6,
+          "net_utility": -1.0,
+          "p90_seconds": 36210.0,
+          "strict_hits": 0,
+          "timed": 6
+        },
+        "occultation": {
+          "abstained": 0,
+          "answered": 6,
+          "bias_seconds": 17960.0,
+          "conditional_score": 0.0,
+          "coverage": 1.0,
+          "event_macro": 0.0,
+          "events": 6,
+          "hit_by_seconds": {
+            "1": 0.0,
+            "10": 0.0,
+            "120": 0.0,
+            "3": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_seconds": 26530.0,
+          "mean_score": 0.0,
+          "median_abs_seconds": 28920.0,
+          "missing": 0,
+          "n": 6,
+          "net_utility": -1.0,
+          "p90_seconds": 39330.0,
+          "strict_hits": 0,
+          "timed": 6
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 12,
+        "bias_seconds": 13250.0,
+        "conditional_score": 0.0,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.0,
+          0.0
+        ],
+        "event_macro": 0.0,
+        "events": 12,
+        "hit_by_seconds": {
+          "1": 0.0,
+          "10": 0.0,
+          "120": 0.0,
+          "3": 0.0,
+          "30": 0.0,
+          "5": 0.0,
+          "60": 0.0
+        },
+        "invalid": 0,
+        "mae_seconds": 24260.0,
+        "mean_score": 0.0,
+        "median_abs_seconds": 25320.0,
+        "missing": 0,
+        "n": 12,
+        "net_utility": -1.0,
+        "p90_seconds": 37650.0,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": [
+              0.0,
+              0.0
+            ],
+            "covered_items": 12,
+            "macro": 0.0,
+            "max_rows_per_block": 1,
+            "n": 12
+          },
+          "month_block": {
+            "block_ci95": null,
+            "covered_items": 12,
+            "macro": 0.0,
+            "max_rows_per_block": 5,
+            "n": 4
+          },
+          "pair_block": {
+            "block_ci95": null,
+            "covered_items": 12,
+            "macro": 0.0,
+            "max_rows_per_block": 4,
+            "n": 5
+          },
+          "station_block": {
+            "block_ci95": null,
+            "covered_items": 12,
+            "macro": 0.0,
+            "max_rows_per_block": 4,
+            "n": 7
+          }
+        },
+        "strict_hits": 0,
+        "timed": 12
+      },
+      "track": "satellites"
+    }
+  ]
+}

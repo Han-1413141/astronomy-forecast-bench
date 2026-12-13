@@ -1,0 +1,402 @@
+{
+  "ALT": {
+    "accessed": "2026-12-12",
+    "family": "美国海军天文台",
+    "file": "USgs.html",
+    "license": "美国政府作品，注明机构与网址",
+    "sha256": "0e59308ec8ac3f79edbb32ffc1ccb5bf07a18bef95117f669cb894bcaf76fa0a",
+    "split": "dev",
+    "title": "USNO Computing Altitude and Azimuth from Greenwich Apparent Sidereal Time",
+    "url": "https://aa.usno.navy.mil/faq/alt_az"
+  },
+  "DTP": {
+    "accessed": "2026-12-12",
+    "family": "NASA 食典",
+    "file": "eclipse_poly.html",
+    "license": "仅使用分段公式。附作者与网页",
+    "sha256": "a6ec749c89057f5324da228cad402e3d08661c369519eeaded10de5edeee9687",
+    "split": "holdout",
+    "title": "NASA GSFC Espenak and Meeus, Polynomial Expressions for Delta T",
+    "url": "https://eclipse.gsfc.nasa.gov/SEhelp/deltatpoly2004.html"
+  },
+  "DTT": {
+    "accessed": "2026-12-12",
+    "family": "NASA 食典",
+    "file": "eclipseTT.html",
+    "license": "仅使用时标定义及数值。附作者与网页",
+    "sha256": "3db3667e281d29e0885b68e19a088a4ffe73d8587fe4c9e1bcfb770145b34574",
+    "split": "holdout",
+    "title": "NASA GSFC Fred Espenak, Delta T",
+    "url": "https://eclipse.gsfc.nasa.gov/SEhelp/deltaT.html"
+  },
+  "ECL": {
+    "accessed": "2026-12-12",
+    "family": "NASA 食典",
+    "file": "eclipse_types.html",
+    "license": "仅使用事实与术语。附作者与网页，不复制图文",
+    "sha256": "3d78dc774a7e5c1adee1b5999d73f1ec3b02c3a2f7fa8658c0606a28c44632d2",
+    "split": "holdout",
+    "title": "NASA GSFC Fred Espenak, Glossary of Solar Eclipse Terms",
+    "url": "https://eclipse.gsfc.nasa.gov/SEhelp/SEglossary.html"
+  },
+  "EQ": {
+    "accessed": "2026-12-12",
+    "family": "美国海军天文台",
+    "file": "USequinox.html",
+    "license": "美国政府作品，注明机构与网址",
+    "sha256": "10ae09f725635e8aa4a8d0d35223d18ae0c350e984dcc1757d13a4981876560e",
+    "split": "dev",
+    "title": "USNO Equinoxes",
+    "url": "https://aa.usno.navy.mil/faq/equinoxes"
+  },
+  "ES": {
+    "accessed": "2026-12-12",
+    "family": "历书解释补编",
+    "file": "USbook.pdf",
+    "license": "图书章节只供查阅，保留章节与页码",
+    "sha256": "47fe8df54b0806f789119bd561702a0b9299ed969c0ef61b6421a7319ec153cc",
+    "split": "dev",
+    "title": "Explanatory Supplement to the Astronomical Almanac 第三版第 15 章 Calendars，585–624 页",
+    "url": "https://aa.usno.navy.mil/downloads/c15_usb_online.pdf"
+  },
+  "ET": {
+    "accessed": "2026-12-12",
+    "family": "美国海军天文台",
+    "file": "UStime.html",
+    "license": "美国政府作品，注明机构与网址",
+    "sha256": "ae81510e2c00f993413f0593c4706836c6635b57a4b2eac7e11b7de85deee768",
+    "split": "dev",
+    "title": "USNO The Equation of Time",
+    "url": "https://aa.usno.navy.mil/faq/eqtime"
+  },
+  "GB": {
+    "accessed": "2026-12-12",
+    "family": "中国国家标准",
+    "file": "CNGB.pdf",
+    "license": "国标原件仅供查阅，题面独立撰写，不散发扫描件",
+    "sha256": "aceca2e2b9f8e920e38662d134052a7994d277e7f02a0de76b1e268a8ae4c02a",
+    "split": "test",
+    "title": "GB/T 33661—2017 农历的编算和颁行，2017-09-01 实施。国家标准全文公开系统 E107EA4DE9725EDF819F33C60A44B296 核对元数据，条款据扫描件",
+    "url": "https://interesting-sky-cn.q-cs.cn/wp-content/uploads/2020/12/GB-T-33661-2017-%E5%86%9C%E5%8E%86%E7%9A%84%E7%BC%96%E7%AE%97%E5%92%8C%E9%A2%81%E8%A1%8C.pdf"
+  },
+  "GLO": {
+    "accessed": "2026-12-12",
+    "family": "美国海军天文台",
+    "file": "USgloss.html",
+    "license": "政府网页，词条和示例重新编写",
+    "sha256": "fda9258a446c76001891b36759b36f06a0ba428e5e12e66985b86acec11af891",
+    "split": "dev",
+    "title": "USNO Glossary of the Astronomical Almanac",
+    "url": "https://aa.usno.navy.mil/faq/asa_glossary"
+  },
+  "GM": {
+    "accessed": "2026-12-12",
+    "family": "美国海军天文台",
+    "file": "USsidereal.html",
+    "license": "美国政府作品，注明机构与网址",
+    "sha256": "c0a6256702ca71af496015b73f7a61be4c07cb2816dbc438d775a08e08d02371",
+    "split": "dev",
+    "title": "USNO Approximate Sidereal Time",
+    "url": "https://aa.usno.navy.mil/faq/GAST"
+  },
+  "HK1": {
+    "accessed": "2026-12-12",
+    "family": "香港天文台",
+    "file": "HKterm.html",
+    "license": "政府网页版权，引用条目及数值，提供链接",
+    "sha256": "ae69b399ced777d5308cbe56cf66800912d33c00388a481295132556b7e7e59f",
+    "split": "test",
+    "title": "香港天文台《二十四节气》图一、表一",
+    "url": "https://www.hko.gov.hk/sc/gts/time/24solarterms.htm"
+  },
+  "HK2": {
+    "accessed": "2026-12-12",
+    "family": "香港天文台",
+    "file": "HKyear.html",
+    "license": "政府网页版权，概述制度，提供链接",
+    "sha256": "c02cdb7382faeb0108bb697fcbf11ed4c669d8984be9e088666afdfee66d4b36",
+    "split": "test",
+    "title": "香港天文台许大伟《今夕是何年？》2018 年 4 月",
+    "url": "https://www.hko.gov.hk/sc/education/astronomy-and-time/time-service/00506-what-year-is-it-today.html"
+  },
+  "HK33": {
+    "accessed": "2026-12-13",
+    "family": "香港天文台",
+    "file": "hko_cal2033.pdf",
+    "license": "政府网页版权，原表取回核验",
+    "sha256": "416a9c2c0cb7788fa79127e0bb7f574f08dbaca78ef056c42b4ef38e05fca009",
+    "split": "test",
+    "title": "香港天文台，2033 年公历与农历日期对照表",
+    "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2033.pdf"
+  },
+  "HK34": {
+    "accessed": "2026-12-13",
+    "family": "香港天文台",
+    "file": "hko_cal2034.pdf",
+    "license": "政府网页版权，原表取回核验",
+    "sha256": "cfaebf8e8bcf90f9773c195bbbde8a71de37989e2f0c28f70bec9b487fdfc5ef",
+    "split": "test",
+    "title": "香港天文台，2034 年公历与农历日期对照表",
+    "url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2034.pdf"
+  },
+  "IAU": {
+    "accessed": "2026-12-12",
+    "family": "国际天文学联合会",
+    "file": "IAU2015B3.pdf",
+    "license": "决议原文链接，使用常数事实和自行撰写的说明",
+    "sha256": "21644e136a12fe301fc29398433a60dcf1e810b85b14934f8b8499956fd8e4a1",
+    "split": "holdout",
+    "title": "IAU 2015 Resolution B3, Recommended Nominal Conversion Constants for Selected Solar and Planetary Properties",
+    "url": "https://www.iau.org/common/Uploaded%20files/IAUGA2015-Resolution-B3-recommended-nominal-conversion.pdf"
+  },
+  "IERS": {
+    "accessed": "2026-12-13",
+    "family": "IERS 地球定向",
+    "file": "iers5.pdf",
+    "license": "IERS 资料仅供查阅，引用节号、公式和数值",
+    "sha256": "9ec6fac43f7037ff43896539d759333fc7e6007176cd72043b38d71cfd3e69c0",
+    "split": "test",
+    "title": "IERS Conventions (2010)，第 5 章，2012-08-10 勘订",
+    "url": "https://iers-conventions.obspm.fr/content/chapter5/icc5.pdf"
+  },
+  "IOAA": {
+    "accessed": "2026-12-12",
+    "family": "国际天文与天体物理奥赛",
+    "file": "ioaa-book.pdf",
+    "license": "只作命题范围与数理关系核验，不复制、翻译整题或另发原书",
+    "sha256": "d59d7961a109a63d00636b9e88258f54bcdc7df5a523bdf02fc120a333128254",
+    "split": "holdout",
+    "title": "IOAA official problem book，第一章 Positional Astronomy and Time",
+    "url": "https://cdn.ioaastrophysics.org/assets/IOAA%20problems/ioaa-problem-book.pdf"
+  },
+  "JD": {
+    "accessed": "2026-12-12",
+    "family": "美国海军天文台",
+    "file": "USjd.html",
+    "license": "美国政府作品，注明机构与网址",
+    "sha256": "0a6a83212b0fcc90ecef91b36b1f97b5d2629ca59f295d750fa7cf877f4e2170",
+    "split": "dev",
+    "title": "USNO Julian Date Converter，历制说明与例子",
+    "url": "https://aa.usno.navy.mil/data/JulianDate"
+  },
+  "JDF": {
+    "accessed": "2026-12-12",
+    "family": "美国海军天文台",
+    "file": "USjdformula.html",
+    "license": "美国政府作品，注明机构与网址",
+    "sha256": "7493e2359d614a0230641ead10fd3dc9ceed1426922931064c842f33022bb4f4",
+    "split": "dev",
+    "title": "USNO Converting Between Julian Dates and Gregorian Calendar Dates",
+    "url": "https://aa.usno.navy.mil/faq/JD_formula.html"
+  },
+  "JP1": {
+    "accessed": "2026-12-12",
+    "family": "日本国立天文台",
+    "file": "JP2033.html",
+    "license": "依原页署名，给出索引和自行表述的解释",
+    "sha256": "54fc1c3ddaf5e04647b499a82b4508d0815fbe95eb4f87042a3209db89535426",
+    "split": "test",
+    "title": "国立天文台「閏月が定まらない？ 2033年の中秋の名月やいつに」2023-08-29",
+    "url": "https://www.nao.ac.jp/news/blog/2023/20230829-koyomi.html"
+  },
+  "JP2": {
+    "accessed": "2026-12-12",
+    "family": "日本国立天文台",
+    "file": "JPold.html",
+    "license": "依原页署名，给出索引和自行表述的解释",
+    "sha256": "f93e68ca3b83376612d4be0533bdfd0a458d924d56ce05b3faadb82626d48acc",
+    "split": "test",
+    "title": "国立天文台「旧暦」ってなに？",
+    "url": "https://www.nao.ac.jp/faq/a0304.html"
+  },
+  "JPD": {
+    "accessed": "2026-12-13",
+    "family": "日本国立天文台",
+    "file": "JPdst.html",
+    "license": "原网站版权，按小节核对",
+    "sha256": "9d9f2630248e4c70499b1e3e9b4622c25f95590434cabf835c657725be44c848",
+    "split": "test",
+    "title": "日本国立天文台暦計算室《時刻／夏時刻》",
+    "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/BBFEB9EF2FB2C6BBFEB9EF.html"
+  },
+  "JPH": {
+    "accessed": "2026-12-13",
+    "family": "日本国立天文台",
+    "file": "JPpremodern.html",
+    "license": "原网站版权，按小节核对",
+    "sha256": "11ec8b833c5fca68c5c62c56762ae6e48020ed1cc3ecde6af6eeceefdf60bae7",
+    "split": "test",
+    "title": "日本国立天文台暦計算室《太陰太陽暦／日本の暦日データベース》",
+    "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/C2C0B1A2C2C0CDDBCEF12FC6FCCBDCA4CECEF1C6FCA5C7A1BCA5BFA5D9A1BCA5B9.html"
+  },
+  "JPL": {
+    "accessed": "2026-12-13",
+    "family": "日本国立天文台",
+    "file": "JPtermleap.html",
+    "license": "原网站版权，按小节核对",
+    "sha256": "b22d2db2468304ecbf9f51280fdd93b90263e13c462260aae80ada6636e12aab",
+    "split": "test",
+    "title": "日本国立天文台暦計算室《太陰太陽暦／定気法の影響》",
+    "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/C2C0B1A2C2C0CDDBCEF12FC4EAB5A4CBA1A4CEB1C6B6C1.html"
+  },
+  "JPS": {
+    "accessed": "2026-12-13",
+    "family": "日本国立天文台",
+    "file": "JPsetsu.html",
+    "license": "原网站版权，按小节核对",
+    "sha256": "def2cbedca49dccce630298daa59f361668126d598716b8638ab1fdaf7b11de6",
+    "split": "test",
+    "title": "日本国立天文台暦計算室《季節／二十四節気の定め方》",
+    "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4CEC4EAA4E1CAFD.html"
+  },
+  "JPU": {
+    "accessed": "2026-12-13",
+    "family": "日本国立天文台",
+    "file": "JPunequal.html",
+    "license": "原网站版权，按小节核对",
+    "sha256": "8dcffdf602e457b93e22f1479a8ee1c562d66078f066e9f323cbb56ac421aef8",
+    "split": "test",
+    "title": "日本国立天文台暦計算室《時刻／定時法と不定時法》",
+    "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/BBFEB9EF2FC4EABBFECBA1A4C8C9D4C4EABBFECBA1.html"
+  },
+  "LS": {
+    "accessed": "2026-12-12",
+    "family": "美国海军天文台",
+    "file": "USleaps.dat",
+    "license": "美国政府数值表，注明机构与网址",
+    "sha256": "3524e1ae34d67e858873a89e59983bbc5bd100221da898e796c1b36036a310c3",
+    "split": "dev",
+    "title": "USNO Earth Orientation Department, tai-utc.dat",
+    "url": "https://maia.usno.navy.mil/ser7/tai-utc.dat"
+  },
+  "LUN": {
+    "accessed": "2026-12-12",
+    "family": "NASA 食典",
+    "file": "lunar_shadow.html",
+    "license": "仅使用事实与公式。附作者与网页",
+    "sha256": "95b466d625a292a16f3d6f1a3aa9e7e4fb5224a2e13b4fd9a5252ff5de20841f",
+    "split": "holdout",
+    "title": "NASA GSFC Five Millennium Catalog, Earth's Shadows and the Danjon Enlargement",
+    "url": "https://eclipse.gsfc.nasa.gov/LEcat5/shadow.html"
+  },
+  "MP": {
+    "accessed": "2026-12-12",
+    "family": "美国海军天文台",
+    "file": "USmoon.html",
+    "license": "美国政府作品，注明机构与网址",
+    "sha256": "0fb38b03590a917d9461b617bdcab9f5aff653c694ba8fb299c38a348c511bd4",
+    "split": "dev",
+    "title": "USNO Phases of the Moon",
+    "url": "https://aa.usno.navy.mil/faq/moon_phases"
+  },
+  "N1": {
+    "accessed": "2026-12-12",
+    "family": "美国国家标准与技术研究院",
+    "file": "NISTleap.html",
+    "license": "美国政府网页，注明机构与网址",
+    "sha256": "30a05827d7cfa9b7edc97bc973ab30667973397970dfeae599e7bc200f785516",
+    "split": "test",
+    "title": "NIST Leap second and UT1-UTC information",
+    "url": "https://www.nist.gov/pml/time-and-frequency-division/time-services/leap-second-and-ut1-utc-information"
+  },
+  "N2": {
+    "accessed": "2026-12-12",
+    "family": "美国国家标准与技术研究院",
+    "file": "NISTfaq.html",
+    "license": "美国政府网页，注明机构与网址",
+    "sha256": "eb776782ebe7f548937131d044844bf0aa8f5871abe7fce9b678145a79f47907",
+    "split": "test",
+    "title": "NIST Leap Seconds FAQs",
+    "url": "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs"
+  },
+  "N3": {
+    "accessed": "2026-12-12",
+    "family": "美国国家标准与技术研究院",
+    "file": "NISTutc.html",
+    "license": "美国政府网页，注明机构与网址",
+    "sha256": "ae45d88af3929e9222d429fa7b68ab736c7206ffaebe44c44ad53fb370a993dd",
+    "split": "test",
+    "title": "NIST How is UTC(NIST) related to UTC, TAI, GMT, GPS time and Zulu time?",
+    "url": "https://www.nist.gov/pml/time-and-frequency-division/how-utcnist-related-coordinated-universal-time-utc-international"
+  },
+  "PMQ": {
+    "accessed": "2026-12-13",
+    "family": "中国科学院紫金山天文台",
+    "file": "PMOqa.html",
+    "license": "原网页版权，题面独立撰写，按问题序号核对",
+    "sha256": "19a8b85aeb6b48464544ac8b2b80302f45396da3d4128cbdb604ced20950822b",
+    "split": "test",
+    "title": "中国科学院紫金山天文台《历书科普问题解答》",
+    "url": "https://pmo.cas.cn/xwdt2019/kpdt2019/202203/t20220317_6399980.html"
+  },
+  "PMT": {
+    "accessed": "2026-12-13",
+    "family": "中国科学院紫金山天文台",
+    "file": "PMOterms.html",
+    "license": "原网页版权，按词条核对",
+    "sha256": "fe6233104bc0d31f45a2e5ad3f9a168abd1d24a3ae8063caf02b4d2daa7bd01d",
+    "split": "test",
+    "title": "中国科学院紫金山天文台《历书基本术语简介》",
+    "url": "https://pmo.cas.cn/xwdt2019/kpdt2019/202203/t20220314_6389637.html"
+  },
+  "RST": {
+    "accessed": "2026-12-12",
+    "family": "美国海军天文台",
+    "file": "USrise.html",
+    "license": "美国政府作品，注明机构与网址，保留任何第三方权利",
+    "sha256": "178f7024fdbce65bf3c3ee80f758ec3429e0115dff4d538cf54c59a978f58281",
+    "split": "dev",
+    "title": "USNO Astronomical Applications, Rise, Set, and Twilight Definitions",
+    "url": "https://aa.usno.navy.mil/faq/RST_defs"
+  },
+  "SA": {
+    "accessed": "2026-12-13",
+    "family": "IAU SOFA",
+    "file": "sofaastro.pdf",
+    "license": "原文仅作查阅，记录版本及页码",
+    "sha256": "e28c39ab6dc9bbb7e3291524ff109cd37670343fad1a45d49c12be6b09306726",
+    "split": "holdout",
+    "title": "SOFA Astrometry Tools，C 文档，2023 年版",
+    "url": "https://www.iausofa.org/s/sofa_ast_c.pdf"
+  },
+  "SAR": {
+    "accessed": "2026-12-12",
+    "family": "NASA 食典",
+    "file": "eclipse_cycle.html",
+    "license": "仅使用事实与公式。附作者与网页，不复制图文",
+    "sha256": "93bcc39a63ac904fa19fd7994b11a71f28fbb8e7538ddf3ebed4bb31e68fa7bd",
+    "split": "holdout",
+    "title": "NASA GSFC Five Millennium Canon, Periodicity of Solar Eclipses",
+    "url": "https://eclipse.gsfc.nasa.gov/SEsaros/SEperiodicity.html"
+  },
+  "SO": {
+    "accessed": "2026-12-13",
+    "family": "IAU SOFA",
+    "file": "sofa2023.zip",
+    "license": "IAU SOFA Software Licence。使用独立改写的题面与校准数值，未复制实现，取回按官网许可",
+    "sha256": "375729d8c0a254fd27c55484de5c8b83cccef351e1ef19d9cf7f26f5485e5538",
+    "split": "holdout",
+    "title": "IAU SOFA ANSI C 第十九版，2023-10-11。sofa/20231011/c/src/t_sofa_c.c 内同名验证算例与配套函数说明",
+    "url": "https://www.iausofa.org/s/sofa_c-20231011.zip"
+  },
+  "SP": {
+    "accessed": "2026-12-13",
+    "family": "IAU SOFA",
+    "file": "sofapn.pdf",
+    "license": "原文仅作查阅，记录版本及页码",
+    "sha256": "9a0691d165480cda26d566dfd683b09effec6a1071d3bb8b7cea3c8f69a809f5",
+    "split": "holdout",
+    "title": "SOFA Earth Attitude，C 文档 1.7，2023-05-31",
+    "url": "https://www.iausofa.org/s/sofa_pn_c.pdf"
+  },
+  "ST": {
+    "accessed": "2026-12-13",
+    "family": "IAU SOFA",
+    "file": "sofatime.pdf",
+    "license": "原文仅作查阅，记录版本及页码",
+    "sha256": "3e2b54436fa6fabe686db76ff79f79fa21d4afcbdf4d13b1881c77728b74a1aa",
+    "split": "holdout",
+    "title": "SOFA Time Scale and Calendar Tools，C 文档 1.63，2023-05-31",
+    "url": "https://www.iausofa.org/s/sofa_ts_c.pdf"
+  }
+}

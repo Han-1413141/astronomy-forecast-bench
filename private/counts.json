@@ -1,0 +1,111 @@
+{
+  "families": [
+    {
+      "family": "Yallop",
+      "groups": 158,
+      "n": 213,
+      "seen": 156,
+      "split": "dev",
+      "track": "crescent",
+      "unseen": 57
+    },
+    {
+      "family": "ICOP",
+      "groups": 164,
+      "n": 2933,
+      "seen": 1583,
+      "split": "holdout",
+      "track": "crescent",
+      "unseen": 1350
+    },
+    {
+      "family": "KACST",
+      "groups": 104,
+      "n": 407,
+      "seen": 267,
+      "split": "test",
+      "track": "crescent",
+      "unseen": 140
+    },
+    {
+      "family": "PHEMU85",
+      "groups": 44,
+      "n": 44,
+      "split": "dev",
+      "track": "mutual"
+    },
+    {
+      "family": "PHEMU91",
+      "groups": 71,
+      "n": 71,
+      "split": "dev",
+      "track": "mutual"
+    },
+    {
+      "family": "PHEMU03",
+      "groups": 86,
+      "n": 86,
+      "split": "test",
+      "track": "mutual"
+    },
+    {
+      "family": "PHEMU09",
+      "groups": 126,
+      "n": 126,
+      "split": "test",
+      "track": "mutual"
+    },
+    {
+      "family": "PHEMU15",
+      "groups": 160,
+      "n": 160,
+      "split": "test",
+      "track": "mutual"
+    },
+    {
+      "family": "PHEMU97",
+      "groups": 69,
+      "n": 69,
+      "split": "test",
+      "track": "mutual"
+    },
+    {
+      "family": "ILOC",
+      "groups": 1676,
+      "n": 1676,
+      "split": "dev",
+      "track": "occultation"
+    },
+    {
+      "family": "IOTA",
+      "groups": 2381,
+      "n": 2381,
+      "split": "test",
+      "track": "occultation"
+    },
+    {
+      "family": "EPW",
+      "groups": 49,
+      "n": 49,
+      "split": "holdout",
+      "track": "transit"
+    },
+    {
+      "family": "TESS",
+      "groups": 155,
+      "n": 155,
+      "split": "holdout",
+      "track": "transit"
+    },
+    {
+      "family": "Kepler",
+      "groups": 245,
+      "n": 245,
+      "split": "test",
+      "track": "transit"
+    }
+  ],
+  "groups": 5488,
+  "questions": 8615,
+  "version": "0.6.0"
+}

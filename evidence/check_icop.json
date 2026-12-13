@@ -1,0 +1,29 @@
+{
+  "accepted": 2933,
+  "by_session_target": {
+    "evening/any_visual": 1182,
+    "evening/eye": 1185,
+    "morning/any_visual": 271,
+    "morning/eye": 295
+  },
+  "by_weather": {
+    "clear": 1334,
+    "partly cloudy": 1599
+  },
+  "cities": 295,
+  "countries": 57,
+  "events": 164,
+  "merged": 39,
+  "people_hashes": 229,
+  "reasons": {
+    "同一朔已进入历史卷": 764,
+    "同地点报告或独立转录相互矛盾": 35,
+    "城市无法唯一定位或坐标矛盾": 446,
+    "完全阴天或天空记录不全": 649,
+    "报告总标记与目视字段不一致": 14,
+    "无目视尝试": 405,
+    "混用 CCD 影像": 886,
+    "转述他人或结果状态不明确": 524,
+    "非明确日落后或日出前观测，或日期地点字段缺失": 714
+  }
+}

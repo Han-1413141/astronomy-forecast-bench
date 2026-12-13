@@ -1,0 +1,142 @@
+{
+  "partitions": [
+    {
+      "family": "NAOJ-calendar",
+      "split": "history",
+      "strata": {
+        "control": {
+          "abstained": 37,
+          "answered": 0,
+          "conditional_score": null,
+          "coverage": 0.0,
+          "event_macro": 0.0,
+          "events": 37,
+          "hit_by_days": {
+            "0": 0.0,
+            "1": 0.0,
+            "7": 0.0
+          },
+          "invalid": 0,
+          "mae_days": null,
+          "mean_score": 0.0,
+          "median_days": null,
+          "missing": 0,
+          "n": 37,
+          "net_utility": 0.0,
+          "strict_hits": 0
+        },
+        "not_on_first": {
+          "abstained": 2,
+          "answered": 0,
+          "conditional_score": null,
+          "coverage": 0.0,
+          "event_macro": 0.0,
+          "events": 2,
+          "hit_by_days": {
+            "0": 0.0,
+            "1": 0.0,
+            "7": 0.0
+          },
+          "invalid": 0,
+          "mae_days": null,
+          "mean_score": 0.0,
+          "median_days": null,
+          "missing": 0,
+          "n": 2,
+          "net_utility": 0.0,
+          "strict_hits": 0
+        },
+        "plain": {
+          "abstained": 18,
+          "answered": 0,
+          "conditional_score": null,
+          "coverage": 0.0,
+          "event_macro": 0.0,
+          "events": 18,
+          "hit_by_days": {
+            "0": 0.0,
+            "1": 0.0,
+            "7": 0.0
+          },
+          "invalid": 0,
+          "mae_days": null,
+          "mean_score": 0.0,
+          "median_days": null,
+          "missing": 0,
+          "n": 18,
+          "net_utility": 0.0,
+          "strict_hits": 0
+        },
+        "shift_moon": {
+          "abstained": 16,
+          "answered": 0,
+          "conditional_score": null,
+          "coverage": 0.0,
+          "event_macro": 0.0,
+          "events": 16,
+          "hit_by_days": {
+            "0": 0.0,
+            "1": 0.0,
+            "7": 0.0
+          },
+          "invalid": 0,
+          "mae_days": null,
+          "mean_score": 0.0,
+          "median_days": null,
+          "missing": 0,
+          "n": 16,
+          "net_utility": 0.0,
+          "strict_hits": 0
+        },
+        "shift_winter": {
+          "abstained": 1,
+          "answered": 0,
+          "conditional_score": null,
+          "coverage": 0.0,
+          "event_macro": 0.0,
+          "events": 1,
+          "hit_by_days": {
+            "0": 0.0,
+            "1": 0.0,
+            "7": 0.0
+          },
+          "invalid": 0,
+          "mae_days": null,
+          "mean_score": 0.0,
+          "median_days": null,
+          "missing": 0,
+          "n": 1,
+          "net_utility": 0.0,
+          "strict_hits": 0
+        }
+      },
+      "summary": {
+        "abstained": 74,
+        "answered": 0,
+        "conditional_score": null,
+        "coverage": 0.0,
+        "event_ci95": [
+          0.0,
+          0.0
+        ],
+        "event_macro": 0.0,
+        "events": 37,
+        "hit_by_days": {
+          "0": 0.0,
+          "1": 0.0,
+          "7": 0.0
+        },
+        "invalid": 0,
+        "mae_days": null,
+        "mean_score": 0.0,
+        "median_days": null,
+        "missing": 0,
+        "n": 74,
+        "net_utility": 0.0,
+        "sensitivity_by_group": {},
+        "strict_hits": 0
+      },
+      "track": "koyomi"
+    }
+  ]
+}

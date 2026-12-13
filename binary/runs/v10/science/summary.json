@@ -1,0 +1,112 @@
+{
+  "partitions": [
+    {
+      "family": "TESS-EB",
+      "split": "test",
+      "strata": {
+        "corroborated": {
+          "abstained": 0,
+          "answered": 81,
+          "bias_min": -4.892412,
+          "conditional_score": 0.382716,
+          "coverage": 1.0,
+          "event_macro": 0.382716,
+          "events": 81,
+          "hit_by_min": {
+            "1": 0.17284,
+            "10": 0.506173,
+            "30": 0.62963,
+            "5": 0.382716,
+            "60": 0.790123
+          },
+          "invalid": 0,
+          "mae_min": 43.960713,
+          "mean_score": 0.382716,
+          "median_abs_min": 9.906768,
+          "missing": 0,
+          "n": 81,
+          "net_utility": -0.234568,
+          "p90_min": 107.072568,
+          "strict_hits": 31,
+          "timed": 81
+        },
+        "single": {
+          "abstained": 0,
+          "answered": 1,
+          "bias_min": -75.293453,
+          "conditional_score": 0.0,
+          "coverage": 1.0,
+          "event_macro": 0.0,
+          "events": 1,
+          "hit_by_min": {
+            "1": 0.0,
+            "10": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_min": 75.293453,
+          "mean_score": 0.0,
+          "median_abs_min": 75.293453,
+          "missing": 0,
+          "n": 1,
+          "net_utility": -1.0,
+          "p90_min": 75.293453,
+          "strict_hits": 0,
+          "timed": 1
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 82,
+        "bias_min": -5.750962,
+        "conditional_score": 0.378049,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.280488,
+          0.5
+        ],
+        "event_macro": 0.378049,
+        "events": 82,
+        "hit_by_min": {
+          "1": 0.170732,
+          "10": 0.5,
+          "30": 0.621951,
+          "5": 0.378049,
+          "60": 0.780488
+        },
+        "invalid": 0,
+        "mae_min": 44.342819,
+        "mean_score": 0.378049,
+        "median_abs_min": 11.186136,
+        "missing": 0,
+        "n": 82,
+        "net_utility": -0.243902,
+        "p90_min": 107.072568,
+        "sensitivity_by_group": {
+          "epoch_year_block": {
+            "block_ci95": null,
+            "covered_items": 82,
+            "macro": 0.378049,
+            "max_rows_per_block": 82,
+            "n": 1
+          },
+          "sector_block": {
+            "block_ci95": [
+              0.287371,
+              0.572567
+            ],
+            "covered_items": 82,
+            "macro": 0.428157,
+            "max_rows_per_block": 10,
+            "n": 23
+          }
+        },
+        "strict_hits": 31,
+        "timed": 82
+      },
+      "track": "binary"
+    }
+  ]
+}

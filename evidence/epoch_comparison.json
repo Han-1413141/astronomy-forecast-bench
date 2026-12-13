@@ -1,0 +1,232 @@
+[
+  {
+    "epochs": [
+      {
+        "date": "A.D. 1998-Jun-02 00:00:00.0000",
+        "jd": 2450966.5,
+        "residual_ma_deg": 7.2486294,
+        "residual_mean_longitude_deg": 7.28559081
+      },
+      {
+        "date": "A.D. 1998-Jul-06 00:00:00.0000",
+        "jd": 2451000.5,
+        "residual_ma_deg": 0.00011167,
+        "residual_mean_longitude_deg": 6e-06
+      }
+    ],
+    "lookup_sha256": "6499a8c52ad984c41783d1f0d35ae4f7cc8c0c7e8476e6988781a5d4756eaf0c",
+    "name": "1 Ceres (A801 AA)               {source: JPL#48}",
+    "original_epoch": "1998-06-02",
+    "planet": 1,
+    "reference": "epoch/1.json",
+    "row": 52,
+    "row_sha256": "79bf178e9b2ba37d4b87724d34a176260b96c75d2c6966b63b9ac6fbd9cf8aa7"
+  },
+  {
+    "epochs": [
+      {
+        "date": "A.D. 1998-Jun-02 00:00:00.0000",
+        "jd": 2450966.5,
+        "residual_ma_deg": 7.21133239,
+        "residual_mean_longitude_deg": 7.21849528
+      },
+      {
+        "date": "A.D. 1998-Jul-06 00:00:00.0000",
+        "jd": 2451000.5,
+        "residual_ma_deg": 1.762e-05,
+        "residual_mean_longitude_deg": 6.89e-06
+      }
+    ],
+    "lookup_sha256": "912f3fb7f3f874b29cb9f53b7fd4f4d56e52545ccb522cc6caa4e2836a48ec8a",
+    "name": "2 Pallas (A802 FA)              {source: JPL#74}",
+    "original_epoch": "1998-06-02",
+    "planet": 2,
+    "reference": "epoch/2.json",
+    "row": 53,
+    "row_sha256": "77a6b4a4a13967426b96eb9a3ce53f25c54066386389cd40a0f35f2330a26aef"
+  },
+  {
+    "epochs": [
+      {
+        "date": "A.D. 1998-Jun-02 00:00:00.0000",
+        "jd": 2450966.5,
+        "residual_ma_deg": 7.68256157,
+        "residual_mean_longitude_deg": 7.68089481
+      },
+      {
+        "date": "A.D. 1998-Jul-06 00:00:00.0000",
+        "jd": 2451000.5,
+        "residual_ma_deg": 4.879e-05,
+        "residual_mean_longitude_deg": 1.655e-05
+      }
+    ],
+    "lookup_sha256": "4ed927f4650164bf050726841afe7bae587ce0f4a34600cc8243b49ad013c36c",
+    "name": "3 Juno (A804 RA)                {source: JPL#144}",
+    "original_epoch": "1998-06-02",
+    "planet": 3,
+    "reference": "epoch/3.json",
+    "row": 54,
+    "row_sha256": "85180490281cd7016c823e2fa73c824192658557a2d925c58764b71b8d3b9538"
+  },
+  {
+    "epochs": [
+      {
+        "date": "A.D. 1998-Jun-02 00:00:00.0000",
+        "jd": 2450966.5,
+        "residual_ma_deg": 9.24875598,
+        "residual_mean_longitude_deg": 9.23997548
+      },
+      {
+        "date": "A.D. 1998-Jul-06 00:00:00.0000",
+        "jd": 2451000.5,
+        "residual_ma_deg": 9.375e-05,
+        "residual_mean_longitude_deg": 6.31e-06
+      }
+    ],
+    "lookup_sha256": "fc093be77efd2bbf5b1dd986f120c22e8de1f3d6f53f0a6a7c5845866f4314df",
+    "name": "4 Vesta (A807 FA)               {source: JPL#36}",
+    "original_epoch": "1998-06-02",
+    "planet": 4,
+    "reference": "epoch/4.json",
+    "row": 55,
+    "row_sha256": "3a9eb5ad060e59f20945463709e2ce141f26284113833204204065331e1d5f99"
+  },
+  {
+    "epochs": [
+      {
+        "date": "A.D. 1998-Jun-02 00:00:00.0000",
+        "jd": 2450966.5,
+        "residual_ma_deg": 6.04832834,
+        "residual_mean_longitude_deg": 6.03087444
+      },
+      {
+        "date": "A.D. 1998-Jul-06 00:00:00.0000",
+        "jd": 2451000.5,
+        "residual_ma_deg": 5.357e-05,
+        "residual_mean_longitude_deg": 1e-05
+      }
+    ],
+    "lookup_sha256": "2568ac943d019f014960dbd0e6319966bf932cba1b9b87e7b781f5ebb26cea36",
+    "name": "10 Hygiea (A849 GA)             {source: JPL#129}",
+    "original_epoch": "1998-06-02",
+    "planet": 10,
+    "reference": "epoch/10.json",
+    "row": 61,
+    "row_sha256": "60b5b9024ebb58919a931e2fb2405d6cce130ccc7be8a51c2e9a55ce191b240f"
+  },
+  {
+    "epochs": [
+      {
+        "date": "A.D. 1998-Jun-02 00:00:00.0000",
+        "jd": 2450966.5,
+        "residual_ma_deg": 8.84008485,
+        "residual_mean_longitude_deg": 8.847511
+      },
+      {
+        "date": "A.D. 1998-Jul-06 00:00:00.0000",
+        "jd": 2451000.5,
+        "residual_ma_deg": 5.504e-05,
+        "residual_mean_longitude_deg": 0.00012185
+      }
+    ],
+    "lookup_sha256": "55174cf22a5c3ebe0cf2a0d422344e4297883bfe967a420182b2c00e67e7a2a6",
+    "name": "135 Hertha (A874 DA)            {source: JPL#143}",
+    "original_epoch": "1998-06-02",
+    "planet": 135,
+    "reference": "epoch/135.json",
+    "row": 186,
+    "row_sha256": "1f7648e6e3cf95724bb69d382f9cc227e21391435b2c373fdf444dc727ee8695"
+  },
+  {
+    "epochs": [
+      {
+        "date": "A.D. 1998-Jun-02 00:00:00.0000",
+        "jd": 2450966.5,
+        "residual_ma_deg": 5.9345719,
+        "residual_mean_longitude_deg": 5.89202679
+      },
+      {
+        "date": "A.D. 1998-Jul-06 00:00:00.0000",
+        "jd": 2451000.5,
+        "residual_ma_deg": 2.523e-05,
+        "residual_mean_longitude_deg": 9.872e-05
+      }
+    ],
+    "lookup_sha256": "dc3b029b471ac39705c26124929ff2a095be80fa72d082a8e9dca2b2b892d05d",
+    "name": "1000 Piazzia (A923 PF)          {source: JPL#79}",
+    "original_epoch": "1998-06-02",
+    "planet": 1000,
+    "reference": "epoch/1000.json",
+    "row": 1051,
+    "row_sha256": "ac3071844892167c77ea23d512ea26241a48c5d3ec51ef478b3f0464bcb56117"
+  },
+  {
+    "epochs": [
+      {
+        "date": "A.D. 1998-Jun-02 00:00:00.0000",
+        "jd": 2450966.5,
+        "residual_ma_deg": 6.39564058,
+        "residual_mean_longitude_deg": 6.38969307
+      },
+      {
+        "date": "A.D. 1998-Jul-06 00:00:00.0000",
+        "jd": 2451000.5,
+        "residual_ma_deg": 0.00066213,
+        "residual_mean_longitude_deg": 0.00030844
+      }
+    ],
+    "lookup_sha256": "5c9b4e237b45eb863585fc18de37913e49b733a08bac75429223172a28ba0865",
+    "name": "2345 Fucik (1974 OS)            {source: JPL#68}",
+    "original_epoch": "1998-06-02",
+    "planet": 2345,
+    "reference": "epoch/2345.json",
+    "row": 2396,
+    "row_sha256": "62a8080bd29c48637c1bb52c644c5ad3c7afecea38b2a217c2fa717b37fe0186"
+  },
+  {
+    "epochs": [
+      {
+        "date": "A.D. 1998-Jun-02 00:00:00.0000",
+        "jd": 2450966.5,
+        "residual_ma_deg": 2.80658433,
+        "residual_mean_longitude_deg": 2.82779605
+      },
+      {
+        "date": "A.D. 1998-Jul-06 00:00:00.0000",
+        "jd": 2451000.5,
+        "residual_ma_deg": 0.0008712,
+        "residual_mean_longitude_deg": 0.00015959
+      }
+    ],
+    "lookup_sha256": "6d6abc1701c437fea4340045886e5d9c8078e9e0f8b6be3a5761d85e6c199d64",
+    "name": "4086 Podalirius (1985 VK2)      {source: JPL#66}",
+    "original_epoch": "1998-06-02",
+    "planet": 4086,
+    "reference": "epoch/4086.json",
+    "row": 4137,
+    "row_sha256": "0b7e65cd3daaf6372ac7022b65aa18cb0f5b6fa3da78a777a1bfd92dd1e0bd40"
+  },
+  {
+    "epochs": [
+      {
+        "date": "A.D. 1998-Jun-02 00:00:00.0000",
+        "jd": 2450966.5,
+        "residual_ma_deg": 5.93337098,
+        "residual_mean_longitude_deg": 5.93775512
+      },
+      {
+        "date": "A.D. 1998-Jul-06 00:00:00.0000",
+        "jd": 2451000.5,
+        "residual_ma_deg": 0.00023342,
+        "residual_mean_longitude_deg": 0.00042485
+      }
+    ],
+    "lookup_sha256": "a9943bc2b9d8bbcffe0fefe0e18ec54b2b0fcd8a84aeaeb31ee24419d3e824d7",
+    "name": "7200 (1994 NO)                  {source: JPL#45}",
+    "original_epoch": "1998-06-02",
+    "planet": 7200,
+    "reference": "epoch/7200.json",
+    "row": 7251,
+    "row_sha256": "e17585168c71aab9a9b98bdae80593903cdbe1367304a7f1c53961270ed8e2d0"
+  }
+]

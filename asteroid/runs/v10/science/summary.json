@@ -1,0 +1,244 @@
+{
+  "partitions": [
+    {
+      "family": "Euraster",
+      "split": "holdout",
+      "strata": {
+        "single": {
+          "abstained": 0,
+          "answered": 933,
+          "conditional_score": 0.931404,
+          "coverage": 1.0,
+          "event_by_visibility": {
+            "all": {
+              "hits": 2,
+              "n": 57,
+              "rate": 0.035088
+            },
+            "mixed": {
+              "hits": 0,
+              "n": 0,
+              "rate": null
+            },
+            "none": {
+              "hits": 867,
+              "n": 876,
+              "rate": 0.989726
+            }
+          },
+          "event_macro": 0.931404,
+          "events": 933,
+          "invalid": 0,
+          "mean_score": 0.931404,
+          "missing": 0,
+          "n": 933,
+          "net_utility": 0.862808,
+          "recorded_non_total": 876,
+          "recorded_total": 57,
+          "site_accuracy": 0.931404,
+          "site_balanced_accuracy": 0.512407,
+          "site_coverage": 1.0,
+          "site_fn": 55,
+          "site_fp": 9,
+          "site_opportunities": 933,
+          "site_sensitivity": 0.035088,
+          "site_specificity": 0.989726,
+          "site_tn": 867,
+          "site_tp": 2,
+          "strict_hits": 869,
+          "unanswered_negative": 0,
+          "unanswered_positive": 0
+        },
+        "three_or_more": {
+          "abstained": 0,
+          "answered": 530,
+          "conditional_score": 0.596226,
+          "coverage": 1.0,
+          "event_by_visibility": {
+            "all": {
+              "hits": 1,
+              "n": 22,
+              "rate": 0.045455
+            },
+            "mixed": {
+              "hits": 2,
+              "n": 189,
+              "rate": 0.010582
+            },
+            "none": {
+              "hits": 313,
+              "n": 319,
+              "rate": 0.981191
+            }
+          },
+          "event_macro": 0.596226,
+          "events": 530,
+          "invalid": 0,
+          "mean_score": 0.596226,
+          "missing": 0,
+          "n": 530,
+          "net_utility": 0.192453,
+          "recorded_non_total": 1882,
+          "recorded_total": 613,
+          "site_accuracy": 0.7499,
+          "site_balanced_accuracy": 0.510827,
+          "site_coverage": 1.0,
+          "site_fn": 588,
+          "site_fp": 36,
+          "site_opportunities": 2495,
+          "site_sensitivity": 0.040783,
+          "site_specificity": 0.980871,
+          "site_tn": 1846,
+          "site_tp": 25,
+          "strict_hits": 316,
+          "unanswered_negative": 0,
+          "unanswered_positive": 0
+        },
+        "two": {
+          "abstained": 0,
+          "answered": 399,
+          "conditional_score": 0.83208,
+          "coverage": 1.0,
+          "event_by_visibility": {
+            "all": {
+              "hits": 1,
+              "n": 16,
+              "rate": 0.0625
+            },
+            "mixed": {
+              "hits": 2,
+              "n": 47,
+              "rate": 0.042553
+            },
+            "none": {
+              "hits": 329,
+              "n": 336,
+              "rate": 0.979167
+            }
+          },
+          "event_macro": 0.83208,
+          "events": 399,
+          "invalid": 0,
+          "mean_score": 0.83208,
+          "missing": 0,
+          "n": 399,
+          "net_utility": 0.66416,
+          "recorded_non_total": 719,
+          "recorded_total": 79,
+          "site_accuracy": 0.893484,
+          "site_balanced_accuracy": 0.518362,
+          "site_coverage": 1.0,
+          "site_fn": 75,
+          "site_fp": 10,
+          "site_opportunities": 798,
+          "site_sensitivity": 0.050633,
+          "site_specificity": 0.986092,
+          "site_tn": 709,
+          "site_tp": 4,
+          "strict_hits": 332,
+          "unanswered_negative": 0,
+          "unanswered_positive": 0
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 1862,
+        "conditional_score": 0.814715,
+        "coverage": 1.0,
+        "event_by_visibility": {
+          "all": {
+            "hits": 4,
+            "n": 95,
+            "rate": 0.042105
+          },
+          "mixed": {
+            "hits": 4,
+            "n": 236,
+            "rate": 0.016949
+          },
+          "none": {
+            "hits": 1509,
+            "n": 1531,
+            "rate": 0.98563
+          }
+        },
+        "event_ci95": [
+          0.796455,
+          0.831901
+        ],
+        "event_macro": 0.814715,
+        "events": 1862,
+        "invalid": 0,
+        "mean_score": 0.814715,
+        "missing": 0,
+        "n": 1862,
+        "net_utility": 0.629431,
+        "recorded_non_total": 3477,
+        "recorded_total": 749,
+        "sensitivity_by_group": {
+          "catalog_block": {
+            "block_ci95": null,
+            "covered_items": 1862,
+            "macro": 0.881467,
+            "max_rows_per_block": 629,
+            "n": 9
+          },
+          "day_block": {
+            "block_ci95": [
+              0.7899,
+              0.828544
+            ],
+            "covered_items": 1862,
+            "macro": 0.809756,
+            "max_rows_per_block": 6,
+            "n": 1406
+          },
+          "year_block": {
+            "block_ci95": [
+              0.795965,
+              0.889462
+            ],
+            "covered_items": 1862,
+            "macro": 0.844398,
+            "max_rows_per_block": 276,
+            "n": 21
+          }
+        },
+        "site_accuracy": 0.817085,
+        "site_accuracy_by_block": {
+          "observer_string": {
+            "ci95": [
+              0.633341,
+              0.706413
+            ],
+            "macro": 0.671511,
+            "max_sites": 267,
+            "n": 456
+          },
+          "site": {
+            "ci95": [
+              0.618873,
+              0.689704
+            ],
+            "macro": 0.654678,
+            "max_sites": 255,
+            "n": 606
+          }
+        },
+        "site_balanced_accuracy": 0.512785,
+        "site_coverage": 1.0,
+        "site_fn": 718,
+        "site_fp": 55,
+        "site_opportunities": 4226,
+        "site_sensitivity": 0.041389,
+        "site_specificity": 0.984182,
+        "site_tn": 3422,
+        "site_tp": 31,
+        "strict_hits": 1517,
+        "unanswered_negative": 0,
+        "unanswered_positive": 0
+      },
+      "track": "asteroid"
+    }
+  ]
+}

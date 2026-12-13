@@ -1,0 +1,344 @@
+{
+  "checked_predictions": {
+    "AT93": 182,
+    "D93": 131,
+    "GUST86": 460,
+    "LA06": 460,
+    "TASS": 131
+  },
+  "dates": 58,
+  "files": 231,
+  "groups": 60,
+  "independent_readings": {
+    "campaign21": 16,
+    "j21": 4,
+    "j79": 4,
+    "sat09": 16,
+    "sat95": 26,
+    "u07": 17
+  },
+  "keys_sha256": "7e5b1e7da1c346d25ebda3f8cbf1c35d9d732a1c76ac1407f3ad7bd091df71d4",
+  "multi_station_range_s": {
+    "0": 7,
+    "60": 7
+  },
+  "questions_sha256": "6fe8a75d185834ea4820fdbb08bd737212aaf08d577fdfd840b568e1df948087",
+  "rejected": 106,
+  "source_checks": {
+    "clock_24h": 3,
+    "disputed_header": 10,
+    "jd_day_changes": 2
+  },
+  "trials": {
+    "alternative": {
+      "agreed_traces": 60,
+      "groups": {
+        "Catani21": {
+          "answered": 3,
+          "hits": 2,
+          "median_abs_s": 15.0,
+          "n": 3,
+          "within_30_s": 2,
+          "within_60_s": 2
+        },
+        "Jupiter": {
+          "answered": 21,
+          "hits": 20,
+          "median_abs_s": 15.0,
+          "n": 21,
+          "within_30_s": 17,
+          "within_60_s": 19
+        },
+        "PHEMU21": {
+          "answered": 16,
+          "hits": 16,
+          "median_abs_s": 15.5,
+          "n": 16,
+          "within_30_s": 13,
+          "within_60_s": 15
+        },
+        "PHEMU73-79": {
+          "answered": 2,
+          "hits": 2,
+          "median_abs_s": 9.5,
+          "n": 2,
+          "within_30_s": 2,
+          "within_60_s": 2
+        },
+        "PHESAT09": {
+          "answered": 12,
+          "hits": 11,
+          "median_abs_s": 15.0,
+          "n": 12,
+          "within_30_s": 9,
+          "within_60_s": 10
+        },
+        "PHESAT95": {
+          "answered": 12,
+          "hits": 12,
+          "median_abs_s": 18.0,
+          "n": 15,
+          "within_30_s": 9,
+          "within_60_s": 11
+        },
+        "PHEURA07": {
+          "answered": 12,
+          "hits": 9,
+          "median_abs_s": 63.0,
+          "n": 12,
+          "within_30_s": 2,
+          "within_60_s": 5
+        },
+        "Saturn": {
+          "answered": 24,
+          "hits": 23,
+          "median_abs_s": 15.0,
+          "n": 27,
+          "within_30_s": 18,
+          "within_60_s": 21
+        },
+        "Uranus": {
+          "answered": 12,
+          "hits": 9,
+          "median_abs_s": 63.0,
+          "n": 12,
+          "within_30_s": 2,
+          "within_60_s": 5
+        },
+        "eclipse": {
+          "answered": 39,
+          "hits": 36,
+          "median_abs_s": 20.0,
+          "n": 42,
+          "within_30_s": 26,
+          "within_60_s": 32
+        },
+        "occultation": {
+          "answered": 18,
+          "hits": 16,
+          "median_abs_s": 17.5,
+          "n": 18,
+          "within_30_s": 11,
+          "within_60_s": 13
+        }
+      },
+      "macro_by_day": 0.87069,
+      "summary": {
+        "answered": 57,
+        "hits": 52,
+        "median_abs_s": 20.0,
+        "n": 60,
+        "within_30_s": 37,
+        "within_60_s": 45
+      },
+      "table_entries_before_cutoff": 36
+    },
+    "coin": {
+      "agreed_traces": 60,
+      "groups": {
+        "Catani21": {
+          "answered": 3,
+          "hits": 0,
+          "median_abs_s": 20730.0,
+          "n": 3,
+          "within_30_s": 0,
+          "within_60_s": 0
+        },
+        "Jupiter": {
+          "answered": 21,
+          "hits": 0,
+          "median_abs_s": 25770.0,
+          "n": 21,
+          "within_30_s": 0,
+          "within_60_s": 0
+        },
+        "PHEMU21": {
+          "answered": 16,
+          "hits": 0,
+          "median_abs_s": 25230.0,
+          "n": 16,
+          "within_30_s": 0,
+          "within_60_s": 0
+        },
+        "PHEMU73-79": {
+          "answered": 2,
+          "hits": 0,
+          "median_abs_s": 30330.0,
+          "n": 2,
+          "within_30_s": 0,
+          "within_60_s": 0
+        },
+        "PHESAT09": {
+          "answered": 12,
+          "hits": 0,
+          "median_abs_s": 26040.0,
+          "n": 12,
+          "within_30_s": 0,
+          "within_60_s": 0
+        },
+        "PHESAT95": {
+          "answered": 15,
+          "hits": 0,
+          "median_abs_s": 30330.0,
+          "n": 15,
+          "within_30_s": 0,
+          "within_60_s": 0
+        },
+        "PHEURA07": {
+          "answered": 12,
+          "hits": 0,
+          "median_abs_s": 25320.0,
+          "n": 12,
+          "within_30_s": 0,
+          "within_60_s": 0
+        },
+        "Saturn": {
+          "answered": 27,
+          "hits": 0,
+          "median_abs_s": 29670.0,
+          "n": 27,
+          "within_30_s": 0,
+          "within_60_s": 0
+        },
+        "Uranus": {
+          "answered": 12,
+          "hits": 0,
+          "median_abs_s": 25320.0,
+          "n": 12,
+          "within_30_s": 0,
+          "within_60_s": 0
+        },
+        "eclipse": {
+          "answered": 42,
+          "hits": 0,
+          "median_abs_s": 25740.0,
+          "n": 42,
+          "within_30_s": 0,
+          "within_60_s": 0
+        },
+        "occultation": {
+          "answered": 18,
+          "hits": 0,
+          "median_abs_s": 29010.0,
+          "n": 18,
+          "within_30_s": 0,
+          "within_60_s": 0
+        }
+      },
+      "macro_by_day": 0,
+      "summary": {
+        "answered": 60,
+        "hits": 0,
+        "median_abs_s": 27240.0,
+        "n": 60,
+        "within_30_s": 0,
+        "within_60_s": 0
+      },
+      "table_entries_before_cutoff": 0
+    },
+    "science": {
+      "agreed_traces": 60,
+      "groups": {
+        "Catani21": {
+          "answered": 3,
+          "hits": 2,
+          "median_abs_s": 15.0,
+          "n": 3,
+          "within_30_s": 2,
+          "within_60_s": 2
+        },
+        "Jupiter": {
+          "answered": 21,
+          "hits": 20,
+          "median_abs_s": 15.0,
+          "n": 21,
+          "within_30_s": 17,
+          "within_60_s": 19
+        },
+        "PHEMU21": {
+          "answered": 16,
+          "hits": 16,
+          "median_abs_s": 15.5,
+          "n": 16,
+          "within_30_s": 13,
+          "within_60_s": 15
+        },
+        "PHEMU73-79": {
+          "answered": 2,
+          "hits": 2,
+          "median_abs_s": 9.5,
+          "n": 2,
+          "within_30_s": 2,
+          "within_60_s": 2
+        },
+        "PHESAT09": {
+          "answered": 12,
+          "hits": 10,
+          "median_abs_s": 20.0,
+          "n": 12,
+          "within_30_s": 8,
+          "within_60_s": 10
+        },
+        "PHESAT95": {
+          "answered": 12,
+          "hits": 12,
+          "median_abs_s": 18.0,
+          "n": 15,
+          "within_30_s": 9,
+          "within_60_s": 11
+        },
+        "PHEURA07": {
+          "answered": 12,
+          "hits": 11,
+          "median_abs_s": 53.5,
+          "n": 12,
+          "within_30_s": 1,
+          "within_60_s": 7
+        },
+        "Saturn": {
+          "answered": 24,
+          "hits": 22,
+          "median_abs_s": 20.0,
+          "n": 27,
+          "within_30_s": 17,
+          "within_60_s": 21
+        },
+        "Uranus": {
+          "answered": 12,
+          "hits": 11,
+          "median_abs_s": 53.5,
+          "n": 12,
+          "within_30_s": 1,
+          "within_60_s": 7
+        },
+        "eclipse": {
+          "answered": 39,
+          "hits": 37,
+          "median_abs_s": 21.0,
+          "n": 42,
+          "within_30_s": 25,
+          "within_60_s": 34
+        },
+        "occultation": {
+          "answered": 18,
+          "hits": 16,
+          "median_abs_s": 21.5,
+          "n": 18,
+          "within_30_s": 10,
+          "within_60_s": 13
+        }
+      },
+      "macro_by_day": 0.887931,
+      "summary": {
+        "answered": 57,
+        "hits": 53,
+        "median_abs_s": 21.0,
+        "n": 60,
+        "within_30_s": 35,
+        "within_60_s": 47
+      },
+      "table_entries_before_cutoff": 36
+    }
+  },
+  "verified_curve_count": 83
+}

@@ -1,0 +1,815 @@
+{
+  "rows": {
+    "corroborating_events": 50,
+    "max_gap_min": 2.85552,
+    "median_gap_min": 0.634318,
+    "pre_and_post_rows": {
+      "Conroy": 956,
+      "Gies": 70
+    },
+    "raw_extremes": {
+      "-1439.770": 40,
+      "1319.760": 64
+    },
+    "second_query": {
+      "Conroy": 23,
+      "Gies": 282
+    },
+    "verified_observations": 1026,
+    "within_5min_of_boundary": 10
+  },
+  "segments": {
+    "checks": [
+      {
+        "kic": 1572353,
+        "lowest_offset_minutes": [
+          -14.4284,
+          -14.4284
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "index_Conroy"
+        ]
+      },
+      {
+        "kic": 5259926,
+        "lowest_offset_minutes": [
+          12.3872,
+          12.3872
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "index_Conroy"
+        ]
+      },
+      {
+        "kic": 7173910,
+        "lowest_offset_minutes": [
+          -1.6451,
+          -1.6451
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "index_Conroy"
+        ]
+      },
+      {
+        "kic": 8823666,
+        "lowest_offset_minutes": [
+          5.4266,
+          5.4266
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "index_Conroy"
+        ]
+      },
+      {
+        "kic": 10363300,
+        "lowest_offset_minutes": [
+          -9.2317,
+          -9.2317
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "index_Conroy"
+        ]
+      },
+      {
+        "kic": 2305372,
+        "lowest_offset_minutes": [
+          4.8362,
+          4.8362
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "index_Gies15"
+        ]
+      },
+      {
+        "kic": 8196180,
+        "lowest_offset_minutes": [
+          1.4004,
+          1.4004
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "index_Gies15"
+        ]
+      },
+      {
+        "kic": 10661783,
+        "lowest_offset_minutes": [
+          -25.3395,
+          -25.3395
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "index_Gies15"
+        ]
+      },
+      {
+        "kic": 4853067,
+        "lowest_offset_minutes": [
+          22.547,
+          22.547
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "extreme_interior"
+        ]
+      },
+      {
+        "kic": 10322582,
+        "lowest_offset_minutes": [
+          -3.6431,
+          -3.6431
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "extreme_interior"
+        ]
+      },
+      {
+        "kic": 3342425,
+        "lowest_offset_minutes": [
+          1.1225,
+          1.1225
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "extreme_interior"
+        ]
+      },
+      {
+        "kic": 2715007,
+        "lowest_offset_minutes": [
+          -11.5082,
+          -11.5082
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "extreme_interior"
+        ]
+      },
+      {
+        "kic": 2695740,
+        "lowest_offset_minutes": [
+          -102.9098,
+          -102.9098
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "at_limit"
+        ]
+      },
+      {
+        "kic": 6205460,
+        "lowest_offset_minutes": [
+          -113.8298,
+          -113.8298
+        ],
+        "support": [
+          "dip",
+          "dip"
+        ],
+        "why": [
+          "at_limit"
+        ]
+      },
+      {
+        "kic": 9851944,
+        "lowest_offset_minutes": [
+          null,
+          null
+        ],
+        "support": [
+          "coverage",
+          "coverage"
+        ],
+        "why": [
+          "disagree"
+        ]
+      }
+    ],
+    "pieces": 30,
+    "products": 15,
+    "raw_bytes": 455100,
+    "rows": 1095
+  },
+  "trials": {
+    "abstain": {
+      "by_group": {},
+      "period_rounding_min": {},
+      "time_shifts": {},
+      "traces": 513
+    },
+    "coin": {
+      "by_group": {
+        "Conroy": {
+          "far_side": 0,
+          "mae_min": 271.091556,
+          "median_min": 184.335837,
+          "n": 478,
+          "p90_min": 631.12968,
+          "within": {
+            "1": 0,
+            "10": 4,
+            "30": 34,
+            "5": 0,
+            "60": 83
+          }
+        },
+        "Conroy/D": {
+          "far_side": 0,
+          "mae_min": 593.283245,
+          "median_min": 436.299833,
+          "n": 65,
+          "p90_min": 1113.852237,
+          "within": {
+            "1": 0,
+            "10": 0,
+            "30": 3,
+            "5": 0,
+            "60": 5
+          }
+        },
+        "Conroy/OC": {
+          "far_side": 0,
+          "mae_min": 189.045467,
+          "median_min": 145.65204,
+          "n": 350,
+          "p90_min": 384.976077,
+          "within": {
+            "1": 0,
+            "10": 4,
+            "30": 31,
+            "5": 0,
+            "60": 73
+          }
+        },
+        "Conroy/SD": {
+          "far_side": 0,
+          "mae_min": 394.483166,
+          "median_min": 260.28144,
+          "n": 63,
+          "p90_min": 752.42088,
+          "within": {
+            "1": 0,
+            "10": 0,
+            "30": 0,
+            "5": 0,
+            "60": 5
+          }
+        },
+        "Conroy/boundary": {
+          "far_side": 0,
+          "mae_min": 297.3016,
+          "median_min": 251.445597,
+          "n": 9,
+          "p90_min": 638.29728,
+          "within": {
+            "1": 0,
+            "10": 0,
+            "30": 0,
+            "5": 0,
+            "60": 0
+          }
+        },
+        "Conroy/high_sigma": {
+          "far_side": 0,
+          "mae_min": 344.176366,
+          "median_min": 207.509763,
+          "n": 205,
+          "p90_min": 783.690487,
+          "within": {
+            "1": 0,
+            "10": 3,
+            "30": 14,
+            "5": 0,
+            "60": 34
+          }
+        },
+        "Conroy/inside": {
+          "far_side": 0,
+          "mae_min": 270.588591,
+          "median_min": 182.152803,
+          "n": 469,
+          "p90_min": 631.12968,
+          "within": {
+            "1": 0,
+            "10": 4,
+            "30": 34,
+            "5": 0,
+            "60": 83
+          }
+        },
+        "Conroy/long": {
+          "far_side": 0,
+          "mae_min": 754.618862,
+          "median_min": 675.631433,
+          "n": 77,
+          "p90_min": 1350.692633,
+          "within": {
+            "1": 0,
+            "10": 0,
+            "30": 0,
+            "5": 0,
+            "60": 4
+          }
+        },
+        "Conroy/low_sigma": {
+          "far_side": 0,
+          "mae_min": 216.211021,
+          "median_min": 156.025447,
+          "n": 273,
+          "p90_min": 436.299833,
+          "within": {
+            "1": 0,
+            "10": 1,
+            "30": 20,
+            "5": 0,
+            "60": 49
+          }
+        },
+        "Conroy/medium": {
+          "far_side": 0,
+          "mae_min": 281.321833,
+          "median_min": 280.35144,
+          "n": 130,
+          "p90_min": 502.420317,
+          "within": {
+            "1": 0,
+            "10": 0,
+            "30": 9,
+            "5": 0,
+            "60": 15
+          }
+        },
+        "Conroy/short": {
+          "far_side": 0,
+          "mae_min": 128.798055,
+          "median_min": 119.454483,
+          "n": 271,
+          "p90_min": 232.91352,
+          "within": {
+            "1": 0,
+            "10": 4,
+            "30": 25,
+            "5": 0,
+            "60": 64
+          }
+        },
+        "Gies": {
+          "far_side": 0,
+          "mae_min": 836.599464,
+          "median_min": 707.303554,
+          "n": 35,
+          "p90_min": 1493.769262,
+          "within": {
+            "1": 0,
+            "10": 0,
+            "30": 0,
+            "5": 0,
+            "60": 0
+          }
+        },
+        "Gies/P": {
+          "far_side": 0,
+          "mae_min": 836.599464,
+          "median_min": 707.303554,
+          "n": 35,
+          "p90_min": 1493.769262,
+          "within": {
+            "1": 0,
+            "10": 0,
+            "30": 0,
+            "5": 0,
+            "60": 0
+          }
+        },
+        "Gies/boundary": {
+          "far_side": 0,
+          "mae_min": 873.24822,
+          "median_min": 873.24822,
+          "n": 1,
+          "p90_min": 873.24822,
+          "within": {
+            "1": 0,
+            "10": 0,
+            "30": 0,
+            "5": 0,
+            "60": 0
+          }
+        },
+        "Gies/high_sigma": {
+          "far_side": 0,
+          "mae_min": 812.736504,
+          "median_min": 812.736504,
+          "n": 1,
+          "p90_min": 812.736504,
+          "within": {
+            "1": 0,
+            "10": 0,
+            "30": 0,
+            "5": 0,
+            "60": 0
+          }
+        },
+        "Gies/inside": {
+          "far_side": 0,
+          "mae_min": 835.521559,
+          "median_min": 697.312792,
+          "n": 34,
+          "p90_min": 1493.769262,
+          "within": {
+            "1": 0,
+            "10": 0,
+            "30": 0,
+            "5": 0,
+            "60": 0
+          }
+        },
+        "Gies/long": {
+          "far_side": 0,
+          "mae_min": 866.525786,
+          "median_min": 755.893282,
+          "n": 33,
+          "p90_min": 1493.769262,
+          "within": {
+            "1": 0,
+            "10": 0,
+            "30": 0,
+            "5": 0,
+            "60": 0
+          }
+        },
+        "Gies/low_sigma": {
+          "far_side": 0,
+          "mae_min": 837.301316,
+          "median_min": 697.312792,
+          "n": 34,
+          "p90_min": 1493.769262,
+          "within": {
+            "1": 0,
+            "10": 0,
+            "30": 0,
+            "5": 0,
+            "60": 0
+          }
+        },
+        "Gies/medium": {
+          "far_side": 0,
+          "mae_min": 342.81515,
+          "median_min": 342.81515,
+          "n": 2,
+          "p90_min": 544.368002,
+          "within": {
+            "1": 0,
+            "10": 0,
+            "30": 0,
+            "5": 0,
+            "60": 0
+          }
+        }
+      },
+      "period_rounding_min": {},
+      "time_shifts": {},
+      "traces": 513
+    },
+    "science": {
+      "by_group": {
+        "Conroy": {
+          "far_side": 24,
+          "mae_min": 66.760372,
+          "median_min": 25.192082,
+          "n": 478,
+          "p90_min": 105.798267,
+          "within": {
+            "1": 13,
+            "10": 118,
+            "30": 270,
+            "5": 60,
+            "60": 379
+          }
+        },
+        "Conroy/D": {
+          "far_side": 3,
+          "mae_min": 92.675593,
+          "median_min": 20.10242,
+          "n": 65,
+          "p90_min": 75.42574,
+          "within": {
+            "1": 2,
+            "10": 18,
+            "30": 42,
+            "5": 9,
+            "60": 55
+          }
+        },
+        "Conroy/OC": {
+          "far_side": 19,
+          "mae_min": 57.212193,
+          "median_min": 25.049543,
+          "n": 350,
+          "p90_min": 107.552193,
+          "within": {
+            "1": 8,
+            "10": 90,
+            "30": 203,
+            "5": 45,
+            "60": 276
+          }
+        },
+        "Conroy/SD": {
+          "far_side": 2,
+          "mae_min": 93.067885,
+          "median_min": 35.09565,
+          "n": 63,
+          "p90_min": 117.478107,
+          "within": {
+            "1": 3,
+            "10": 10,
+            "30": 25,
+            "5": 6,
+            "60": 48
+          }
+        },
+        "Conroy/boundary": {
+          "far_side": 4,
+          "mae_min": 198.610575,
+          "median_min": 53.524827,
+          "n": 9,
+          "p90_min": 503.062583,
+          "within": {
+            "1": 0,
+            "10": 1,
+            "30": 3,
+            "5": 1,
+            "60": 5
+          }
+        },
+        "Conroy/high_sigma": {
+          "far_side": 13,
+          "mae_min": 76.435323,
+          "median_min": 30.764193,
+          "n": 205,
+          "p90_min": 138.435867,
+          "within": {
+            "1": 2,
+            "10": 38,
+            "30": 97,
+            "5": 18,
+            "60": 156
+          }
+        },
+        "Conroy/inside": {
+          "far_side": 20,
+          "mae_min": 64.230197,
+          "median_min": 24.94226,
+          "n": 469,
+          "p90_min": 98.065473,
+          "within": {
+            "1": 13,
+            "10": 117,
+            "30": 267,
+            "5": 59,
+            "60": 374
+          }
+        },
+        "Conroy/long": {
+          "far_side": 4,
+          "mae_min": 130.011131,
+          "median_min": 29.34579,
+          "n": 77,
+          "p90_min": 148.51587,
+          "within": {
+            "1": 0,
+            "10": 14,
+            "30": 39,
+            "5": 7,
+            "60": 55
+          }
+        },
+        "Conroy/low_sigma": {
+          "far_side": 11,
+          "mae_min": 59.495299,
+          "median_min": 21.97006,
+          "n": 273,
+          "p90_min": 84.29326,
+          "within": {
+            "1": 11,
+            "10": 80,
+            "30": 173,
+            "5": 42,
+            "60": 223
+          }
+        },
+        "Conroy/medium": {
+          "far_side": 4,
+          "mae_min": 56.551183,
+          "median_min": 24.325893,
+          "n": 130,
+          "p90_min": 80.32462,
+          "within": {
+            "1": 7,
+            "10": 32,
+            "30": 71,
+            "5": 17,
+            "60": 109
+          }
+        },
+        "Conroy/short": {
+          "far_side": 16,
+          "mae_min": 53.686151,
+          "median_min": 24.94226,
+          "n": 271,
+          "p90_min": 90.3053,
+          "within": {
+            "1": 6,
+            "10": 72,
+            "30": 160,
+            "5": 36,
+            "60": 215
+          }
+        },
+        "Gies": {
+          "far_side": 0,
+          "mae_min": 5.654648,
+          "median_min": 1.247993,
+          "n": 35,
+          "p90_min": 17.433834,
+          "within": {
+            "1": 17,
+            "10": 28,
+            "30": 33,
+            "5": 27,
+            "60": 35
+          }
+        },
+        "Gies/P": {
+          "far_side": 0,
+          "mae_min": 5.654648,
+          "median_min": 1.247993,
+          "n": 35,
+          "p90_min": 17.433834,
+          "within": {
+            "1": 17,
+            "10": 28,
+            "30": 33,
+            "5": 27,
+            "60": 35
+          }
+        },
+        "Gies/boundary": {
+          "far_side": 0,
+          "mae_min": 0.597573,
+          "median_min": 0.597573,
+          "n": 1,
+          "p90_min": 0.597573,
+          "within": {
+            "1": 1,
+            "10": 1,
+            "30": 1,
+            "5": 1,
+            "60": 1
+          }
+        },
+        "Gies/high_sigma": {
+          "far_side": 0,
+          "mae_min": 2.838357,
+          "median_min": 2.838357,
+          "n": 1,
+          "p90_min": 2.838357,
+          "within": {
+            "1": 0,
+            "10": 1,
+            "30": 1,
+            "5": 1,
+            "60": 1
+          }
+        },
+        "Gies/inside": {
+          "far_side": 0,
+          "mae_min": 5.803386,
+          "median_min": 1.338223,
+          "n": 34,
+          "p90_min": 17.433834,
+          "within": {
+            "1": 16,
+            "10": 27,
+            "30": 32,
+            "5": 26,
+            "60": 34
+          }
+        },
+        "Gies/long": {
+          "far_side": 0,
+          "mae_min": 5.875409,
+          "median_min": 1.247993,
+          "n": 33,
+          "p90_min": 17.433834,
+          "within": {
+            "1": 16,
+            "10": 26,
+            "30": 31,
+            "5": 25,
+            "60": 33
+          }
+        },
+        "Gies/low_sigma": {
+          "far_side": 0,
+          "mae_min": 5.73748,
+          "median_min": 1.037781,
+          "n": 34,
+          "p90_min": 17.433834,
+          "within": {
+            "1": 17,
+            "10": 27,
+            "30": 32,
+            "5": 26,
+            "60": 34
+          }
+        },
+        "Gies/medium": {
+          "far_side": 0,
+          "mae_min": 2.012102,
+          "median_min": 2.012102,
+          "n": 2,
+          "p90_min": 3.989993,
+          "within": {
+            "1": 1,
+            "10": 2,
+            "30": 2,
+            "5": 2,
+            "60": 2
+          }
+        }
+      },
+      "period_rounding_min": {
+        "Conroy": [
+          2.26332,
+          6.25392
+        ],
+        "Gies": [
+          0.0003636,
+          0.001039
+        ]
+      },
+      "time_shifts": {
+        "Conroy": {
+          "-67.184": 62,
+          "0": 60,
+          "67.184": 63,
+          "no_clock_adjustment": 63
+        },
+        "Gies": {
+          "-67.184": 26,
+          "0": 27,
+          "67.184": 25,
+          "no_clock_adjustment": 25
+        }
+      },
+      "traces": 513
+    }
+  }
+}

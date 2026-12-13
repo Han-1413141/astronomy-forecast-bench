@@ -1,0 +1,214 @@
+{
+  "partitions": [
+    {
+      "family": "Conroy",
+      "split": "holdout",
+      "strata": {
+        "D": {
+          "abstained": 65,
+          "answered": 0,
+          "bias_min": null,
+          "conditional_score": null,
+          "coverage": 0.0,
+          "event_macro": 0.0,
+          "events": 65,
+          "hit_by_min": {
+            "1": 0.0,
+            "10": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_min": null,
+          "mean_score": 0.0,
+          "median_abs_min": null,
+          "missing": 0,
+          "n": 65,
+          "net_utility": 0.0,
+          "p90_min": null,
+          "strict_hits": 0,
+          "timed": 0
+        },
+        "OC": {
+          "abstained": 350,
+          "answered": 0,
+          "bias_min": null,
+          "conditional_score": null,
+          "coverage": 0.0,
+          "event_macro": 0.0,
+          "events": 350,
+          "hit_by_min": {
+            "1": 0.0,
+            "10": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_min": null,
+          "mean_score": 0.0,
+          "median_abs_min": null,
+          "missing": 0,
+          "n": 350,
+          "net_utility": 0.0,
+          "p90_min": null,
+          "strict_hits": 0,
+          "timed": 0
+        },
+        "SD": {
+          "abstained": 63,
+          "answered": 0,
+          "bias_min": null,
+          "conditional_score": null,
+          "coverage": 0.0,
+          "event_macro": 0.0,
+          "events": 63,
+          "hit_by_min": {
+            "1": 0.0,
+            "10": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_min": null,
+          "mean_score": 0.0,
+          "median_abs_min": null,
+          "missing": 0,
+          "n": 63,
+          "net_utility": 0.0,
+          "p90_min": null,
+          "strict_hits": 0,
+          "timed": 0
+        }
+      },
+      "summary": {
+        "abstained": 478,
+        "answered": 0,
+        "bias_min": null,
+        "conditional_score": null,
+        "coverage": 0.0,
+        "event_ci95": [
+          0.0,
+          0.0
+        ],
+        "event_macro": 0.0,
+        "events": 478,
+        "hit_by_min": {
+          "1": 0.0,
+          "10": 0.0,
+          "30": 0.0,
+          "5": 0.0,
+          "60": 0.0
+        },
+        "invalid": 0,
+        "mae_min": null,
+        "mean_score": 0.0,
+        "median_abs_min": null,
+        "missing": 0,
+        "n": 478,
+        "net_utility": 0.0,
+        "p90_min": null,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": null,
+            "covered_items": 478,
+            "macro": 0.0,
+            "max_rows_per_block": 375,
+            "n": 5
+          },
+          "epoch_year_block": {
+            "block_ci95": null,
+            "covered_items": 478,
+            "macro": 0.0,
+            "max_rows_per_block": 478,
+            "n": 1
+          }
+        },
+        "strict_hits": 0,
+        "timed": 0
+      },
+      "track": "kepler_eb"
+    },
+    {
+      "family": "Gies",
+      "split": "holdout",
+      "strata": {
+        "P": {
+          "abstained": 35,
+          "answered": 0,
+          "bias_min": null,
+          "conditional_score": null,
+          "coverage": 0.0,
+          "event_macro": 0.0,
+          "events": 35,
+          "hit_by_min": {
+            "1": 0.0,
+            "10": 0.0,
+            "30": 0.0,
+            "5": 0.0,
+            "60": 0.0
+          },
+          "invalid": 0,
+          "mae_min": null,
+          "mean_score": 0.0,
+          "median_abs_min": null,
+          "missing": 0,
+          "n": 35,
+          "net_utility": 0.0,
+          "p90_min": null,
+          "strict_hits": 0,
+          "timed": 0
+        }
+      },
+      "summary": {
+        "abstained": 35,
+        "answered": 0,
+        "bias_min": null,
+        "conditional_score": null,
+        "coverage": 0.0,
+        "event_ci95": [
+          0.0,
+          0.0
+        ],
+        "event_macro": 0.0,
+        "events": 35,
+        "hit_by_min": {
+          "1": 0.0,
+          "10": 0.0,
+          "30": 0.0,
+          "5": 0.0,
+          "60": 0.0
+        },
+        "invalid": 0,
+        "mae_min": null,
+        "mean_score": 0.0,
+        "median_abs_min": null,
+        "missing": 0,
+        "n": 35,
+        "net_utility": 0.0,
+        "p90_min": null,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": null,
+            "covered_items": 35,
+            "macro": 0.0,
+            "max_rows_per_block": 13,
+            "n": 4
+          },
+          "epoch_year_block": {
+            "block_ci95": null,
+            "covered_items": 35,
+            "macro": 0.0,
+            "max_rows_per_block": 35,
+            "n": 1
+          }
+        },
+        "strict_hits": 0,
+        "timed": 0
+      },
+      "track": "kepler_eb"
+    }
+  ]
+}

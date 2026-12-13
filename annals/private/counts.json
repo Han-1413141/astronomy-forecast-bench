@@ -1,0 +1,18 @@
+{
+  "book_sha256": "78f74525d7c5636a4401be55deea8c9c98ab280048315a6a91f4df7f79fb573f",
+  "by_evidence": {
+    "capital": 4,
+    "direct": 8
+  },
+  "groups": 12,
+  "independent_capital_areas": 2,
+  "max_date_link_error_s": 58.96,
+  "negative": 5,
+  "positive": 7,
+  "primary_page_file_count": 0,
+  "questions": 12,
+  "rejected": 6,
+  "rejected_sha256": "0e81f943c066be2c866721b84ca626f8845bf6f1f1c1719622337a8a27a687d4",
+  "text_digest_count": 12,
+  "version": "1.0.0"
+}

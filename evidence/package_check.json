@@ -1,0 +1,111 @@
+{
+  "archived_runs": {
+    "scored": 37
+  },
+  "attempts": {
+    "first": 36,
+    "retry": 1
+  },
+  "observations_by_split": {
+    "dev": 2004,
+    "holdout": 5512,
+    "test": 3616
+  },
+  "suites": {
+    "annals": {
+      "by_split": {
+        "history": 12
+      },
+      "groups": 12,
+      "keys_sha256": "1ccc05d3e62ac14a37ed8e5fe0e052d2c7f823732569bb4fe8bf3a63131e33de",
+      "questions": 12,
+      "questions_sha256": "2828665693697db93bd90435bdd23e584fb88a13ad58b43eb268feaed8619c07"
+    },
+    "asteroid": {
+      "by_split": {
+        "holdout": 1862
+      },
+      "groups": 1862,
+      "keys_sha256": "d7d6f7807b68cefe7520f09d8643b5dc537573b49afd185153397af6ea6d5a0d",
+      "questions": 1862,
+      "questions_sha256": "3f4aeecfd4fe7cb96124b8699b503af76ba8fde636b5b2d7882264882bc542af"
+    },
+    "binary": {
+      "by_split": {
+        "test": 82
+      },
+      "groups": 82,
+      "keys_sha256": "6fa643118bdf92e58723d4edfb6cf798c069bc2ca125432a43d961312c8753b8",
+      "questions": 82,
+      "questions_sha256": "f6cc3357dd5fe653b62cb149c93cbb120965856b79e8a2c30e6ef5622dce7826"
+    },
+    "history": {
+      "by_split": {
+        "history": 29
+      },
+      "groups": 29,
+      "keys_sha256": "2f97b52f33f9c8db137dc500bf13a311f2c3d2bd7b75030d58cef5dae8f99452",
+      "questions": 29,
+      "questions_sha256": "dc9eaa188d87b36454943520eaeae8ad8e089fb3e978aaf9c0484749aef96c3d"
+    },
+    "kepler_eb": {
+      "by_split": {
+        "holdout": 513
+      },
+      "groups": 513,
+      "keys_sha256": "9844d0934a6b36451ee92ad588a4372bd7ab8669f706886212dabc49d62ab56d",
+      "questions": 513,
+      "questions_sha256": "a5e37c78dc9b25b7319627a0a74a6e1095137c5a63f21442c9aacdbe5b795a51"
+    },
+    "knowledge": {
+      "by_split": {
+        "dev": 40,
+        "holdout": 59,
+        "test": 52
+      },
+      "groups": 151,
+      "keys_sha256": "f403566ad3e2e16b086620df2e10d65e8b9cc54a2650c9a7079699fe41d29d00",
+      "questions": 151,
+      "questions_sha256": "24bbc4135d1dd030e61c4b8e12b48516c597364c92fff127b74e9371f9aec24d"
+    },
+    "koyomi": {
+      "by_split": {
+        "history": 74
+      },
+      "groups": 37,
+      "keys_sha256": "f259d1ab80328ead51226e00b9b65b1e141e69d732b392b49e92786eaf26a0d5",
+      "questions": 74,
+      "questions_sha256": "83a6546ef7828e0d46fda10ca48e381fb43efa8a850ea0df861d38cf6c16653e"
+    },
+    "observations": {
+      "by_split": {
+        "dev": 2004,
+        "holdout": 3137,
+        "test": 3474
+      },
+      "groups": 5488,
+      "keys_sha256": "51031d44fe17dd40329ad22614f6556348be7d33bc889aeee3feea58c08b7f1d",
+      "questions": 8615,
+      "questions_sha256": "e83fb1b708443113a24fbb9504f345ae7c6b8b5ec329954eca1d5cffea9d9993"
+    },
+    "reference": {
+      "by_split": {
+        "reference": 60
+      },
+      "groups": 60,
+      "keys_sha256": "67dad096c25074c9ca713e8c4d5b361fe03f69b0535ff47ad46eee149543e874",
+      "questions": 60,
+      "questions_sha256": "7a4c867a71ec5b6c48dd9a1f3ac3ec40b764c4e057b48c9711fa2c1c8a43b0a9"
+    },
+    "satellites": {
+      "by_split": {
+        "test": 60
+      },
+      "groups": 60,
+      "keys_sha256": "7e5b1e7da1c346d25ebda3f8cbf1c35d9d732a1c76ac1407f3ad7bd091df71d4",
+      "questions": 60,
+      "questions_sha256": "6fe8a75d185834ea4820fdbb08bd737212aaf08d577fdfd840b568e1df948087"
+    }
+  },
+  "unique_ids": 11458
+}

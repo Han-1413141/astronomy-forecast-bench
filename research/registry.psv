@@ -1,0 +1,35 @@
+# 家族|文献标识与定位|许可和保存范围|查阅件。逐题定位见各卷 keys.jsonl
+Yallop|B. D. Yallop, HMNAO Technical Note 69，表 4 第 17 列 BES|原版权，按定位取回|yallop.pdf
+KACST|Alrefay et al., 2018Obs...138..267A，表 I、II|原版权，按定位取回|alrefay.pdf
+crescent-table|Emma Alexander, mphys-moon，commit 84f75cae022852899e4b31817d6e59e60bced44e 的数据转录|MIT，保留 gh-license.txt。原始论文权利另计|alrefay.csv yallop.csv gh-license.txt
+Odeh|M. S. Odeh, Experimental Astronomy 18, 39–64，DOI 10.1007/s10686-005-9002-5，第 61 页式 11 和分类|原版权，仅用于程序参照|odeh.pdf
+ICOP|International Astronomical Center，观测月索引。单页见 icop_requests.jsonl|IAC 保留版权。来源页、个人署名、叙述不分发|icop-archive.htm
+GeoNames|GeoNames geographical database，地理位置与行政区校验，使用时按地名编号定位|CC BY 4.0，保留署名和原文件。题面仅取整地理位置|cities5000.zip countries.txt CN.zip MA.zip PS.zip MY.zip IQ.zip SA.zip DZ.zip license-geo.txt
+ICOP-place|Muhamad Syazwan 等，Mendeley Data，DOI 10.17632/rs994bxgc4.1，只辅助核地名|CC BY 4.0，保留署名、DOI 和改动说明|hilal.csv
+VI132C|Herald 等，CDS VI/132C lunarocc，月掩星原始记录和位置角，recno 为主键|CDS 合同及原编者权利。仅给筛选事实、查询及行摘要|occ_obs.tsv occ_old.tsv occ_axis.tsv CDS-iota.html licCDS.html
+XZ80Q|Herald, XZ Catalog of Zodiacal Stars，CDS I/291，XZ 编号|CDS 及原表权利，按查询取回|stars.tsv stars_faint.tsv xzmeta.html
+Hipparcos|ESA, 1997，CDS I/239，HIP 编号，历元 J1991.25|ESA 及原表权利，按查询取回|hip_all.tsv orig-hip.pdf hipparcos-esa.html
+SAO|Smithsonian Astrophysical Observatory 星表，J2000 位置，CDS I/131A 与 NASA ADC 说明|原编者权利，按查询取回|sao_area.tsv sao1991.pdf
+Kepler-early|Batalha et al., ApJS 204:24，DOI 10.1088/0067-0049/204/2/24，表 9，开普勒计时补偿及发布日期|AAS 旧文，按定位取回|bat3.txt v8-arxiv.pdf k8-time.html NEA2013.html
+Kepler-late|Holczer et al., ApJS 225:9，DOI 10.3847/0067-0049/225/1/9，表 2、3|AAS 旧文，按定位取回|k9-2.txt k9-3.txt v9-arxiv.pdf astronews.html
+TESS|Ivshina & Winn, ApJS 259:62，DOI 10.3847/1538-4365/ac545b，表 1 至表 4|CC BY 4.0，保留作者和 DOI。以表 4 的 This work 记录作真值|tess1.txt tess2.txt tess3.txt tess4.txt
+NEA|NASA Exoplanet Archive，Planetary Systems，DOI 10.26133/NEA12，逐条保留 ADS 编号、发表月和数据发布日期|NASA Exoplanet Archive, operated by Caltech under contract with NASA。原始论文各自权利，按查询取回|nasa_ps.csv NEAdoi.html nea_ack.html
+EPW|Exoplanet Watch, NASA/JPL & AAVSO，2025-09-09 结果快照，按 target 与 measurement_id 定位|本地研究。发表使用其数据的论文须遵守观察者和处理者共同署名、论文引用与致谢要求，原始 JSON 不分发|epw_all.json epwportal.html epw_faq.html aavsoformat.html
+NSDC|Observatoire de Paris IMCCE, NSDC，行星卫星互掩互食活动页面和原始测光|按 NSDC、各观测者与论文原版权，取回核对|phemunsdc.html phemus.html mutual/guide.txt
+PHEMU85|IMCCE PHEMU85，原始计时表和曲线压缩包|原作者、观测站权利，取回核对|mutual/phemu85-data.txt mutual/phemu85_readme.txt mutual/phemu85.pdf mutual/lc85.zip
+PHEMU91|Arlot 等，DOI 10.1051/aas:1997231，站表及原始曲线，与 CDS 表核校日期|原作者、观测站权利，取回核对。站表另见 mutual_sites91.psv|mutual/phemu91.data.txt mutual/phemu91.readme.txt mutual/phemu91doi.json mutual/c91obs.tsv mutual/lc91.zip
+PHEMU97|IMCCE PHEMU97，原始计时表及观测曲线|原作者、观测站权利，取回核对|mutual/data1-phemu97.txt mutual/README_PHEMU97.txt mutual/phemu97doi.json mutual/lc97.zip
+PHEMU03|IMCCE PHEMU03，站表 2、表 3，CDS 观测表及光变曲线|原作者、观测站权利，取回核对|phemu03.pdf mutual/tables-catal-phemu03.pdf mutual/README_PHEMU03.txt mutual/c03obs.tsv mutual/lc03.zip mutual/campaign03.txt
+PHEMU09|IMCCE PHEMU09，表 6、台站及测光曲线|原作者、观测站权利，取回核对|mutual/README_PHEMU09.txt mutual/obs2009t6.txt mutual/lc09sites.txt mutual/lc09.zip
+PHEMU15|Arlot 等，DOI 10.1093/mnras/stx2957，测光与台站表，影子预报对照|原作者、观测站权利，取回核对|phemu15.pdf mutual/phemu15-astrom.html mutual/phemu15-explan2_e.htm mutual/phemu15via.html mutual/phemu2015-all.txt mutual/lc15.zip
+JPL|NASA/JPL Solar System Dynamics，卫星物理参数、Horizons 输出定义和复用说明|SSD FAQ 说明其数据属公有领域，保留出处。原网站文字和标志除外|satellite_radii.html jplapi.html ssd_faq.html horizonsmanual.html
+USNO|US Navy，Astronomical Applications Department，Solar Eclipse Calculator API 文档|仅存美国政府公开计算结果，参照 17 USC §105，不含商标和第三方网页内容|usnoapi.html rights_usno.html usc105.html
+Byzantine|Hayakawa 等，PASP，DOI 10.1088/1538-3873/ac6b56，表 1 和正文分节|论文 CC BY 3.0，分离网页模板，仅保留必要事实|byz.html
+Rotation|Stephenson, Morrison & Hohenkerk，DOI 10.1098/rspa.2016.0404，2016 年补遗|Royal Society Figshare 元数据标注 CC BY 4.0，保留原文及 MD5 依据|rs-supp.pdf rs-supp.zip fig-4290866.json fig-4290869.json
+Rotation-update|Morrison 等，DOI 10.1098/rspa.2020.0776，补遗|Royal Society Figshare 元数据标注 CC BY 4.0，保留原文及 MD5 依据|rs2020.pdf fig13885863.zip fig-13885860.json fig-13885863.json
+AncientChina|春秋日食，DOI 10.3847/2041-8213/ae0461，曲阜全食判读|网页含第三方内容，仅保留必要事实与定位|early709.html
+Japan|Sôma 等，京都观测，p.284 §5.1|原作者权利，取回核对|nagaoka.pdf
+Ming|《天文学报》，DOI 10.15940/j.cnki.0001-5245.2019.04.002，明代日食逐条勘核|原作者权利，取回核对|ming.pdf
+Method|GIFT-Eval arXiv:2410.10393，按数据源与预测跨度独立报告|方法参照，原文取回|gifteval.html
+Method-Astro|An astronomical question answering dataset for evaluating large language models，PMC11920588|仅作评测设计参照，不复制问答，按原许可取回|astroqa_ePMC.xml
+Engine|Don Cross，Astronomy Engine v2.1.19，PyPI wheel|MIT，包内保留 LICENSE 和署名|astronomy.json

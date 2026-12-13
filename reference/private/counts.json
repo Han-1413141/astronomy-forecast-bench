@@ -1,0 +1,16 @@
+{
+  "families": [
+    {
+      "family": "USNO",
+      "groups": 60,
+      "n": 60,
+      "split": "reference",
+      "station_maxima": 158,
+      "station_opportunities": 1140,
+      "track": "eclipse"
+    }
+  ],
+  "groups": 60,
+  "questions": 60,
+  "version": "0.6.0"
+}

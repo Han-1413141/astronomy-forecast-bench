@@ -1,0 +1,13 @@
+{
+  "archived": 20,
+  "assets": 176,
+  "by_family": {
+    "Euraster": 29,
+    "I/245": 2,
+    "JPL": 20,
+    "UCAC4": 13,
+    "URAT1": 6,
+    "VizieR": 106
+  },
+  "sha256": "af92fa4d5478c3f06c2b6fcaf415a2bdf2450badad5b161e21aea7177e69cc13"
+}

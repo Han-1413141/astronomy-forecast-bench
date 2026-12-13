@@ -1,0 +1,214 @@
+{
+  "partitions": [
+    {
+      "family": "Conroy",
+      "split": "holdout",
+      "strata": {
+        "D": {
+          "abstained": 0,
+          "answered": 65,
+          "bias_min": 5.372578,
+          "conditional_score": 0.138462,
+          "coverage": 1.0,
+          "event_macro": 0.138462,
+          "events": 65,
+          "hit_by_min": {
+            "1": 0.030769,
+            "10": 0.276923,
+            "30": 0.646154,
+            "5": 0.138462,
+            "60": 0.846154
+          },
+          "invalid": 0,
+          "mae_min": 92.675593,
+          "mean_score": 0.138462,
+          "median_abs_min": 20.10242,
+          "missing": 0,
+          "n": 65,
+          "net_utility": -0.723077,
+          "p90_min": 75.42574,
+          "strict_hits": 9,
+          "timed": 65
+        },
+        "OC": {
+          "abstained": 0,
+          "answered": 350,
+          "bias_min": 6.572092,
+          "conditional_score": 0.128571,
+          "coverage": 1.0,
+          "event_macro": 0.128571,
+          "events": 350,
+          "hit_by_min": {
+            "1": 0.022857,
+            "10": 0.257143,
+            "30": 0.58,
+            "5": 0.128571,
+            "60": 0.788571
+          },
+          "invalid": 0,
+          "mae_min": 57.212193,
+          "mean_score": 0.128571,
+          "median_abs_min": 25.049543,
+          "missing": 0,
+          "n": 350,
+          "net_utility": -0.742857,
+          "p90_min": 107.552193,
+          "strict_hits": 45,
+          "timed": 350
+        },
+        "SD": {
+          "abstained": 0,
+          "answered": 63,
+          "bias_min": 41.970312,
+          "conditional_score": 0.095238,
+          "coverage": 1.0,
+          "event_macro": 0.095238,
+          "events": 63,
+          "hit_by_min": {
+            "1": 0.047619,
+            "10": 0.15873,
+            "30": 0.396825,
+            "5": 0.095238,
+            "60": 0.761905
+          },
+          "invalid": 0,
+          "mae_min": 93.067885,
+          "mean_score": 0.095238,
+          "median_abs_min": 35.09565,
+          "missing": 0,
+          "n": 63,
+          "net_utility": -0.809524,
+          "p90_min": 117.478107,
+          "strict_hits": 6,
+          "timed": 63
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 478,
+        "bias_min": 11.074434,
+        "conditional_score": 0.125523,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.094142,
+          0.154812
+        ],
+        "event_macro": 0.125523,
+        "events": 478,
+        "hit_by_min": {
+          "1": 0.027197,
+          "10": 0.246862,
+          "30": 0.564854,
+          "5": 0.125523,
+          "60": 0.792887
+        },
+        "invalid": 0,
+        "mae_min": 66.760372,
+        "mean_score": 0.125523,
+        "median_abs_min": 25.192082,
+        "missing": 0,
+        "n": 478,
+        "net_utility": -0.748954,
+        "p90_min": 105.798267,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": null,
+            "covered_items": 478,
+            "macro": 0.170699,
+            "max_rows_per_block": 375,
+            "n": 5
+          },
+          "epoch_year_block": {
+            "block_ci95": null,
+            "covered_items": 478,
+            "macro": 0.125523,
+            "max_rows_per_block": 478,
+            "n": 1
+          }
+        },
+        "strict_hits": 60,
+        "timed": 478
+      },
+      "track": "kepler_eb"
+    },
+    {
+      "family": "Gies",
+      "split": "holdout",
+      "strata": {
+        "P": {
+          "abstained": 0,
+          "answered": 35,
+          "bias_min": -1.931986,
+          "conditional_score": 0.771429,
+          "coverage": 1.0,
+          "event_macro": 0.771429,
+          "events": 35,
+          "hit_by_min": {
+            "1": 0.485714,
+            "10": 0.8,
+            "30": 0.942857,
+            "5": 0.771429,
+            "60": 1.0
+          },
+          "invalid": 0,
+          "mae_min": 5.654648,
+          "mean_score": 0.771429,
+          "median_abs_min": 1.247993,
+          "missing": 0,
+          "n": 35,
+          "net_utility": 0.542857,
+          "p90_min": 17.433834,
+          "strict_hits": 27,
+          "timed": 35
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 35,
+        "bias_min": -1.931986,
+        "conditional_score": 0.771429,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.628571,
+          0.885714
+        ],
+        "event_macro": 0.771429,
+        "events": 35,
+        "hit_by_min": {
+          "1": 0.485714,
+          "10": 0.8,
+          "30": 0.942857,
+          "5": 0.771429,
+          "60": 1.0
+        },
+        "invalid": 0,
+        "mae_min": 5.654648,
+        "mean_score": 0.771429,
+        "median_abs_min": 1.247993,
+        "missing": 0,
+        "n": 35,
+        "net_utility": 0.542857,
+        "p90_min": 17.433834,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": null,
+            "covered_items": 35,
+            "macro": 0.831197,
+            "max_rows_per_block": 13,
+            "n": 4
+          },
+          "epoch_year_block": {
+            "block_ci95": null,
+            "covered_items": 35,
+            "macro": 0.771429,
+            "max_rows_per_block": 35,
+            "n": 1
+          }
+        },
+        "strict_hits": 27,
+        "timed": 35
+      },
+      "track": "kepler_eb"
+    }
+  ]
+}

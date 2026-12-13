@@ -1,0 +1,75 @@
+{
+  "corrected_cycles": 2,
+  "deduplicated": 2,
+  "early_crosschecks": 376,
+  "excluded": 70,
+  "groups": 82,
+  "jsonl_hash": {
+    "excluded.jsonl.gz": "69e842b67016e374cebfd0004f6b6ee26f47fc0f7400c705a8fbd23f7cf85ee5",
+    "keys.jsonl.gz": "f16a38fc8ac495d915a794c2b8351a7ccfb651782ef45f96c5f42a0a5e32360b",
+    "questions.jsonl.gz": "d34f5dc7e3cfe907871f08d3de558c32b560a8402b6cffa337b8c3923ec31b51",
+    "slices.jsonl.gz": "17aa41dec13de660266ad4856d97ddfa41a98540cbb30473b5f6cc12724fedff"
+  },
+  "later_matched": 6,
+  "manifest_sha256": "24a6f22743f165c54ddeac2d3e8bef45ad82887fceafe19661de6025f369256c",
+  "max_uncertainty_min": 2.4213312,
+  "min_to_old_hosts_arcsec": 517.7724,
+  "observation_sectors": {
+    "49": 1,
+    "50": 7,
+    "51": 1,
+    "52": 10,
+    "53": 4,
+    "54": 7,
+    "55": 3,
+    "56": 3,
+    "57": 2,
+    "59": 3,
+    "60": 3,
+    "61": 10,
+    "62": 2,
+    "63": 4,
+    "64": 4,
+    "66": 2,
+    "67": 4,
+    "68": 6,
+    "70": 1,
+    "71": 1,
+    "74": 1,
+    "75": 1,
+    "76": 2
+  },
+  "old_ps_sha256": "e3790f6c5b05310f5e571d013c7fca3b70ffd43d4652397407e5eed3ef2447ae",
+  "other_kic": 245,
+  "other_tics": 204,
+  "post_c1": 1564,
+  "post_c2": 6621,
+  "protocol": "6bbc813441c565ce86741c447ba0bd43c19e46b19582af42938a073b8af7d4bb",
+  "published_c1_rows": 3610,
+  "questions": 82,
+  "raw_lightcurves": {
+    "conflict": 15,
+    "paired": 9,
+    "single": 18
+  },
+  "reasons": {
+    "仅有后续 C2，未取得 C1 主测时": 2,
+    "单项测时无足量高质量测光，未找到合格的成对测时": 9,
+    "同次高质量测时的两种拟合分歧超过五分钟": 15,
+    "指定窗口没有后续 C1 主食测时": 22,
+    "旧测时对应的主次食或整数轨次不明确": 1,
+    "相同星体或疑似同源光变": 2,
+    "窗口内没有满足门槛的主测时": 19
+  },
+  "solutions_before_cutoff": 152,
+  "support": {
+    "0": 1,
+    "2": 81
+  },
+  "systems": 152,
+  "time_range": [
+    2662.27826399,
+    3390.5006367
+  ],
+  "version": "1.0.0"
+}

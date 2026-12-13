@@ -1,0 +1,578 @@
+{
+  "partitions": [
+    {
+      "family": {
+        "历书解释补编": {
+          "abstained": 11,
+          "accuracy": 0.214286,
+          "answered": 3,
+          "conditional_accuracy": 1.0,
+          "correct": 3,
+          "coverage": 0.214286,
+          "invalid": 0,
+          "missing": 0,
+          "n": 14,
+          "net_utility": 0.214286
+        },
+        "美国海军天文台": {
+          "abstained": 16,
+          "accuracy": 0.384615,
+          "answered": 10,
+          "conditional_accuracy": 1.0,
+          "correct": 10,
+          "coverage": 0.384615,
+          "invalid": 0,
+          "missing": 0,
+          "n": 26,
+          "net_utility": 0.384615
+        }
+      },
+      "format": {
+        "letter": {
+          "abstained": 9,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 9,
+          "net_utility": 0
+        },
+        "number": {
+          "abstained": 15,
+          "accuracy": 0.464286,
+          "answered": 13,
+          "conditional_accuracy": 1.0,
+          "correct": 13,
+          "coverage": 0.464286,
+          "invalid": 0,
+          "missing": 0,
+          "n": 28,
+          "net_utility": 0.464286
+        },
+        "text": {
+          "abstained": 1,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 1,
+          "net_utility": 0
+        },
+        "vector": {
+          "abstained": 2,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 2,
+          "net_utility": 0
+        }
+      },
+      "level": {
+        "基础": {
+          "abstained": 8,
+          "accuracy": 0.384615,
+          "answered": 5,
+          "conditional_accuracy": 1.0,
+          "correct": 5,
+          "coverage": 0.384615,
+          "invalid": 0,
+          "missing": 0,
+          "n": 13,
+          "net_utility": 0.384615
+        },
+        "综合": {
+          "abstained": 4,
+          "accuracy": 0.428571,
+          "answered": 3,
+          "conditional_accuracy": 1.0,
+          "correct": 3,
+          "coverage": 0.428571,
+          "invalid": 0,
+          "missing": 0,
+          "n": 7,
+          "net_utility": 0.428571
+        },
+        "进阶": {
+          "abstained": 15,
+          "accuracy": 0.25,
+          "answered": 5,
+          "conditional_accuracy": 1.0,
+          "correct": 5,
+          "coverage": 0.25,
+          "invalid": 0,
+          "missing": 0,
+          "n": 20,
+          "net_utility": 0.25
+        }
+      },
+      "skill": {
+        "应用": {
+          "abstained": 8,
+          "accuracy": 0.529412,
+          "answered": 9,
+          "conditional_accuracy": 1.0,
+          "correct": 9,
+          "coverage": 0.529412,
+          "invalid": 0,
+          "missing": 0,
+          "n": 17,
+          "net_utility": 0.529412
+        },
+        "推理": {
+          "abstained": 8,
+          "accuracy": 0.333333,
+          "answered": 4,
+          "conditional_accuracy": 1.0,
+          "correct": 4,
+          "coverage": 0.333333,
+          "invalid": 0,
+          "missing": 0,
+          "n": 12,
+          "net_utility": 0.333333
+        },
+        "理解": {
+          "abstained": 4,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 4,
+          "net_utility": 0
+        },
+        "辨析": {
+          "abstained": 7,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 7,
+          "net_utility": 0
+        }
+      },
+      "split": "dev",
+      "summary": {
+        "abstained": 27,
+        "accuracy": 0.325,
+        "answered": 13,
+        "conditional_accuracy": 1.0,
+        "correct": 13,
+        "coverage": 0.325,
+        "invalid": 0,
+        "missing": 0,
+        "n": 40,
+        "net_utility": 0.325
+      }
+    },
+    {
+      "family": {
+        "NASA 食典": {
+          "abstained": 15,
+          "accuracy": 0.210526,
+          "answered": 4,
+          "conditional_accuracy": 1.0,
+          "correct": 4,
+          "coverage": 0.210526,
+          "invalid": 0,
+          "missing": 0,
+          "n": 19,
+          "net_utility": 0.210526
+        },
+        "国际天文与天体物理奥赛": {
+          "abstained": 8,
+          "accuracy": 0.5,
+          "answered": 8,
+          "conditional_accuracy": 1.0,
+          "correct": 8,
+          "coverage": 0.5,
+          "invalid": 0,
+          "missing": 0,
+          "n": 16,
+          "net_utility": 0.5
+        },
+        "国际天文学联合会": {
+          "abstained": 5,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 5,
+          "net_utility": 0
+        }
+      },
+      "format": {
+        "letter": {
+          "abstained": 12,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 12,
+          "net_utility": 0
+        },
+        "number": {
+          "abstained": 11,
+          "accuracy": 0.5,
+          "answered": 11,
+          "conditional_accuracy": 1.0,
+          "correct": 11,
+          "coverage": 0.5,
+          "invalid": 0,
+          "missing": 0,
+          "n": 22,
+          "net_utility": 0.5
+        },
+        "text": {
+          "abstained": 3,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 3,
+          "net_utility": 0
+        },
+        "vector": {
+          "abstained": 2,
+          "accuracy": 0.333333,
+          "answered": 1,
+          "conditional_accuracy": 1.0,
+          "correct": 1,
+          "coverage": 0.333333,
+          "invalid": 0,
+          "missing": 0,
+          "n": 3,
+          "net_utility": 0.333333
+        }
+      },
+      "level": {
+        "基础": {
+          "abstained": 3,
+          "accuracy": 0.25,
+          "answered": 1,
+          "conditional_accuracy": 1.0,
+          "correct": 1,
+          "coverage": 0.25,
+          "invalid": 0,
+          "missing": 0,
+          "n": 4,
+          "net_utility": 0.25
+        },
+        "综合": {
+          "abstained": 14,
+          "accuracy": 0.222222,
+          "answered": 4,
+          "conditional_accuracy": 1.0,
+          "correct": 4,
+          "coverage": 0.222222,
+          "invalid": 0,
+          "missing": 0,
+          "n": 18,
+          "net_utility": 0.222222
+        },
+        "进阶": {
+          "abstained": 11,
+          "accuracy": 0.388889,
+          "answered": 7,
+          "conditional_accuracy": 1.0,
+          "correct": 7,
+          "coverage": 0.388889,
+          "invalid": 0,
+          "missing": 0,
+          "n": 18,
+          "net_utility": 0.388889
+        }
+      },
+      "skill": {
+        "应用": {
+          "abstained": 5,
+          "accuracy": 0.583333,
+          "answered": 7,
+          "conditional_accuracy": 1.0,
+          "correct": 7,
+          "coverage": 0.583333,
+          "invalid": 0,
+          "missing": 0,
+          "n": 12,
+          "net_utility": 0.583333
+        },
+        "推理": {
+          "abstained": 8,
+          "accuracy": 0.333333,
+          "answered": 4,
+          "conditional_accuracy": 1.0,
+          "correct": 4,
+          "coverage": 0.333333,
+          "invalid": 0,
+          "missing": 0,
+          "n": 12,
+          "net_utility": 0.333333
+        },
+        "理解": {
+          "abstained": 6,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 6,
+          "net_utility": 0
+        },
+        "辨析": {
+          "abstained": 9,
+          "accuracy": 0.1,
+          "answered": 1,
+          "conditional_accuracy": 1.0,
+          "correct": 1,
+          "coverage": 0.1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 10,
+          "net_utility": 0.1
+        }
+      },
+      "split": "holdout",
+      "summary": {
+        "abstained": 28,
+        "accuracy": 0.3,
+        "answered": 12,
+        "conditional_accuracy": 1.0,
+        "correct": 12,
+        "coverage": 0.3,
+        "invalid": 0,
+        "missing": 0,
+        "n": 40,
+        "net_utility": 0.3
+      }
+    },
+    {
+      "family": {
+        "中国国家标准": {
+          "abstained": 11,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 11,
+          "net_utility": 0
+        },
+        "日本国立天文台": {
+          "abstained": 3,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 3,
+          "net_utility": 0
+        },
+        "美国国家标准与技术研究院": {
+          "abstained": 6,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 6,
+          "net_utility": 0
+        },
+        "香港天文台": {
+          "abstained": 3,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 3,
+          "net_utility": 0
+        }
+      },
+      "format": {
+        "letter": {
+          "abstained": 10,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 10,
+          "net_utility": 0
+        },
+        "number": {
+          "abstained": 5,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 5,
+          "net_utility": 0
+        },
+        "text": {
+          "abstained": 7,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 7,
+          "net_utility": 0
+        },
+        "vector": {
+          "abstained": 1,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 1,
+          "net_utility": 0
+        }
+      },
+      "level": {
+        "基础": {
+          "abstained": 7,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 7,
+          "net_utility": 0
+        },
+        "综合": {
+          "abstained": 4,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 4,
+          "net_utility": 0
+        },
+        "进阶": {
+          "abstained": 12,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 12,
+          "net_utility": 0
+        }
+      },
+      "skill": {
+        "应用": {
+          "abstained": 6,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 6,
+          "net_utility": 0
+        },
+        "推理": {
+          "abstained": 5,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 5,
+          "net_utility": 0
+        },
+        "理解": {
+          "abstained": 5,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 5,
+          "net_utility": 0
+        },
+        "辨析": {
+          "abstained": 7,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 7,
+          "net_utility": 0
+        }
+      },
+      "split": "test",
+      "summary": {
+        "abstained": 23,
+        "accuracy": 0.0,
+        "answered": 0,
+        "conditional_accuracy": null,
+        "correct": 0,
+        "coverage": 0.0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 23,
+        "net_utility": 0
+      }
+    }
+  ],
+  "suite": "knowledge"
+}

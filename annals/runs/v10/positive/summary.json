@@ -1,0 +1,93 @@
+{
+  "partitions": [
+    {
+      "family": "Joseon",
+      "split": "history",
+      "strata": {
+        "capital": {
+          "abstained": 0,
+          "answered": 4,
+          "balanced_accuracy": 0.5,
+          "conditional_score": 0.25,
+          "coverage": 1.0,
+          "event_macro": 0.25,
+          "events": 4,
+          "fn": 0,
+          "fp": 3,
+          "invalid": 0,
+          "mean_score": 0.25,
+          "missing": 0,
+          "n": 4,
+          "negative": 3,
+          "net_utility": -0.5,
+          "positive": 1,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "strict_hits": 1,
+          "tn": 0,
+          "tp": 1
+        },
+        "direct": {
+          "abstained": 0,
+          "answered": 8,
+          "balanced_accuracy": 0.5,
+          "conditional_score": 0.75,
+          "coverage": 1.0,
+          "event_macro": 0.75,
+          "events": 8,
+          "fn": 0,
+          "fp": 2,
+          "invalid": 0,
+          "mean_score": 0.75,
+          "missing": 0,
+          "n": 8,
+          "negative": 2,
+          "net_utility": 0.5,
+          "positive": 6,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "strict_hits": 6,
+          "tn": 0,
+          "tp": 6
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 12,
+        "balanced_accuracy": 0.5,
+        "conditional_score": 0.583333,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.333333,
+          0.833333
+        ],
+        "event_macro": 0.583333,
+        "events": 12,
+        "fn": 0,
+        "fp": 5,
+        "invalid": 0,
+        "mean_score": 0.583333,
+        "missing": 0,
+        "n": 12,
+        "negative": 5,
+        "net_utility": 0.166667,
+        "positive": 7,
+        "sensitivity": 1.0,
+        "sensitivity_by_group": {
+          "station_block": {
+            "block_ci95": null,
+            "covered_items": 12,
+            "macro": 0.318182,
+            "max_rows_per_block": 11,
+            "n": 2
+          }
+        },
+        "specificity": 0.0,
+        "strict_hits": 7,
+        "tn": 0,
+        "tp": 7
+      },
+      "track": "annals"
+    }
+  ]
+}

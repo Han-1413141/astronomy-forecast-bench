@@ -1,0 +1,19 @@
+{
+  "events": 29,
+  "family": {
+    "AncientChina": 1,
+    "Byzantium": 3,
+    "HistoricalRotation": 20,
+    "Japan": 1,
+    "Ming": 4
+  },
+  "site_grade": {
+    "A": 17,
+    "B": 22
+  },
+  "site_total": {
+    "no": 7,
+    "yes": 32
+  },
+  "sites": 39
+}

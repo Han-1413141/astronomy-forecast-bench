@@ -1,0 +1,121 @@
+{
+  "change_depth": 6,
+  "dist_to_old_min": 58.1224,
+  "dual_points": 50,
+  "dual_systems": 25,
+  "excluded": 771,
+  "former_hosts_sha256": "e3790f6c5b05310f5e571d013c7fca3b70ffd43d4652397407e5eed3ef2447ae",
+  "former_keys_sha256": "6fa643118bdf92e58723d4edfb6cf798c069bc2ca125432a43d961312c8753b8",
+  "groups": 513,
+  "jsonl_hash": {
+    "excluded.jsonl.gz": "29fe7967e438eabd2fd0fc8771f8d2b03d0997af966b4e47777f2e77caef69f8",
+    "keys.jsonl.gz": "da3a85ef4f5a3938210737b83e95fbb9c25a02330859289b16b591ffbfe3ff1a",
+    "questions.jsonl.gz": "85bc4faec30af64d0db5e78983c9a71f5683a0b3ad4e28cc19bbc7691db7666b",
+    "segments.jsonl.gz": "2d4bca6e503d8525a70ece79f526fe2d905f2182b2bdb6bfc6710d812c38f3cc"
+  },
+  "manifest_sha256": "22c23476e892058fd68672021430ccd55bf5a2cdc92d3a1e0a3d560984ca4513",
+  "measurement": {
+    "Conroy": 478,
+    "Gies15": 35
+  },
+  "morphology": {
+    "D": 65,
+    "OC": 350,
+    "P": 35,
+    "SD": 63
+  },
+  "near_pairs": [
+    {
+      "ids": [
+        2305372,
+        2305277
+      ],
+      "phase": 0.30615466970735544,
+      "relative": 0.7303603133061424,
+      "seconds": 95.62285
+    },
+    {
+      "ids": [
+        4074532,
+        4074708
+      ],
+      "phase": 0.10501918475413782,
+      "relative": 0.144493055260587,
+      "seconds": 111.92858
+    },
+    {
+      "ids": [
+        4999260,
+        4999357
+      ],
+      "phase": 0.3805227172416345,
+      "relative": 1.616876646871176,
+      "seconds": 93.73855
+    },
+    {
+      "ids": [
+        5310387,
+        5310435
+      ],
+      "phase": 0.05448234638844738,
+      "relative": 10.165376098680904,
+      "seconds": 28.92073
+    },
+    {
+      "ids": [
+        7118621,
+        7118656
+      ],
+      "phase": 0.3077454507182508,
+      "relative": 0.132769131541237,
+      "seconds": 34.60941
+    }
+  ],
+  "old_hosts": 531,
+  "photometry_spotchecks": 15,
+  "pooled": 1284,
+  "pre_sources": {
+    "Gies12": 41,
+    "Slawson": 687
+  },
+  "prior": 728,
+  "protocol": "3a7ddb031275893071b57dc79323bcd5745889f2c6bfcf2043772899f21e7918",
+  "questions": 513,
+  "reasons": {
+    "两版周期相差超过百分之二": 9,
+    "初始历元的主次食身份有歧义": 13,
+    "反射效应系统": 16,
+    "后期标出多历元": 2,
+    "后期目录不能唯一核对编号": 5,
+    "对应的两篇精确测时相差超过五分钟": 1,
+    "指定时点前后没有完整测时": 35,
+    "早表缺少主食历元": 1,
+    "未能证实相邻两个主食": 2,
+    "椭球变量或尚未分类": 171,
+    "测时不确定度缺失或超过 150 秒": 107,
+    "测时偏差等于反复出现的编目边界值": 23,
+    "缺少可唯一使用的早表编号": 384,
+    "观测与指定时点的先后关系不稳": 2
+  },
+  "rows_in_window": {
+    "Conroy": 2170,
+    "Gies": 1103
+  },
+  "separate_days": 6,
+  "timing_check": {
+    "comparison": "J/AJ/147/45/Table1",
+    "earlier_window": [
+      56220,
+      56248
+    ],
+    "matched": 441,
+    "measurement": "J/AJ/150/178/Table2",
+    "median_abs_seconds": {
+      "add": 45.9644,
+      "computed": 105.2352,
+      "subtract": 209.6062
+    },
+    "systems": 27
+  },
+  "version": "1.0.0"
+}

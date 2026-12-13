@@ -1,0 +1,644 @@
+{
+  "partitions": [
+    {
+      "family": {
+        "历书解释补编": {
+          "abstained": 4,
+          "accuracy": 0.714286,
+          "answered": 10,
+          "conditional_accuracy": 1.0,
+          "correct": 10,
+          "coverage": 0.714286,
+          "invalid": 0,
+          "missing": 0,
+          "n": 14,
+          "net_utility": 0.714286
+        },
+        "美国海军天文台": {
+          "abstained": 8,
+          "accuracy": 0.692308,
+          "answered": 18,
+          "conditional_accuracy": 1.0,
+          "correct": 18,
+          "coverage": 0.692308,
+          "invalid": 0,
+          "missing": 0,
+          "n": 26,
+          "net_utility": 0.692308
+        }
+      },
+      "format": {
+        "letter": {
+          "abstained": 9,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 9,
+          "net_utility": 0
+        },
+        "number": {
+          "abstained": 2,
+          "accuracy": 0.928571,
+          "answered": 26,
+          "conditional_accuracy": 1.0,
+          "correct": 26,
+          "coverage": 0.928571,
+          "invalid": 0,
+          "missing": 0,
+          "n": 28,
+          "net_utility": 0.928571
+        },
+        "text": {
+          "abstained": 1,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 1,
+          "net_utility": 0
+        },
+        "vector": {
+          "abstained": 0,
+          "accuracy": 1.0,
+          "answered": 2,
+          "conditional_accuracy": 1.0,
+          "correct": 2,
+          "coverage": 1.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 2,
+          "net_utility": 1
+        }
+      },
+      "level": {
+        "基础": {
+          "abstained": 3,
+          "accuracy": 0.769231,
+          "answered": 10,
+          "conditional_accuracy": 1.0,
+          "correct": 10,
+          "coverage": 0.769231,
+          "invalid": 0,
+          "missing": 0,
+          "n": 13,
+          "net_utility": 0.769231
+        },
+        "综合": {
+          "abstained": 1,
+          "accuracy": 0.857143,
+          "answered": 6,
+          "conditional_accuracy": 1.0,
+          "correct": 6,
+          "coverage": 0.857143,
+          "invalid": 0,
+          "missing": 0,
+          "n": 7,
+          "net_utility": 0.857143
+        },
+        "进阶": {
+          "abstained": 8,
+          "accuracy": 0.6,
+          "answered": 12,
+          "conditional_accuracy": 1.0,
+          "correct": 12,
+          "coverage": 0.6,
+          "invalid": 0,
+          "missing": 0,
+          "n": 20,
+          "net_utility": 0.6
+        }
+      },
+      "skill": {
+        "应用": {
+          "abstained": 0,
+          "accuracy": 1.0,
+          "answered": 17,
+          "conditional_accuracy": 1.0,
+          "correct": 17,
+          "coverage": 1.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 17,
+          "net_utility": 1
+        },
+        "推理": {
+          "abstained": 3,
+          "accuracy": 0.75,
+          "answered": 9,
+          "conditional_accuracy": 1.0,
+          "correct": 9,
+          "coverage": 0.75,
+          "invalid": 0,
+          "missing": 0,
+          "n": 12,
+          "net_utility": 0.75
+        },
+        "理解": {
+          "abstained": 3,
+          "accuracy": 0.25,
+          "answered": 1,
+          "conditional_accuracy": 1.0,
+          "correct": 1,
+          "coverage": 0.25,
+          "invalid": 0,
+          "missing": 0,
+          "n": 4,
+          "net_utility": 0.25
+        },
+        "辨析": {
+          "abstained": 6,
+          "accuracy": 0.142857,
+          "answered": 1,
+          "conditional_accuracy": 1.0,
+          "correct": 1,
+          "coverage": 0.142857,
+          "invalid": 0,
+          "missing": 0,
+          "n": 7,
+          "net_utility": 0.142857
+        }
+      },
+      "source_sensitivity": {
+        "accuracy_without_family": {
+          "历书解释补编": 0.692308,
+          "美国海军天文台": 0.714286
+        },
+        "families": 2,
+        "macro_accuracy": 0.703297
+      },
+      "split": "dev",
+      "summary": {
+        "abstained": 12,
+        "accuracy": 0.7,
+        "answered": 28,
+        "conditional_accuracy": 1.0,
+        "correct": 28,
+        "coverage": 0.7,
+        "invalid": 0,
+        "missing": 0,
+        "n": 40,
+        "net_utility": 0.7
+      }
+    },
+    {
+      "family": {
+        "IAU SOFA": {
+          "abstained": 7,
+          "accuracy": 0.631579,
+          "answered": 12,
+          "conditional_accuracy": 1.0,
+          "correct": 12,
+          "coverage": 0.631579,
+          "invalid": 0,
+          "missing": 0,
+          "n": 19,
+          "net_utility": 0.631579
+        },
+        "NASA 食典": {
+          "abstained": 10,
+          "accuracy": 0.473684,
+          "answered": 9,
+          "conditional_accuracy": 1.0,
+          "correct": 9,
+          "coverage": 0.473684,
+          "invalid": 0,
+          "missing": 0,
+          "n": 19,
+          "net_utility": 0.473684
+        },
+        "国际天文与天体物理奥赛": {
+          "abstained": 4,
+          "accuracy": 0.75,
+          "answered": 12,
+          "conditional_accuracy": 1.0,
+          "correct": 12,
+          "coverage": 0.75,
+          "invalid": 0,
+          "missing": 0,
+          "n": 16,
+          "net_utility": 0.75
+        },
+        "国际天文学联合会": {
+          "abstained": 1,
+          "accuracy": 0.8,
+          "answered": 4,
+          "conditional_accuracy": 1.0,
+          "correct": 4,
+          "coverage": 0.8,
+          "invalid": 0,
+          "missing": 0,
+          "n": 5,
+          "net_utility": 0.8
+        }
+      },
+      "format": {
+        "letter": {
+          "abstained": 16,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 16,
+          "net_utility": 0
+        },
+        "number": {
+          "abstained": 2,
+          "accuracy": 0.935484,
+          "answered": 29,
+          "conditional_accuracy": 1.0,
+          "correct": 29,
+          "coverage": 0.935484,
+          "invalid": 0,
+          "missing": 0,
+          "n": 31,
+          "net_utility": 0.935484
+        },
+        "text": {
+          "abstained": 2,
+          "accuracy": 0.333333,
+          "answered": 1,
+          "conditional_accuracy": 1.0,
+          "correct": 1,
+          "coverage": 0.333333,
+          "invalid": 0,
+          "missing": 0,
+          "n": 3,
+          "net_utility": 0.333333
+        },
+        "vector": {
+          "abstained": 2,
+          "accuracy": 0.777778,
+          "answered": 7,
+          "conditional_accuracy": 1.0,
+          "correct": 7,
+          "coverage": 0.777778,
+          "invalid": 0,
+          "missing": 0,
+          "n": 9,
+          "net_utility": 0.777778
+        }
+      },
+      "level": {
+        "基础": {
+          "abstained": 2,
+          "accuracy": 0.6,
+          "answered": 3,
+          "conditional_accuracy": 1.0,
+          "correct": 3,
+          "coverage": 0.6,
+          "invalid": 0,
+          "missing": 0,
+          "n": 5,
+          "net_utility": 0.6
+        },
+        "综合": {
+          "abstained": 10,
+          "accuracy": 0.666667,
+          "answered": 20,
+          "conditional_accuracy": 1.0,
+          "correct": 20,
+          "coverage": 0.666667,
+          "invalid": 0,
+          "missing": 0,
+          "n": 30,
+          "net_utility": 0.666667
+        },
+        "进阶": {
+          "abstained": 10,
+          "accuracy": 0.583333,
+          "answered": 14,
+          "conditional_accuracy": 1.0,
+          "correct": 14,
+          "coverage": 0.583333,
+          "invalid": 0,
+          "missing": 0,
+          "n": 24,
+          "net_utility": 0.583333
+        }
+      },
+      "skill": {
+        "应用": {
+          "abstained": 2,
+          "accuracy": 0.894737,
+          "answered": 17,
+          "conditional_accuracy": 1.0,
+          "correct": 17,
+          "coverage": 0.894737,
+          "invalid": 0,
+          "missing": 0,
+          "n": 19,
+          "net_utility": 0.894737
+        },
+        "推理": {
+          "abstained": 1,
+          "accuracy": 0.944444,
+          "answered": 17,
+          "conditional_accuracy": 1.0,
+          "correct": 17,
+          "coverage": 0.944444,
+          "invalid": 0,
+          "missing": 0,
+          "n": 18,
+          "net_utility": 0.944444
+        },
+        "理解": {
+          "abstained": 7,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 7,
+          "net_utility": 0
+        },
+        "辨析": {
+          "abstained": 12,
+          "accuracy": 0.2,
+          "answered": 3,
+          "conditional_accuracy": 1.0,
+          "correct": 3,
+          "coverage": 0.2,
+          "invalid": 0,
+          "missing": 0,
+          "n": 15,
+          "net_utility": 0.2
+        }
+      },
+      "source_sensitivity": {
+        "accuracy_without_family": {
+          "IAU SOFA": 0.625,
+          "NASA 食典": 0.7,
+          "国际天文与天体物理奥赛": 0.581395,
+          "国际天文学联合会": 0.611111
+        },
+        "families": 4,
+        "macro_accuracy": 0.663816
+      },
+      "split": "holdout",
+      "summary": {
+        "abstained": 22,
+        "accuracy": 0.627119,
+        "answered": 37,
+        "conditional_accuracy": 1.0,
+        "correct": 37,
+        "coverage": 0.627119,
+        "invalid": 0,
+        "missing": 0,
+        "n": 59,
+        "net_utility": 0.627119
+      }
+    },
+    {
+      "family": {
+        "IERS 地球定向": {
+          "abstained": 6,
+          "accuracy": 0.25,
+          "answered": 2,
+          "conditional_accuracy": 1.0,
+          "correct": 2,
+          "coverage": 0.25,
+          "invalid": 0,
+          "missing": 0,
+          "n": 8,
+          "net_utility": 0.25
+        },
+        "中国国家标准": {
+          "abstained": 7,
+          "accuracy": 0.363636,
+          "answered": 4,
+          "conditional_accuracy": 1.0,
+          "correct": 4,
+          "coverage": 0.363636,
+          "invalid": 0,
+          "missing": 0,
+          "n": 11,
+          "net_utility": 0.363636
+        },
+        "中国科学院紫金山天文台": {
+          "abstained": 8,
+          "accuracy": 0.5,
+          "answered": 8,
+          "conditional_accuracy": 1.0,
+          "correct": 8,
+          "coverage": 0.5,
+          "invalid": 0,
+          "missing": 0,
+          "n": 16,
+          "net_utility": 0.5
+        },
+        "日本国立天文台": {
+          "abstained": 4,
+          "accuracy": 0.428571,
+          "answered": 3,
+          "conditional_accuracy": 1.0,
+          "correct": 3,
+          "coverage": 0.428571,
+          "invalid": 0,
+          "missing": 0,
+          "n": 7,
+          "net_utility": 0.428571
+        },
+        "美国国家标准与技术研究院": {
+          "abstained": 3,
+          "accuracy": 0.5,
+          "answered": 3,
+          "conditional_accuracy": 1.0,
+          "correct": 3,
+          "coverage": 0.5,
+          "invalid": 0,
+          "missing": 0,
+          "n": 6,
+          "net_utility": 0.5
+        },
+        "香港天文台": {
+          "abstained": 2,
+          "accuracy": 0.5,
+          "answered": 2,
+          "conditional_accuracy": 1.0,
+          "correct": 2,
+          "coverage": 0.5,
+          "invalid": 0,
+          "missing": 0,
+          "n": 4,
+          "net_utility": 0.5
+        }
+      },
+      "format": {
+        "letter": {
+          "abstained": 21,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 21,
+          "net_utility": 0
+        },
+        "number": {
+          "abstained": 2,
+          "accuracy": 0.818182,
+          "answered": 9,
+          "conditional_accuracy": 1.0,
+          "correct": 9,
+          "coverage": 0.818182,
+          "invalid": 0,
+          "missing": 0,
+          "n": 11,
+          "net_utility": 0.818182
+        },
+        "text": {
+          "abstained": 6,
+          "accuracy": 0.4,
+          "answered": 4,
+          "conditional_accuracy": 1.0,
+          "correct": 4,
+          "coverage": 0.4,
+          "invalid": 0,
+          "missing": 0,
+          "n": 10,
+          "net_utility": 0.4
+        },
+        "vector": {
+          "abstained": 1,
+          "accuracy": 0.9,
+          "answered": 9,
+          "conditional_accuracy": 1.0,
+          "correct": 9,
+          "coverage": 0.9,
+          "invalid": 0,
+          "missing": 0,
+          "n": 10,
+          "net_utility": 0.9
+        }
+      },
+      "level": {
+        "基础": {
+          "abstained": 7,
+          "accuracy": 0.3,
+          "answered": 3,
+          "conditional_accuracy": 1.0,
+          "correct": 3,
+          "coverage": 0.3,
+          "invalid": 0,
+          "missing": 0,
+          "n": 10,
+          "net_utility": 0.3
+        },
+        "综合": {
+          "abstained": 5,
+          "accuracy": 0.5,
+          "answered": 5,
+          "conditional_accuracy": 1.0,
+          "correct": 5,
+          "coverage": 0.5,
+          "invalid": 0,
+          "missing": 0,
+          "n": 10,
+          "net_utility": 0.5
+        },
+        "进阶": {
+          "abstained": 18,
+          "accuracy": 0.4375,
+          "answered": 14,
+          "conditional_accuracy": 1.0,
+          "correct": 14,
+          "coverage": 0.4375,
+          "invalid": 0,
+          "missing": 0,
+          "n": 32,
+          "net_utility": 0.4375
+        }
+      },
+      "skill": {
+        "应用": {
+          "abstained": 3,
+          "accuracy": 0.8,
+          "answered": 12,
+          "conditional_accuracy": 1.0,
+          "correct": 12,
+          "coverage": 0.8,
+          "invalid": 0,
+          "missing": 0,
+          "n": 15,
+          "net_utility": 0.8
+        },
+        "推理": {
+          "abstained": 4,
+          "accuracy": 0.692308,
+          "answered": 9,
+          "conditional_accuracy": 1.0,
+          "correct": 9,
+          "coverage": 0.692308,
+          "invalid": 0,
+          "missing": 0,
+          "n": 13,
+          "net_utility": 0.692308
+        },
+        "理解": {
+          "abstained": 9,
+          "accuracy": 0.0,
+          "answered": 0,
+          "conditional_accuracy": null,
+          "correct": 0,
+          "coverage": 0.0,
+          "invalid": 0,
+          "missing": 0,
+          "n": 9,
+          "net_utility": 0
+        },
+        "辨析": {
+          "abstained": 14,
+          "accuracy": 0.066667,
+          "answered": 1,
+          "conditional_accuracy": 1.0,
+          "correct": 1,
+          "coverage": 0.066667,
+          "invalid": 0,
+          "missing": 0,
+          "n": 15,
+          "net_utility": 0.066667
+        }
+      },
+      "source_sensitivity": {
+        "accuracy_without_family": {
+          "IERS 地球定向": 0.454545,
+          "中国国家标准": 0.439024,
+          "中国科学院紫金山天文台": 0.388889,
+          "日本国立天文台": 0.422222,
+          "美国国家标准与技术研究院": 0.413043,
+          "香港天文台": 0.416667
+        },
+        "families": 6,
+        "macro_accuracy": 0.423701
+      },
+      "split": "test",
+      "summary": {
+        "abstained": 30,
+        "accuracy": 0.423077,
+        "answered": 22,
+        "conditional_accuracy": 1.0,
+        "correct": 22,
+        "coverage": 0.423077,
+        "invalid": 0,
+        "missing": 0,
+        "n": 52,
+        "net_utility": 0.423077
+      }
+    }
+  ],
+  "suite": "knowledge"
+}

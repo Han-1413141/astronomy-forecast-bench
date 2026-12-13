@@ -1,0 +1,17 @@
+{
+  "checked_months": 938,
+  "excluded": 0,
+  "first": 784,
+  "groups": 37,
+  "last": 1479,
+  "protocol_sha256": "351e54a979e70000b2e282074aca038f7edbb88f72ccbb6151eef970c67e884b",
+  "questions": 74,
+  "strata": {
+    "control": 37,
+    "not_on_first": 2,
+    "plain": 18,
+    "shift_moon": 16,
+    "shift_winter": 1
+  },
+  "version": "1.0.0"
+}

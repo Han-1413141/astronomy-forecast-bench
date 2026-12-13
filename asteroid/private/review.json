@@ -1,0 +1,99 @@
+{
+  "astrometry_rows": 4322,
+  "events": 1862,
+  "omitted": 6268,
+  "station_reports": {
+    "O+": 749,
+    "O-": 3477
+  },
+  "trials": {
+    "coin": {
+      "exact": 610,
+      "exact_balanced_by_presence": 0.260784,
+      "n_negative": 1531,
+      "n_positive": 331,
+      "negative_event_exact": 558,
+      "positive_any": 280,
+      "positive_event_exact": 52,
+      "presence_balanced": 0.605195,
+      "site_balanced": 0.500232,
+      "versus_negative": {
+        "day_ci95": [
+          -0.518848,
+          -0.464509
+        ],
+        "day_macro_gap": -0.490944,
+        "days": 1406,
+        "losses": 973,
+        "same": 837,
+        "wins": 52
+      }
+    },
+    "negative": {
+      "exact": 1531,
+      "exact_balanced_by_presence": 0.5,
+      "n_negative": 1531,
+      "n_positive": 331,
+      "negative_event_exact": 1531,
+      "positive_any": 0,
+      "positive_event_exact": 0,
+      "presence_balanced": 0.5,
+      "site_balanced": 0.5,
+      "versus_negative": {
+        "day_ci95": [
+          0.0,
+          0.0
+        ],
+        "day_macro_gap": 0.0,
+        "days": 1406,
+        "losses": 0,
+        "same": 1862,
+        "wins": 0
+      }
+    },
+    "network": {
+      "exact": 350,
+      "exact_balanced_by_presence": 0.168768,
+      "n_negative": 1531,
+      "n_positive": 331,
+      "negative_event_exact": 304,
+      "positive_any": 189,
+      "positive_event_exact": 46,
+      "presence_balanced": 0.38478,
+      "site_balanced": 0.447793,
+      "versus_negative": {
+        "day_ci95": [
+          -0.648815,
+          -0.59559
+        ],
+        "day_macro_gap": -0.622392,
+        "days": 1406,
+        "losses": 1227,
+        "same": 589,
+        "wins": 46
+      }
+    },
+    "science": {
+      "exact": 1517,
+      "exact_balanced_by_presence": 0.5049,
+      "n_negative": 1531,
+      "n_positive": 331,
+      "negative_event_exact": 1509,
+      "positive_any": 28,
+      "positive_event_exact": 8,
+      "presence_balanced": 0.535111,
+      "site_balanced": 0.512785,
+      "versus_negative": {
+        "day_ci95": [
+          -0.014284,
+          -0.001304
+        ],
+        "day_macro_gap": -0.007764,
+        "days": 1406,
+        "losses": 22,
+        "same": 1832,
+        "wins": 8
+      }
+    }
+  }
+}

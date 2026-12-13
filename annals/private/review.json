@@ -1,0 +1,42 @@
+{
+  "keys_sha256": "1ccc05d3e62ac14a37ed8e5fe0e052d2c7f823732569bb4fe8bf3a63131e33de",
+  "local_entire_primary_pages": 0,
+  "questions_sha256": "2828665693697db93bd90435bdd23e584fb88a13ad58b43eb268feaed8619c07",
+  "reading_counts": {
+    "capital/False": 3,
+    "capital/True": 1,
+    "direct/False": 2,
+    "direct/True": 6
+  },
+  "records": 12,
+  "trials": {
+    "coin": {
+      "matched": {
+        "capital": 1,
+        "direct": 2
+      },
+      "total_hits": 3
+    },
+    "negative": {
+      "matched": {
+        "capital": 3,
+        "direct": 2
+      },
+      "total_hits": 5
+    },
+    "positive": {
+      "matched": {
+        "capital": 1,
+        "direct": 6
+      },
+      "total_hits": 7
+    },
+    "science": {
+      "matched": {
+        "capital": 4,
+        "direct": 8
+      },
+      "total_hits": 12
+    }
+  }
+}

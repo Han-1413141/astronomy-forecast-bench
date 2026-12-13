@@ -1,0 +1,41 @@
+# 代码|资料家族|划分|查阅件|题源|许可及使用界限
+GB|中国国家标准|test|CNGB.pdf|GB/T 33661—2017 农历的编算和颁行，2017-09-01 实施。国家标准全文公开系统 E107EA4DE9725EDF819F33C60A44B296 核对元数据，条款据扫描件|国标原件仅供查阅，题面独立撰写，不散发扫描件
+HK1|香港天文台|test|HKterm.html|香港天文台《二十四节气》图一、表一|政府网页版权，引用条目及数值，提供链接
+HK2|香港天文台|test|HKyear.html|香港天文台许大伟《今夕是何年？》2018 年 4 月|政府网页版权，概述制度，提供链接
+JP1|日本国立天文台|test|JP2033.html|国立天文台「閏月が定まらない？ 2033年の中秋の名月やいつに」2023-08-29|依原页署名，给出索引和自行表述的解释
+JP2|日本国立天文台|test|JPold.html|国立天文台「旧暦」ってなに？|依原页署名，给出索引和自行表述的解释
+ES|历书解释补编|dev|USbook.pdf|Explanatory Supplement to the Astronomical Almanac 第三版第 15 章 Calendars，585–624 页|图书章节只供查阅，保留章节与页码
+RST|美国海军天文台|dev|USrise.html|USNO Astronomical Applications, Rise, Set, and Twilight Definitions|美国政府作品，注明机构与网址，保留任何第三方权利
+JD|美国海军天文台|dev|USjd.html|USNO Julian Date Converter，历制说明与例子|美国政府作品，注明机构与网址
+JDF|美国海军天文台|dev|USjdformula.html|USNO Converting Between Julian Dates and Gregorian Calendar Dates|美国政府作品，注明机构与网址
+GLO|美国海军天文台|dev|USgloss.html|USNO Glossary of the Astronomical Almanac|政府网页，词条和示例重新编写
+GM|美国海军天文台|dev|USsidereal.html|USNO Approximate Sidereal Time|美国政府作品，注明机构与网址
+ALT|美国海军天文台|dev|USgs.html|USNO Computing Altitude and Azimuth from Greenwich Apparent Sidereal Time|美国政府作品，注明机构与网址
+EQ|美国海军天文台|dev|USequinox.html|USNO Equinoxes|美国政府作品，注明机构与网址
+ET|美国海军天文台|dev|UStime.html|USNO The Equation of Time|美国政府作品，注明机构与网址
+MP|美国海军天文台|dev|USmoon.html|USNO Phases of the Moon|美国政府作品，注明机构与网址
+LS|美国海军天文台|dev|USleaps.dat|USNO Earth Orientation Department, tai-utc.dat|美国政府数值表，注明机构与网址
+N1|美国国家标准与技术研究院|test|NISTleap.html|NIST Leap second and UT1-UTC information|美国政府网页，注明机构与网址
+N2|美国国家标准与技术研究院|test|NISTfaq.html|NIST Leap Seconds FAQs|美国政府网页，注明机构与网址
+N3|美国国家标准与技术研究院|test|NISTutc.html|NIST How is UTC(NIST) related to UTC, TAI, GMT, GPS time and Zulu time?|美国政府网页，注明机构与网址
+ECL|NASA 食典|holdout|eclipse_types.html|NASA GSFC Fred Espenak, Glossary of Solar Eclipse Terms|仅使用事实与术语。附作者与网页，不复制图文
+SAR|NASA 食典|holdout|eclipse_cycle.html|NASA GSFC Five Millennium Canon, Periodicity of Solar Eclipses|仅使用事实与公式。附作者与网页，不复制图文
+DTT|NASA 食典|holdout|eclipseTT.html|NASA GSFC Fred Espenak, Delta T|仅使用时标定义及数值。附作者与网页
+DTP|NASA 食典|holdout|eclipse_poly.html|NASA GSFC Espenak and Meeus, Polynomial Expressions for Delta T|仅使用分段公式。附作者与网页
+LUN|NASA 食典|holdout|lunar_shadow.html|NASA GSFC Five Millennium Catalog, Earth's Shadows and the Danjon Enlargement|仅使用事实与公式。附作者与网页
+IAU|国际天文学联合会|holdout|IAU2015B3.pdf|IAU 2015 Resolution B3, Recommended Nominal Conversion Constants for Selected Solar and Planetary Properties|决议原文链接，使用常数事实和自行撰写的说明
+IOAA|国际天文与天体物理奥赛|holdout|ioaa-book.pdf|IOAA official problem book，第一章 Positional Astronomy and Time|只作命题范围与数理关系核验，不复制、翻译整题或另发原书
+SO|IAU SOFA|holdout|sofa2023.zip|IAU SOFA ANSI C 第十九版，2023-10-11。sofa/20231011/c/src/t_sofa_c.c 内同名验证算例与配套函数说明|IAU SOFA Software Licence。使用独立改写的题面与校准数值，未复制实现，取回按官网许可
+ST|IAU SOFA|holdout|sofatime.pdf|SOFA Time Scale and Calendar Tools，C 文档 1.63，2023-05-31|原文仅作查阅，记录版本及页码
+SP|IAU SOFA|holdout|sofapn.pdf|SOFA Earth Attitude，C 文档 1.7，2023-05-31|原文仅作查阅，记录版本及页码
+SA|IAU SOFA|holdout|sofaastro.pdf|SOFA Astrometry Tools，C 文档，2023 年版|原文仅作查阅，记录版本及页码
+IERS|IERS 地球定向|test|iers5.pdf|IERS Conventions (2010)，第 5 章，2012-08-10 勘订|IERS 资料仅供查阅，引用节号、公式和数值
+HK33|香港天文台|test|hko_cal2033.pdf|香港天文台，2033 年公历与农历日期对照表|政府网页版权，原表取回核验
+HK34|香港天文台|test|hko_cal2034.pdf|香港天文台，2034 年公历与农历日期对照表|政府网页版权，原表取回核验
+PMQ|中国科学院紫金山天文台|test|PMOqa.html|中国科学院紫金山天文台《历书科普问题解答》|原网页版权，题面独立撰写，按问题序号核对
+PMT|中国科学院紫金山天文台|test|PMOterms.html|中国科学院紫金山天文台《历书基本术语简介》|原网页版权，按词条核对
+JPU|日本国立天文台|test|JPunequal.html|日本国立天文台暦計算室《時刻／定時法と不定時法》|原网站版权，按小节核对
+JPS|日本国立天文台|test|JPsetsu.html|日本国立天文台暦計算室《季節／二十四節気の定め方》|原网站版权，按小节核对
+JPD|日本国立天文台|test|JPdst.html|日本国立天文台暦計算室《時刻／夏時刻》|原网站版权，按小节核对
+JPL|日本国立天文台|test|JPtermleap.html|日本国立天文台暦計算室《太陰太陽暦／定気法の影響》|原网站版权，按小节核对
+JPH|日本国立天文台|test|JPpremodern.html|日本国立天文台暦計算室《太陰太陽暦／日本の暦日データベース》|原网站版权，按小节核对

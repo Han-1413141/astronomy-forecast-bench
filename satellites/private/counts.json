@@ -1,0 +1,59 @@
+{
+  "accepted_curves": 83,
+  "by_campaign": {
+    "campaign21": 25,
+    "j21": 8,
+    "j79": 23,
+    "sat09": 32,
+    "sat95": 65,
+    "u07": 36
+  },
+  "by_family": {
+    "Catani21": 3,
+    "PHEMU21": 16,
+    "PHEMU73-79": 2,
+    "PHESAT09": 12,
+    "PHESAT95": 15,
+    "PHEURA07": 12
+  },
+  "by_planet": {
+    "Jupiter": 21,
+    "Saturn": 27,
+    "Uranus": 12
+  },
+  "campaign21_unprocessed": 60,
+  "catani_table4": "66cfd0dda46a969499cfc2712d8ee711d7c11c1d0c0a1142363a96855afe9b4d",
+  "corroborating_curves": 23,
+  "curves_reviewed": 189,
+  "dates": 58,
+  "dates_min_max": [
+    "1973-08-30",
+    "2021-08-30"
+  ],
+  "groups": 60,
+  "multi_site_or_channel": 14,
+  "pre_event_controls_sha256": "ba47b3ed61138f05782248fdcee49e9b3a0ff45fefd96fc5ddbf3498a917f06e",
+  "questions": 60,
+  "reasons": {
+    "不足 30 个有效光度点": 8,
+    "原始采样范围未覆盖同站的登记时刻": 1,
+    "原表标识、质量标记或历日不合格": 2,
+    "原说明将 dat 标为低质量": 1,
+    "土卫表头的事件类型、日期或站名有歧义": 2,
+    "复合互食互掩，未分解为一场明确事件": 4,
+    "平移半分钟后极小值跳变": 6,
+    "未满足日没后且母行星在地平以上": 1,
+    "极小值不唯一或两侧缺有效分钟": 48,
+    "极小分钟相对两端的暗化未通过信噪筛选": 21,
+    "极小分钟距采样边缘不足 150 秒": 7,
+    "表头点数与实际内容不符": 3,
+    "采样范围没有覆盖论文表 4 的拟合中心": 2
+  },
+  "rejected": 106,
+  "site_papers_sha256": "058c79d63bdfb603ca5d6ed3be9254eed686dee48042a371d22be8da31325797",
+  "source_sha256": "0f6fc884bc28a81ef242f9e1fca0bb2a79f2e7039da4f2be5134555e172d0cf1",
+  "station_table_sha256": "1175bdfc0eeb5a89ae77cabebb8890307afaa02bdf49b4f356cb7f3ccfbd12c9",
+  "unique_pairs": 18,
+  "unique_station_positions": 39,
+  "version": "1.0.0"
+}

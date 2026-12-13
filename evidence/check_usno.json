@@ -1,0 +1,13 @@
+{
+  "events": 60,
+  "first_year": 2000,
+  "last_year": 2026,
+  "opportunities": 1140,
+  "stations": 19,
+  "status": {
+    "maximum_above": 158,
+    "maximum_at_or_below": 4,
+    "no_local_eclipse": 950,
+    "partial_only": 28
+  }
+}

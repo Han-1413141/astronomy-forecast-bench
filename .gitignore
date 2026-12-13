@@ -1,0 +1,8 @@
+.work/
+__pycache__/
+*.pyc
+incoming/
+*.writing
+*.part
+.env
+*.zip

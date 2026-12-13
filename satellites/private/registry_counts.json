@@ -1,0 +1,18 @@
+{
+  "archived": 1,
+  "assets": 231,
+  "by_family": {
+    "Catani": 1,
+    "Crossref": 5,
+    "IMCCE": 22,
+    "PriorEphemeris": 13,
+    "USNO": 1,
+    "campaign21": 25,
+    "j21": 8,
+    "j79": 23,
+    "sat09": 32,
+    "sat95": 65,
+    "u07": 36
+  },
+  "sha256": "0f6fc884bc28a81ef242f9e1fca0bb2a79f2e7039da4f2be5134555e172d0cf1"
+}

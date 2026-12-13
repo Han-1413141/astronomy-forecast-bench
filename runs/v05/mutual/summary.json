@@ -1,0 +1,790 @@
+{
+  "partitions": [
+    {
+      "family": "PHEMU85",
+      "split": "dev",
+      "strata": {
+        "fitted/eclipse": {
+          "abstained": 0,
+          "answered": 22,
+          "bias_seconds": 7.5,
+          "conditional_score": 1.0,
+          "coverage": 1.0,
+          "event_macro": 1.0,
+          "events": 22,
+          "hit_by_seconds": {
+            "1": 0.227273,
+            "10": 0.636364,
+            "120": 1.0,
+            "3": 0.227273,
+            "30": 0.909091,
+            "5": 0.363636,
+            "60": 0.954545
+          },
+          "invalid": 0,
+          "mae_seconds": 11.5,
+          "mean_score": 1.0,
+          "median_abs_seconds": 6.5,
+          "missing": 0,
+          "n": 22,
+          "net_utility": 1.0,
+          "p90_seconds": 24.0,
+          "strict_hits": 22,
+          "timed": 22
+        },
+        "fitted/occultation": {
+          "abstained": 0,
+          "answered": 22,
+          "bias_seconds": 3278.363636,
+          "conditional_score": 0.954545,
+          "coverage": 1.0,
+          "event_macro": 0.954545,
+          "events": 22,
+          "hit_by_seconds": {
+            "1": 0.0,
+            "10": 0.772727,
+            "120": 0.954545,
+            "3": 0.090909,
+            "30": 0.863636,
+            "5": 0.363636,
+            "60": 0.954545
+          },
+          "invalid": 0,
+          "mae_seconds": 3292.272727,
+          "mean_score": 0.954545,
+          "median_abs_seconds": 7.0,
+          "missing": 0,
+          "n": 22,
+          "net_utility": 0.909091,
+          "p90_seconds": 42.0,
+          "strict_hits": 21,
+          "timed": 22
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 44,
+        "bias_seconds": 1642.931818,
+        "conditional_score": 0.977273,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.931818,
+          1.0
+        ],
+        "event_macro": 0.977273,
+        "events": 44,
+        "hit_by_seconds": {
+          "1": 0.113636,
+          "10": 0.704545,
+          "120": 0.977273,
+          "3": 0.159091,
+          "30": 0.886364,
+          "5": 0.363636,
+          "60": 0.954545
+        },
+        "invalid": 0,
+        "mae_seconds": 1651.886364,
+        "mean_score": 0.977273,
+        "median_abs_seconds": 7.0,
+        "missing": 0,
+        "n": 44,
+        "net_utility": 0.954545,
+        "p90_seconds": 31.0,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": [
+              0.958333,
+              1.0
+            ],
+            "covered_items": 44,
+            "macro": 0.986111,
+            "max_rows_per_block": 3,
+            "n": 36
+          },
+          "month_block": {
+            "block_ci95": null,
+            "covered_items": 44,
+            "macro": 0.982143,
+            "max_rows_per_block": 12,
+            "n": 8
+          },
+          "pair_block": {
+            "block_ci95": null,
+            "covered_items": 44,
+            "macro": 0.958333,
+            "max_rows_per_block": 14,
+            "n": 6
+          },
+          "station_block": {
+            "block_ci95": [
+              0.875,
+              1.0
+            ],
+            "covered_items": 44,
+            "macro": 0.958333,
+            "max_rows_per_block": 11,
+            "n": 12
+          }
+        },
+        "strict_hits": 43,
+        "timed": 44
+      },
+      "track": "mutual"
+    },
+    {
+      "family": "PHEMU91",
+      "split": "dev",
+      "strata": {
+        "fitted/eclipse": {
+          "abstained": 0,
+          "answered": 47,
+          "bias_seconds": -681.93617,
+          "conditional_score": 0.978723,
+          "coverage": 1.0,
+          "event_macro": 0.978723,
+          "events": 47,
+          "hit_by_seconds": {
+            "1": 0.12766,
+            "10": 0.659574,
+            "120": 0.978723,
+            "3": 0.255319,
+            "30": 0.851064,
+            "5": 0.468085,
+            "60": 0.957447
+          },
+          "invalid": 0,
+          "mae_seconds": 691.680851,
+          "mean_score": 0.978723,
+          "median_abs_seconds": 6.0,
+          "missing": 0,
+          "n": 47,
+          "net_utility": 0.957447,
+          "p90_seconds": 44.0,
+          "strict_hits": 46,
+          "timed": 47
+        },
+        "fitted/occultation": {
+          "abstained": 0,
+          "answered": 24,
+          "bias_seconds": -3656.541667,
+          "conditional_score": 0.875,
+          "coverage": 1.0,
+          "event_macro": 0.875,
+          "events": 24,
+          "hit_by_seconds": {
+            "1": 0.0,
+            "10": 0.583333,
+            "120": 0.875,
+            "3": 0.125,
+            "30": 0.791667,
+            "5": 0.208333,
+            "60": 0.875
+          },
+          "invalid": 0,
+          "mae_seconds": 3685.625,
+          "mean_score": 0.875,
+          "median_abs_seconds": 9.0,
+          "missing": 0,
+          "n": 24,
+          "net_utility": 0.75,
+          "p90_seconds": 140.0,
+          "strict_hits": 21,
+          "timed": 24
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 71,
+        "bias_seconds": -1687.43662,
+        "conditional_score": 0.943662,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.887324,
+          0.985915
+        ],
+        "event_macro": 0.943662,
+        "events": 71,
+        "hit_by_seconds": {
+          "1": 0.084507,
+          "10": 0.633803,
+          "120": 0.943662,
+          "3": 0.211268,
+          "30": 0.830986,
+          "5": 0.380282,
+          "60": 0.929577
+        },
+        "invalid": 0,
+        "mae_seconds": 1703.71831,
+        "mean_score": 0.943662,
+        "median_abs_seconds": 7.0,
+        "missing": 0,
+        "n": 71,
+        "net_utility": 0.887324,
+        "p90_seconds": 44.0,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": [
+              0.915094,
+              1.0
+            ],
+            "covered_items": 71,
+            "macro": 0.962264,
+            "max_rows_per_block": 3,
+            "n": 53
+          },
+          "month_block": {
+            "block_ci95": null,
+            "covered_items": 71,
+            "macro": 0.97037,
+            "max_rows_per_block": 16,
+            "n": 9
+          },
+          "pair_block": {
+            "block_ci95": null,
+            "covered_items": 71,
+            "macro": 0.971088,
+            "max_rows_per_block": 49,
+            "n": 5
+          },
+          "station_block": {
+            "block_ci95": [
+              0.918155,
+              1.0
+            ],
+            "covered_items": 71,
+            "macro": 0.965774,
+            "max_rows_per_block": 8,
+            "n": 28
+          }
+        },
+        "strict_hits": 67,
+        "timed": 71
+      },
+      "track": "mutual"
+    },
+    {
+      "family": "PHEMU03",
+      "split": "test",
+      "strata": {
+        "fitted/eclipse": {
+          "abstained": 0,
+          "answered": 45,
+          "bias_seconds": -2063.444444,
+          "conditional_score": 0.911111,
+          "coverage": 1.0,
+          "event_macro": 0.911111,
+          "events": 45,
+          "hit_by_seconds": {
+            "1": 0.066667,
+            "10": 0.444444,
+            "120": 0.911111,
+            "3": 0.133333,
+            "30": 0.866667,
+            "5": 0.288889,
+            "60": 0.911111
+          },
+          "invalid": 0,
+          "mae_seconds": 3043.133333,
+          "mean_score": 0.911111,
+          "median_abs_seconds": 11.0,
+          "missing": 0,
+          "n": 45,
+          "net_utility": 0.822222,
+          "p90_seconds": 37.0,
+          "strict_hits": 41,
+          "timed": 45
+        },
+        "fitted/occultation": {
+          "abstained": 0,
+          "answered": 42,
+          "bias_seconds": -2530.761905,
+          "conditional_score": 0.904762,
+          "coverage": 1.0,
+          "event_macro": 0.904762,
+          "events": 42,
+          "hit_by_seconds": {
+            "1": 0.309524,
+            "10": 0.619048,
+            "120": 0.904762,
+            "3": 0.452381,
+            "30": 0.880952,
+            "5": 0.52381,
+            "60": 0.880952
+          },
+          "invalid": 0,
+          "mae_seconds": 2550.142857,
+          "mean_score": 0.904762,
+          "median_abs_seconds": 4.0,
+          "missing": 0,
+          "n": 42,
+          "net_utility": 0.809524,
+          "p90_seconds": 65.0,
+          "strict_hits": 38,
+          "timed": 42
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 87,
+        "bias_seconds": -2289.045977,
+        "conditional_score": 0.908046,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.83908,
+          0.965517
+        ],
+        "event_macro": 0.908046,
+        "events": 87,
+        "hit_by_seconds": {
+          "1": 0.183908,
+          "10": 0.528736,
+          "120": 0.908046,
+          "3": 0.287356,
+          "30": 0.873563,
+          "5": 0.402299,
+          "60": 0.896552
+        },
+        "invalid": 0,
+        "mae_seconds": 2805.137931,
+        "mean_score": 0.908046,
+        "median_abs_seconds": 9.0,
+        "missing": 0,
+        "n": 87,
+        "net_utility": 0.816092,
+        "p90_seconds": 65.0,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": [
+              0.817708,
+              0.958333
+            ],
+            "covered_items": 87,
+            "macro": 0.893229,
+            "max_rows_per_block": 4,
+            "n": 64
+          },
+          "month_block": {
+            "block_ci95": null,
+            "covered_items": 87,
+            "macro": 0.925994,
+            "max_rows_per_block": 18,
+            "n": 9
+          },
+          "pair_block": {
+            "block_ci95": null,
+            "covered_items": 87,
+            "macro": 0.893226,
+            "max_rows_per_block": 34,
+            "n": 6
+          },
+          "station_block": {
+            "block_ci95": [
+              0.780952,
+              0.97205
+            ],
+            "covered_items": 87,
+            "macro": 0.887716,
+            "max_rows_per_block": 14,
+            "n": 23
+          }
+        },
+        "strict_hits": 79,
+        "timed": 87
+      },
+      "track": "mutual"
+    },
+    {
+      "family": "PHEMU09",
+      "split": "test",
+      "strata": {
+        "sampled_minute/eclipse": {
+          "abstained": 0,
+          "answered": 54,
+          "bias_seconds": -687.907407,
+          "conditional_score": 0.925926,
+          "coverage": 1.0,
+          "event_macro": 0.925926,
+          "events": 54,
+          "hit_by_seconds": {
+            "1": 0.074074,
+            "10": 0.203704,
+            "120": 0.925926,
+            "3": 0.111111,
+            "30": 0.722222,
+            "5": 0.111111,
+            "60": 0.87037
+          },
+          "invalid": 0,
+          "mae_seconds": 2788.462963,
+          "mean_score": 0.925926,
+          "median_abs_seconds": 19.0,
+          "missing": 0,
+          "n": 54,
+          "net_utility": 0.851852,
+          "p90_seconds": 77.0,
+          "strict_hits": 50,
+          "timed": 54
+        },
+        "sampled_minute/occultation": {
+          "abstained": 0,
+          "answered": 73,
+          "bias_seconds": -822.041096,
+          "conditional_score": 0.958904,
+          "coverage": 1.0,
+          "event_macro": 0.958904,
+          "events": 73,
+          "hit_by_seconds": {
+            "1": 0.054795,
+            "10": 0.369863,
+            "120": 0.958904,
+            "3": 0.164384,
+            "30": 0.821918,
+            "5": 0.246575,
+            "60": 0.931507
+          },
+          "invalid": 0,
+          "mae_seconds": 1638.671233,
+          "mean_score": 0.958904,
+          "median_abs_seconds": 14.0,
+          "missing": 0,
+          "n": 73,
+          "net_utility": 0.917808,
+          "p90_seconds": 35.0,
+          "strict_hits": 70,
+          "timed": 73
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 127,
+        "bias_seconds": -765.007874,
+        "conditional_score": 0.944882,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.905512,
+          0.984252
+        ],
+        "event_macro": 0.944882,
+        "events": 127,
+        "hit_by_seconds": {
+          "1": 0.062992,
+          "10": 0.299213,
+          "120": 0.944882,
+          "3": 0.141732,
+          "30": 0.779528,
+          "5": 0.188976,
+          "60": 0.905512
+        },
+        "invalid": 0,
+        "mae_seconds": 2127.559055,
+        "mean_score": 0.944882,
+        "median_abs_seconds": 16.0,
+        "missing": 0,
+        "n": 127,
+        "net_utility": 0.889764,
+        "p90_seconds": 60.0,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": [
+              0.883838,
+              0.979798
+            ],
+            "covered_items": 127,
+            "macro": 0.939394,
+            "max_rows_per_block": 3,
+            "n": 99
+          },
+          "month_block": {
+            "block_ci95": null,
+            "covered_items": 127,
+            "macro": 0.96351,
+            "max_rows_per_block": 29,
+            "n": 9
+          },
+          "pair_block": {
+            "block_ci95": null,
+            "covered_items": 127,
+            "macro": 0.963564,
+            "max_rows_per_block": 77,
+            "n": 6
+          },
+          "station_block": {
+            "block_ci95": [
+              0.846028,
+              0.99024
+            ],
+            "covered_items": 127,
+            "macro": 0.92902,
+            "max_rows_per_block": 24,
+            "n": 37
+          }
+        },
+        "strict_hits": 120,
+        "timed": 127
+      },
+      "track": "mutual"
+    },
+    {
+      "family": "PHEMU15",
+      "split": "test",
+      "strata": {
+        "sampled_minute/eclipse": {
+          "abstained": 0,
+          "answered": 83,
+          "bias_seconds": 372.26506,
+          "conditional_score": 0.975904,
+          "coverage": 1.0,
+          "event_macro": 0.975904,
+          "events": 83,
+          "hit_by_seconds": {
+            "1": 0.0,
+            "10": 0.337349,
+            "120": 0.975904,
+            "3": 0.096386,
+            "30": 0.843373,
+            "5": 0.192771,
+            "60": 0.963855
+          },
+          "invalid": 0,
+          "mae_seconds": 393.060241,
+          "mean_score": 0.975904,
+          "median_abs_seconds": 15.0,
+          "missing": 0,
+          "n": 83,
+          "net_utility": 0.951807,
+          "p90_seconds": 33.0,
+          "strict_hits": 81,
+          "timed": 83
+        },
+        "sampled_minute/occultation": {
+          "abstained": 0,
+          "answered": 79,
+          "bias_seconds": 905.797468,
+          "conditional_score": 0.962025,
+          "coverage": 1.0,
+          "event_macro": 0.962025,
+          "events": 79,
+          "hit_by_seconds": {
+            "1": 0.025316,
+            "10": 0.303797,
+            "120": 0.962025,
+            "3": 0.063291,
+            "30": 0.810127,
+            "5": 0.101266,
+            "60": 0.924051
+          },
+          "invalid": 0,
+          "mae_seconds": 929.240506,
+          "mean_score": 0.962025,
+          "median_abs_seconds": 18.0,
+          "missing": 0,
+          "n": 79,
+          "net_utility": 0.924051,
+          "p90_seconds": 45.0,
+          "strict_hits": 76,
+          "timed": 79
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 162,
+        "bias_seconds": 632.444444,
+        "conditional_score": 0.969136,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.938272,
+          0.993827
+        ],
+        "event_macro": 0.969136,
+        "events": 162,
+        "hit_by_seconds": {
+          "1": 0.012346,
+          "10": 0.320988,
+          "120": 0.969136,
+          "3": 0.080247,
+          "30": 0.82716,
+          "5": 0.148148,
+          "60": 0.944444
+        },
+        "invalid": 0,
+        "mae_seconds": 654.530864,
+        "mean_score": 0.969136,
+        "median_abs_seconds": 16.0,
+        "missing": 0,
+        "n": 162,
+        "net_utility": 0.938272,
+        "p90_seconds": 36.0,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": [
+              0.929612,
+              0.997573
+            ],
+            "covered_items": 162,
+            "macro": 0.968447,
+            "max_rows_per_block": 4,
+            "n": 103
+          },
+          "month_block": {
+            "block_ci95": null,
+            "covered_items": 162,
+            "macro": 0.961607,
+            "max_rows_per_block": 42,
+            "n": 8
+          },
+          "pair_block": {
+            "block_ci95": null,
+            "covered_items": 162,
+            "macro": 0.93955,
+            "max_rows_per_block": 71,
+            "n": 6
+          },
+          "station_block": {
+            "block_ci95": [
+              0.911132,
+              0.995745
+            ],
+            "covered_items": 162,
+            "macro": 0.962905,
+            "max_rows_per_block": 23,
+            "n": 47
+          }
+        },
+        "strict_hits": 157,
+        "timed": 162
+      },
+      "track": "mutual"
+    },
+    {
+      "family": "PHEMU97",
+      "split": "test",
+      "strata": {
+        "fitted/eclipse": {
+          "abstained": 0,
+          "answered": 36,
+          "bias_seconds": -861.722222,
+          "conditional_score": 0.888889,
+          "coverage": 1.0,
+          "event_macro": 0.888889,
+          "events": 36,
+          "hit_by_seconds": {
+            "1": 0.194444,
+            "10": 0.472222,
+            "120": 0.888889,
+            "3": 0.277778,
+            "30": 0.722222,
+            "5": 0.305556,
+            "60": 0.861111
+          },
+          "invalid": 0,
+          "mae_seconds": 3771.055556,
+          "mean_score": 0.888889,
+          "median_abs_seconds": 11.5,
+          "missing": 0,
+          "n": 36,
+          "net_utility": 0.777778,
+          "p90_seconds": 25265.0,
+          "strict_hits": 32,
+          "timed": 36
+        },
+        "fitted/occultation": {
+          "abstained": 0,
+          "answered": 33,
+          "bias_seconds": -1113.909091,
+          "conditional_score": 0.878788,
+          "coverage": 1.0,
+          "event_macro": 0.878788,
+          "events": 33,
+          "hit_by_seconds": {
+            "1": 0.151515,
+            "10": 0.515152,
+            "120": 0.878788,
+            "3": 0.30303,
+            "30": 0.727273,
+            "5": 0.424242,
+            "60": 0.818182
+          },
+          "invalid": 0,
+          "mae_seconds": 4509.060606,
+          "mean_score": 0.878788,
+          "median_abs_seconds": 10.0,
+          "missing": 0,
+          "n": 33,
+          "net_utility": 0.757576,
+          "p90_seconds": 123.0,
+          "strict_hits": 29,
+          "timed": 33
+        }
+      },
+      "summary": {
+        "abstained": 0,
+        "answered": 69,
+        "bias_seconds": -982.333333,
+        "conditional_score": 0.884058,
+        "coverage": 1.0,
+        "event_ci95": [
+          0.797101,
+          0.956522
+        ],
+        "event_macro": 0.884058,
+        "events": 69,
+        "hit_by_seconds": {
+          "1": 0.173913,
+          "10": 0.492754,
+          "120": 0.884058,
+          "3": 0.289855,
+          "30": 0.724638,
+          "5": 0.362319,
+          "60": 0.84058
+        },
+        "invalid": 0,
+        "mae_seconds": 4124.014493,
+        "mean_score": 0.884058,
+        "median_abs_seconds": 11.0,
+        "missing": 0,
+        "n": 69,
+        "net_utility": 0.768116,
+        "p90_seconds": 25265.0,
+        "sensitivity_by_group": {
+          "day_block": {
+            "block_ci95": [
+              0.812121,
+              0.963636
+            ],
+            "covered_items": 69,
+            "macro": 0.893939,
+            "max_rows_per_block": 3,
+            "n": 55
+          },
+          "month_block": {
+            "block_ci95": null,
+            "covered_items": 69,
+            "macro": 0.884813,
+            "max_rows_per_block": 17,
+            "n": 8
+          },
+          "pair_block": {
+            "block_ci95": null,
+            "covered_items": 69,
+            "macro": 0.898851,
+            "max_rows_per_block": 29,
+            "n": 6
+          },
+          "station_block": {
+            "block_ci95": [
+              0.911508,
+              0.986667
+            ],
+            "covered_items": 69,
+            "macro": 0.951508,
+            "max_rows_per_block": 9,
+            "n": 25
+          }
+        },
+        "strict_hits": 61,
+        "timed": 69
+      },
+      "track": "mutual"
+    }
+  ]
+}

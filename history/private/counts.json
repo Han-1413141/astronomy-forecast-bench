@@ -1,0 +1,52 @@
+{
+  "families": [
+    {
+      "family": "AncientChina",
+      "groups": 1,
+      "n": 1,
+      "split": "history",
+      "station_opportunities": 1,
+      "station_totality": 1,
+      "track": "chronicle"
+    },
+    {
+      "family": "Byzantium",
+      "groups": 3,
+      "n": 3,
+      "split": "history",
+      "station_opportunities": 3,
+      "station_totality": 3,
+      "track": "chronicle"
+    },
+    {
+      "family": "HistoricalRotation",
+      "groups": 20,
+      "n": 20,
+      "split": "history",
+      "station_opportunities": 28,
+      "station_totality": 22,
+      "track": "chronicle"
+    },
+    {
+      "family": "Japan",
+      "groups": 1,
+      "n": 1,
+      "split": "history",
+      "station_opportunities": 1,
+      "station_totality": 1,
+      "track": "chronicle"
+    },
+    {
+      "family": "Ming",
+      "groups": 4,
+      "n": 4,
+      "split": "history",
+      "station_opportunities": 6,
+      "station_totality": 5,
+      "track": "chronicle"
+    }
+  ],
+  "groups": 29,
+  "questions": 29,
+  "version": "0.6.0"
+}
