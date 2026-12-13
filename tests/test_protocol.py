@@ -1,5 +1,4 @@
 """虚构的极小测试夹具。所有数据都只在内存或项目内临时目录出现。"""
-import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -7,6 +6,7 @@ from unittest.mock import patch
 
 from astrobench import archive, forms, score, strict
 from astrobench.files import WORK, jsonl, read, records
+from knowledge import compile_bank
 from knowledge.score import grade
 
 
@@ -110,18 +110,23 @@ class StrictProtocol(unittest.TestCase):
         p=self.root/"p"
         a=self.root/"a"
         jsonl(a,[])
-        for rows in [[],[{"id":"fake","task":"mutual"}],
-                     [{"id":"fake","task":"eclipse"},{"id":"other","task":"chronicle"}]]:
-            jsonl(p,rows)
-            with self.assertRaises(strict.FormatError):
-                score.evaluate(p,a,self.root)
+        private = self.root/"private"
+        jsonl(private/"keys.jsonl",[dummy("crescent",{"seen":False})])
+        cases = [([], "空卷"), ([{"id":"fake","task":"mutual"}], "未登记的题面 ID fake"),
+                 ([{"id":"fake","task":"eclipse"},{"id":"other","task":"chronicle"}], "各卷必须独立评分")]
+        with patch.object(score, "PRIVATE", private):
+            for prompts, message in cases:
+                jsonl(p,prompts)
+                with self.subTest(message=message), self.assertRaisesRegex(strict.FormatError, message):
+                    score.evaluate(p,a,self.root)
 
     def test_order(self):
         items=[{"id":str(i)} for i in range(30)]
         self.assertEqual(forms.order(items,4),forms.order(reversed(items),4))
         self.assertNotEqual(forms.order(items,4),forms.order(items,5))
 
-    def test_attempt_and_retry(self):
+    @patch.object(archive,"grading_identity",return_value={"version":"fixture"})
+    def test_attempt_and_retry(self,_):
         prompts=self.root/"q.jsonl"
         answers=self.root/"a.jsonl"
         log=self.root/"tools"
@@ -151,7 +156,8 @@ class StrictProtocol(unittest.TestCase):
         (first/"extra").write_bytes(b"x")
         self.assertRaises(ValueError,archive.verify_attempt,first)
 
-    def test_failed_attempt(self):
+    @patch.object(archive,"grading_identity",return_value={"version":"fixture"})
+    def test_failed_attempt(self,_):
         p=self.root/"q"
         a=self.root/"a"
         d=self.root/"failed"
@@ -161,3 +167,77 @@ class StrictProtocol(unittest.TestCase):
             archive.ingest(d,p,a,"observations",score.evaluate)
         self.assertEqual((d/"answers.jsonl").read_bytes(),a.read_bytes())
         self.assertEqual(archive.verify_attempt(d)["status"],"failed")
+
+    def test_build_requires_complete_facts(self):
+        facts = self.root/"evidence"/"facts"
+        reference, history = self.root/"reference", self.root/"history"
+        originals = {}
+        for suite in (self.root, reference, history):
+            for name in ("blind/questions.jsonl", "private/keys.jsonl", "private/counts.json"):
+                path = suite/name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                originals[path] = name.encode()
+                path.write_bytes(originals[path])
+
+        with patch.multiple(forms, ROOT=self.root, FACTS=facts, PRIVATE=self.root/"private",
+                            PUBLIC=self.root/"blind", REFERENCE=reference, HISTORY=history):
+            def check_failure(message):
+                with self.assertRaisesRegex(ValueError, message + ".*完整研究包"):
+                    forms.build()
+                for path, original in originals.items():
+                    self.assertEqual(path.read_bytes(), original, str(path))
+
+            check_failure("evidence/facts 缺少")
+            jsonl(facts/"chronicle.jsonl", [dict(jdn=1, date="fixture", calendar="Gregorian",
+                  source="fixture", group="g", stratum="s", stations=[])])
+            check_failure("缺少.*historical.jsonl")
+            for name in forms.FACT_SOURCES.keys() - {"chronicle"}:
+                jsonl(facts/(name + ".jsonl"), [])
+            check_failure("chronicle.jsonl 应有 29 条记录，实际 1 条")
+
+            # 用小题量走完三卷的写出过程。
+            jsonl(facts/"eclipse.jsonl", [dict(date="2001-01-01", source="fixture", group="g", stations=[])])
+            jsonl(facts/"historical.jsonl", [dict(date="2001-01-02", lat=0, lon=0, session="morning",
+                  target="eye", source="fixture", group="g", observed=False)])
+            counts = {name: (make, int(name in ("chronicle", "eclipse", "historical")))
+                      for name, (make, _) in forms.FACT_SOURCES.items()}
+            with patch.object(forms, "FACT_SOURCES", counts):
+                stats = forms.build()
+            for suite, folder in (("observations", self.root), ("ephemeris", reference), ("history", history)):
+                self.assertEqual(stats[suite]["questions"], 1)
+                self.assertEqual(read(folder/"private/counts.json"), stats[suite])
+                question, = records(folder/"blind/questions.jsonl")
+                key, = records(folder/"private/keys.jsonl")
+                self.assertEqual(question["id"], key["id"])
+                self.assertEqual(forms.suite_for(question), suite)
+
+    def test_knowledge_build_requires_bank(self):
+        bank = self.root/"bank"
+        questions, keys = self.root/"questions.jsonl", self.root/"keys.jsonl"
+        outputs = (questions, keys, self.root/"sources.json", self.root/"counts.json")
+        for path in outputs:
+            path.write_bytes(b"original")
+        with patch.multiple(compile_bank, VAULT=self.root, BANK=bank, ITEMS=keys, QUESTIONS=questions), \
+                patch.object(compile_bank, "source_catalog", return_value={"src": {}}):
+            for count in (0, 1):
+                if count:
+                    bank.mkdir()
+                    (bank/"fixture.psv").write_text("q|理解|基础|src|p1|T|题干|答案|依据\n", encoding="utf-8")
+                with self.subTest(count=count), self.assertRaisesRegex(ValueError, f"实际 {count} 题.*完整研究包"):
+                    compile_bank.build()
+                for path in outputs:
+                    self.assertEqual(path.read_bytes(), b"original", str(path))
+
+    def test_knowledge_export_gzip(self):
+        keys, questions = self.root/"keys.jsonl", self.root/"questions.jsonl"
+        prompts = [{"id": name} for name in ("q1", "q2", "q3")]
+        jsonl(questions, prompts)
+        jsonl(keys, [dict(id=q["id"], split=s) for q, s in zip(prompts, ("dev", "test", "dev"))])
+        plain, packed = self.root/"paper.jsonl", self.root/"paper.jsonl.gz"
+        with patch.multiple(compile_bank, ITEMS=keys, QUESTIONS=questions):
+            self.assertEqual(compile_bank.export(plain, 5, "dev"), 2)
+            self.assertEqual(compile_bank.export(packed, 5, "dev"), 2)
+            self.assertCountEqual(records(plain), [prompts[0], prompts[2]])
+            self.assertEqual(list(records(packed)), list(records(plain)))
+            with self.assertRaises(FileExistsError):
+                compile_bank.export(packed, 6)

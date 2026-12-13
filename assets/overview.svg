@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="260" viewBox="0 0 1080 260" role="img" aria-labelledby="title desc">
+<title id="title">观测预报题量与分区</title>
+<desc id="desc">11,132 道观测预报题。8,005 个事件或对象组。开发 2,004、测试 3,616、来源留出 5,512。</desc>
+<rect x="0" y="0" width="1080" height="260" fill="#142b3b" rx="14" opacity="1"/>
+<defs><pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="15" cy="14" r=".8" fill="#bad2cc" opacity=".14"/></pattern></defs>
+<rect x="450" y="0" width="630" height="260" fill="url(#dots)" rx="12" opacity="1"/>
+<rect x="42" y="34" width="22" height="4" fill="#f3c27c" rx="0" opacity="1"/>
+<text x="79" y="42" fill="#f3c27c" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" text-anchor="start" letter-spacing="2.1">ASTRONOMY FORECAST</text>
+<text x="42" y="113" fill="#fff9eb" font-family="Georgia, Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="38" font-weight="600" text-anchor="start" letter-spacing="0">11,132 道观测预报题</text>
+<text x="43" y="158" fill="#bad2cc" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">8,005 个事件或对象组</text>
+<line x1="43" y1="196" x2="412" y2="196" stroke="#47696b" stroke-width="1" opacity="1"/>
+<text x="43" y="231" fill="#80d6be" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="600" text-anchor="start" letter-spacing="2.5">FIVE ARTS BENCH</text>
+<text x="410" y="231" fill="#f3c27c" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="600" text-anchor="end" letter-spacing="1.2">历算   /   09</text>
+<circle cx="629" cy="130" r="75" stroke="#47696b" fill="none" stroke-width="1" opacity="1"/>
+<circle cx="629" cy="130" r="102" stroke="#47696b" fill="none" stroke-width="1" opacity="1"/>
+<circle cx="629" cy="130" r="108" stroke="#47696b" fill="none" stroke-width="1" opacity="1"/>
+<line x1="629.0" y1="36.0" x2="629.0" y2="32.0" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="637.19" y1="36.36" x2="637.54" y2="32.37" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="645.32" y1="37.43" x2="646.02" y2="33.49" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="653.33" y1="39.2" x2="654.36" y2="35.34" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="661.15" y1="41.67" x2="662.52" y2="37.91" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="668.73" y1="44.81" x2="670.42" y2="41.18" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="676.0" y1="48.59" x2="678.0" y2="45.13" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="682.92" y1="53.0" x2="685.21" y2="49.72" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="689.42" y1="57.99" x2="691.99" y2="54.93" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="695.47" y1="63.53" x2="698.3" y2="60.7" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="701.01" y1="69.58" x2="704.07" y2="67.01" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="706.0" y1="76.08" x2="709.28" y2="73.79" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="710.41" y1="83.0" x2="713.87" y2="81.0" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="714.19" y1="90.27" x2="717.82" y2="88.58" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="717.33" y1="97.85" x2="721.09" y2="96.48" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="719.8" y1="105.67" x2="723.66" y2="104.64" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="721.57" y1="113.68" x2="725.51" y2="112.98" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="722.64" y1="121.81" x2="726.63" y2="121.46" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="723.0" y1="130.0" x2="727.0" y2="130.0" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="722.64" y1="138.19" x2="726.63" y2="138.54" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="721.57" y1="146.32" x2="725.51" y2="147.02" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="719.8" y1="154.33" x2="723.66" y2="155.36" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="717.33" y1="162.15" x2="721.09" y2="163.52" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="714.19" y1="169.73" x2="717.82" y2="171.42" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="710.41" y1="177.0" x2="713.87" y2="179.0" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="706.0" y1="183.92" x2="709.28" y2="186.21" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="701.01" y1="190.42" x2="704.07" y2="192.99" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="695.47" y1="196.47" x2="698.3" y2="199.3" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="689.42" y1="202.01" x2="691.99" y2="205.07" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="682.92" y1="207.0" x2="685.21" y2="210.28" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="676.0" y1="211.41" x2="678.0" y2="214.87" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="668.73" y1="215.19" x2="670.42" y2="218.82" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="661.15" y1="218.33" x2="662.52" y2="222.09" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="653.33" y1="220.8" x2="654.36" y2="224.66" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="645.32" y1="222.57" x2="646.02" y2="226.51" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="637.19" y1="223.64" x2="637.54" y2="227.63" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="629.0" y1="224.0" x2="629.0" y2="228.0" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="620.81" y1="223.64" x2="620.46" y2="227.63" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="612.68" y1="222.57" x2="611.98" y2="226.51" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="604.67" y1="220.8" x2="603.64" y2="224.66" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="596.85" y1="218.33" x2="595.48" y2="222.09" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="589.27" y1="215.19" x2="587.58" y2="218.82" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="582.0" y1="211.41" x2="580.0" y2="214.87" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="575.08" y1="207.0" x2="572.79" y2="210.28" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="568.58" y1="202.01" x2="566.01" y2="205.07" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="562.53" y1="196.47" x2="559.7" y2="199.3" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="556.99" y1="190.42" x2="553.93" y2="192.99" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="552.0" y1="183.92" x2="548.72" y2="186.21" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="547.59" y1="177.0" x2="544.13" y2="179.0" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="543.81" y1="169.73" x2="540.18" y2="171.42" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="540.67" y1="162.15" x2="536.91" y2="163.52" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="538.2" y1="154.33" x2="534.34" y2="155.36" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="536.43" y1="146.32" x2="532.49" y2="147.02" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="535.36" y1="138.19" x2="531.37" y2="138.54" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="535.0" y1="130.0" x2="531.0" y2="130.0" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="535.36" y1="121.81" x2="531.37" y2="121.46" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="536.43" y1="113.68" x2="532.49" y2="112.98" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="538.2" y1="105.67" x2="534.34" y2="104.64" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="540.67" y1="97.85" x2="536.91" y2="96.48" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="543.81" y1="90.27" x2="540.18" y2="88.58" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="547.59" y1="83.0" x2="544.13" y2="81.0" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="552.0" y1="76.08" x2="548.72" y2="73.79" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="556.99" y1="69.58" x2="553.93" y2="67.01" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="562.53" y1="63.53" x2="559.7" y2="60.7" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="568.58" y1="57.99" x2="566.01" y2="54.93" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="575.08" y1="53.0" x2="572.79" y2="49.72" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="582.0" y1="48.59" x2="580.0" y2="45.13" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="589.27" y1="44.81" x2="587.58" y2="41.18" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="596.85" y1="41.67" x2="595.48" y2="37.91" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="604.67" y1="39.2" x2="603.64" y2="35.34" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="612.68" y1="37.43" x2="611.98" y2="33.49" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<line x1="620.81" y1="36.36" x2="620.46" y2="32.37" stroke="#bad2cc" stroke-width="1" opacity="1"/>
+<path d="M630.33 47.01 A83 83 0 0 1 703.53 93.47" fill="none" stroke="#80d6be" stroke-width="13"/>
+<rect x="795" y="69" width="14" height="14" fill="#80d6be" rx="3" opacity="1"/>
+<text x="827" y="83" fill="#fff9eb" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="start" letter-spacing="0">开发</text>
+<text x="1028" y="83" fill="#80d6be" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="end" letter-spacing="0">2,004</text>
+<path d="M704.66 95.88 A83 83 0 0 1 627.80 212.99" fill="none" stroke="#f3c27c" stroke-width="13"/>
+<rect x="795" y="119" width="14" height="14" fill="#f3c27c" rx="3" opacity="1"/>
+<text x="827" y="133" fill="#fff9eb" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="start" letter-spacing="0">测试</text>
+<text x="1028" y="133" fill="#f3c27c" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="end" letter-spacing="0">3,616</text>
+<path d="M625.14 212.91 A83 83 0 0 1 627.67 47.01" fill="none" stroke="#ff9677" stroke-width="13"/>
+<rect x="795" y="169" width="14" height="14" fill="#ff9677" rx="3" opacity="1"/>
+<text x="827" y="183" fill="#fff9eb" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="start" letter-spacing="0">来源留出</text>
+<text x="1028" y="183" fill="#ff9677" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="600" text-anchor="end" letter-spacing="0">5,512</text>
+<circle cx="629" cy="130" r="39" stroke="#fff9eb" fill="#fff9eb" stroke-width="1" opacity="1"/>
+<circle cx="643" cy="124" r="39" stroke="#142b3b" fill="#142b3b" stroke-width="1" opacity="1"/>
+<line x1="661" y1="152" x2="669" y2="152" stroke="#f3c27c" stroke-width="1" opacity="1"/>
+<line x1="665" y1="148" x2="665" y2="156" stroke="#f3c27c" stroke-width="1" opacity="1"/>
+<line x1="639" y1="92" x2="647" y2="92" stroke="#f3c27c" stroke-width="1" opacity="1"/>
+<line x1="643" y1="88" x2="643" y2="96" stroke="#f3c27c" stroke-width="1" opacity="1"/>
+<line x1="635" y1="116" x2="643" y2="116" stroke="#f3c27c" stroke-width="1" opacity="1"/>
+<line x1="639" y1="112" x2="639" y2="120" stroke="#f3c27c" stroke-width="1" opacity="1"/>
+</svg>

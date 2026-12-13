@@ -1,7 +1,9 @@
 """题面白名单与评分密钥分开生成。公开记录的 ID 不含来源、类别、时间顺序和答案。"""
 from collections import Counter, defaultdict
+from contextlib import ExitStack
 from datetime import timedelta, date
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from . import VERSION
 from .extensions import PARTITIONS
@@ -177,14 +179,28 @@ def eclipse(row):
                         evidence=row, codes=codes, stratum=str(d.year))
 
 
-def collect():
+# 0.6.0 各事实文件的入选记录数，每条记录生成一道题。
+FACT_SOURCES = {
+    "historical": (moon, 620), "icop": (moon, 2933),
+    "transit": (transit, 245), "tess": (transit, 155), "epw": (transit, 49),
+    "occultation": (occultation, 2745), "legacy": (occultation, 1312),
+    "mutual": (mutual, 270), "photometry": (mutual, 286),
+    "eclipse": (eclipse, 60), "chronicle": (chronicle, 29),
+}
+
+
+def collect(*, complete=False):
     seen = set()
     groups = {}
-    for path in sorted(FACTS.glob("*.jsonl")):
-        for row in records(path):
-            make = {"historical": moon, "icop": moon, "transit": transit, "tess": transit,
-                    "epw": transit, "eclipse": eclipse, "occultation": occultation, "legacy": occultation,
-                    "mutual":mutual, "photometry":mutual, "chronicle": chronicle}[path.stem]
+    paths = sorted(FACTS.glob("*.jsonl"))
+    if complete:
+        missing = sorted(set(FACT_SOURCES) - {p.stem for p in paths if p.is_file()})
+        if missing:
+            raise ValueError("evidence/facts 缺少 " + "、".join(name + ".jsonl" for name in missing))
+    for path in paths:
+        make, expected = FACT_SOURCES[path.stem]
+        count = 0
+        for count, row in enumerate(records(path), 1):
             question, key = make(row)
             if key["id"] in seen:
                 raise ValueError("观察机会重复 " + key["id"])
@@ -195,6 +211,8 @@ def collect():
                 raise ValueError("同一事件跨分卷 " + str(group))
             key["prompt_sha256"] = digest(compact(question))
             yield question, key
+        if complete and count != expected:
+            raise ValueError(f"{path.name} 应有 {expected} 条记录，实际 {count} 条")
 
 
 def export(out, seed, track=None, split=None):
@@ -229,22 +247,19 @@ def suite_for(q):
     return {"eclipse":"ephemeris", "chronicle":"history"}.get(q.get("task"), "observations")
 
 
-def build():
-    # 密钥逐条写出，仅在内存中保留紧凑题面用于排序。实测与计算参照分别落盘。
-    folders = {"observations": (PRIVATE, PUBLIC), "ephemeris": (REFERENCE/"private", REFERENCE/"blind"),
-               "history": (HISTORY/"private", HISTORY/"blind")}
+def _stage_build(staging, suites):
     questions = defaultdict(list)
     index = defaultdict(Counter)
     groups = defaultdict(set)
-    for secret, _ in folders.values():
-        secret.mkdir(parents=True, exist_ok=True)
-    with (PRIVATE/"keys.tmp").open("w", encoding="utf-8", newline="\n") as obs, \
-         (REFERENCE/"private"/"keys.tmp").open("w", encoding="utf-8", newline="\n") as ref, \
-         (HISTORY/"private"/"keys.tmp").open("w", encoding="utf-8", newline="\n") as hist:
-        for q, k in collect():
+    with ExitStack() as stack:
+        keys = {}
+        for suite in suites:
+            folder = staging / suite
+            folder.mkdir()
+            keys[suite] = stack.enter_context((folder/"keys.jsonl").open("w", encoding="utf-8", newline="\n"))
+        for q, k in collect(complete=True):
             suite = suite_for(q)
-            target = {"ephemeris":ref,"history":hist,"observations":obs}[suite]
-            target.write(compact(k) + "\n")
+            keys[suite].write(compact(k) + "\n")
             questions[suite].append((digest("7301|" + q["id"]), compact(q)))
             part = suite, k["track"], k["split"], k["family"]
             groups[part].add(k["group"])
@@ -259,7 +274,7 @@ def build():
                 tally["station_opportunities"] += len(k["codes"])
                 tally["station_totality"] += len(k["reference"]["total"])
     stats = {}
-    for suite, (secret, public) in folders.items():
+    for suite in suites:
         summaries = []
         distinct = set()
         for part in sorted(index):
@@ -271,11 +286,25 @@ def build():
             distinct.update((track, group) for group in groups[part])
         stats[suite] = dict(version=VERSION, questions=len(questions[suite]),
                             groups=len(distinct), families=summaries)
-        public.mkdir(parents=True, exist_ok=True)
-        with (public/"questions.tmp").open("w", encoding="utf-8", newline="\n") as out:
+        folder = staging / suite
+        with (folder/"questions.jsonl").open("w", encoding="utf-8", newline="\n") as out:
             for _, row in sorted(questions[suite]):
                 out.write(row + "\n")
-        (public/"questions.tmp").replace(public/"questions.jsonl")
-        (secret/"keys.tmp").replace(secret/"keys.jsonl")
-        put(secret/"counts.json", stats[suite])
+        put(folder/"counts.json", stats[suite])
+    return stats
+
+
+def build():
+    folders = {"observations": (PRIVATE, PUBLIC), "ephemeris": (REFERENCE/"private", REFERENCE/"blind"),
+               "history": (HISTORY/"private", HISTORY/"blind")}
+    with TemporaryDirectory(dir=ROOT) as tmp:
+        staging = Path(tmp)
+        try:
+            stats = _stage_build(staging, folders)
+        except (ValueError, KeyError, TypeError, FileNotFoundError) as exc:
+            raise ValueError(f"无法构建 {VERSION} 试卷：{exc}。请使用完整研究包。") from exc
+        for suite, (secret, public) in folders.items():
+            for folder, name in ((public, "questions.jsonl"), (secret, "keys.jsonl"), (secret, "counts.json")):
+                folder.mkdir(parents=True, exist_ok=True)
+                (staging/suite/name).replace(folder/name)
     return stats

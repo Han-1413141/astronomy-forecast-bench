@@ -16,15 +16,15 @@
 
 ## 预报和判分
 
-以 UTC 自然分钟为界，先合并同时刻测点，再取各分钟实测相对通量的中位数。取惟一最低的合格分钟，以该分钟第 30 秒为标准时刻。绝对误差不超过 120 秒计 1，否则计 0。每题只返回含 id、utc 的 JSON，可以明确弃答。详见[题面](blind/questions.jsonl.gz)和[逐题证据（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)。各来源分列，给出答题覆盖率、计时误差、按天和站点等分组的表现。弃答留在全卷分母，误差中位数只看有效回答。
+以 UTC 自然分钟为界，先合并同时刻测点，再取各分钟实测相对通量的中位数。取惟一最低的合格分钟，以该分钟第 30 秒为标准时刻。绝对误差不超过 120 秒计 1，否则计 0。每题只返回含 id、utc 的 JSON，可以明确弃答。详见[题面](blind/questions.jsonl.gz)和[逐题证据（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)。各来源分列，给出答题覆盖率、计时误差、按天和站点等分组的表现。弃答留在全卷分母，误差中位数只看有效回答。
 
-有效曲线至少 30 个不同采样时刻。每分钟至少 3 个不同测时，最低分钟及其两侧各两分钟均须合格。平移桶边界半分钟再分桶，极小相差至多一分钟。两肩各取前后 15% 的点，至少 4 点，归一化后，较暗一肩与极小的差至少 0.015，并达到合并两肩各自绝对偏差中位数的 2 × 1.4826 倍。极小距两端均至少 150 秒。只收太阳在地平下、母行星在地平上的记录。用已发表的测量解核对事件与采样区间，不用拟合列来替代光度值。此筛选偏向深、长、采样密集的事件。106 份未通过的原件见[排除表（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)。
+有效曲线至少 30 个不同采样时刻。每分钟至少 3 个不同测时，最低分钟及其两侧各两分钟均须合格。平移桶边界半分钟再分桶，极小相差至多一分钟。两肩各取前后 15% 的点，至少 4 点，归一化后，较暗一肩与极小的差至少 0.015，并达到合并两肩各自绝对偏差中位数的 2 × 1.4826 倍。极小距两端均至少 150 秒。只收太阳在地平下、母行星在地平上的记录。用已发表的测量解核对事件与采样区间，不用拟合列来替代光度值。此筛选偏向深、长、采样密集的事件。106 份未通过的原件见[排除表（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)。
 
 - 早期木卫按表头地点及 UT 时间。对进入评分的分钟观测以 UT 近似 UTC。单秒以内的时标差异在分桶边界仍可能产生影响。
 - 1995 年土卫取前三列时分秒和第四列差星等，按 10 的 −0.4 倍星等次幂转通量。三个站的 1995-07-22 3E2 文件从 23 时延续至 24 时，[同站实测解](https://ftp.imcce.fr/pub/NSDC/saturn/raw_data/phenomena/mutual/1995/astrom.htm)在 00:04 附近，故将 24 时归入表头当日。10 条合格记录的原坐标与论文站表相差超过 0.1°，保留原值，按站名及口径定位。
 - 2008–09 年土卫用第 1 列 MJD(TT) 减 TT−UTC，通量取第 3 列。[USNO 时标表](https://maia.usno.navy.mil/ser7/tai-utc.dat)给出 TAI−UTC，另加 32.184 秒。2008 年差 65.184 秒，2009 年差 66.184 秒。31 个正常文本中第 2 列有 30 个符合 UTC，YUN 一件符合 TT，逐点比对。原库标注的低质量 dat 不采。
-- 2007 年天卫和 2021 年国际木卫都取第一列 UTC 分钟和第二列实测光通量。天卫 8 月 14 日 TUG 的原时间没有覆盖[同站登记时刻](https://ftp.imcce.fr/pub/NSDC/uranus/raw_data/phenomena/mutual/2007/astrometric-positions.txt)，不移动采样点，同场另站单独审核。国际木卫核对[活动目录](https://nsdb.imcce.fr/obsphe/obsphe-en/Jmu/phemu21-astrom.htm)及[原刊表 2](https://academic.oup.com/view-large/374550301)。目录 85 件，25 件取得曲线。未提取的 60 件有 20 件属同场备用，22 件大于本轮 92 KiB 阈值，9 件有质量标记，8 件无唯一解，1 件缺唯一站址。[候选清单（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)中日期和代码即已覆盖的同场，不增加题数。
-- 巴西木卫用第 2 列 UTC 秒与第 3 列实测通量。逐点核对 JD 及[论文表 4](https://arxiv.org/pdf/2310.00807#page=6)。两份文件名写 8 月 8 日，JD 和论文均指向 9 日。另两条 4 月记录没有覆盖正式解，退出。站表见[逐行转录（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)与[出版物和查阅位置（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)。三篇 A&A 论文经 DOI 和可访问的转录交叉定位，未取得三个原刊 PDF 的本地副本。
+- 2007 年天卫和 2021 年国际木卫都取第一列 UTC 分钟和第二列实测光通量。天卫 8 月 14 日 TUG 的原时间没有覆盖[同站登记时刻](https://ftp.imcce.fr/pub/NSDC/uranus/raw_data/phenomena/mutual/2007/astrometric-positions.txt)，不移动采样点，同场另站单独审核。国际木卫核对[活动目录](https://nsdb.imcce.fr/obsphe/obsphe-en/Jmu/phemu21-astrom.htm)及[原刊表 2](https://academic.oup.com/view-large/374550301)。目录 85 件，25 件取得曲线。未提取的 60 件有 20 件属同场备用，22 件大于本轮 92 KiB 阈值，9 件有质量标记，8 件无唯一解，1 件缺唯一站址。[候选清单（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)中日期和代码即已覆盖的同场，不增加题数。
+- 巴西木卫用第 2 列 UTC 秒与第 3 列实测通量。逐点核对 JD 及[论文表 4](https://arxiv.org/pdf/2310.00807#page=6)。两份文件名写 8 月 8 日，JD 和论文均指向 9 日。另两条 4 月记录没有覆盖正式解，退出。站表见[逐行转录（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)与[出版物和查阅位置（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)。三篇 A&A 论文经 DOI 和可访问的转录交叉定位，未取得三个原刊 PDF 的本地副本。
 
 ## 程序比较
 

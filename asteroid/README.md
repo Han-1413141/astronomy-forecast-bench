@@ -4,7 +4,7 @@
 
 ## 规模与观察单位
 
-[盲卷](blind/questions.jsonl.gz) 和 [真值（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip) 均为 gzip 压缩的 UTF-8 JSONL。每行独立。时间范围为 1998-09-22 至 2018-12-30，1,862 颗不同小行星、1,862 个不同背景目标、1,406 个世界日。完整卷是单独来源留出。站次只用于分层诊断，不能当成 4,226 个独立事件。
+[盲卷](blind/questions.jsonl.gz) 和 [真值（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip) 均为 gzip 压缩的 UTF-8 JSONL。每行独立。时间范围为 1998-09-22 至 2018-12-30，1,862 颗不同小行星、1,862 个不同背景目标、1,406 个世界日。完整卷是单独来源留出。站次只用于分层诊断，不能当成 4,226 个独立事件。
 
 | 入题台站的结局 | 场次 |
 |---|---:|
@@ -16,13 +16,13 @@
 
 ## 什么算一次实际观测
 
-只取同一个世界日内有起止时刻、观测时长 30 至 7,200 秒、有 WGS84 水平基准、口径、方法和明确结果的报告。O+ 要求消失与复现均落在观测窗口内，二者之差与报告时长相差不超过 0.25 秒。O− 必须为实填的否定报告。无记录、O?、归属有疑问的注记、预报行 P+ 均不作阴性。完整逐场取舍在 [排除表（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)，站级筛选原因在 [统计](private/counts.json)。
+只取同一个世界日内有起止时刻、观测时长 30 至 7,200 秒、有 WGS84 水平基准、口径、方法和明确结果的报告。O+ 要求消失与复现均落在观测窗口内，二者之差与报告时长相差不超过 0.25 秒。O− 必须为实填的否定报告。无记录、O?、归属有疑问的注记、预报行 P+ 均不作阴性。完整逐场取舍在 [排除表（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)，站级筛选原因在 [统计](private/counts.json)。
 
 信息截止于机会前七天的 00:00 UT。题内站址、设备和计划观测日是由实到记录重建的条件，未声称这些排班单曾于七天前公开。报告人、观测起止、消失和复现时刻、天气、报告注释及所有预报线只供核对。实测问题是条件式回放，地点选择及天气会影响结局。Euraster 从 2019 年起只发布至少一个阳性报告的事件。该段排除。更早的短时全阴性事件也可能未刊，此处的阳性比例仅描述入选观测机会。
 
 ## 星历证据与争议
 
-[逐件目录](private/sources.jsonl.gz) 含 176 件，记录 URL、访问时间、SHA-256、许可及取回方法。每题的 event 指向年份文件、事件锚点和原始块散列。各站有原行序号及内容散列，orbit、star_ref 标明星表文件、物理行及原行散列。JPL 数值校核的 20 件原件见 [独立归档（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)，数据属性见 [SSD FAQ](https://ssd.jpl.nasa.gov/faq.html)。Euraster 报告、CDS 及 IRSA 表格留在本地供复核，按各来源许可引用。公开传播前应另核数据权限。
+[逐件目录](private/sources.jsonl.gz) 含 176 件，记录 URL、访问时间、SHA-256、许可及取回方法。每题的 event 指向年份文件、事件锚点和原始块散列。各站有原行序号及内容散列，orbit、star_ref 标明星表文件、物理行及原行散列。JPL 数值校核的 20 件原件见 [独立归档（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)，数据属性见 [SSD FAQ](https://ssd.jpl.nasa.gov/faq.html)。Euraster 报告、CDS 及 IRSA 表格留在本地供复核，按各来源许可引用。公开传播前应另核数据权限。
 
 - [Batrakov 与 Shor 的 I/245 编目说明](https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/I/245?format=html&tex=true) 的 Note (1) 指定 JD 2451000.5。实取表中 7,315 行的 Ep 字段显示 1998-06-02。使用说明规定的 1998-07-06，保留原字段。第 719 号特殊历元排除。10 个编号在两候选日期的 [JPL 平黄经差](../evidence/epoch_comparison.json) 支持该判定。轨道解的观测最迟到 1996 年。Note (6) 的 U 是轨道不确定性等级，0 为最高精度，缺值保留为空。
 - 背景星使用原版 [Hipparcos 和 Tycho](https://www.cosmos.esa.int/documents/532822/552851/vol1_all.pdf)、[Tycho-2](https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/I/259?format=html&tex=true) 或 [PPM 北表](https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/I/146?format=html&tex=true)。Tycho 第一版仅接受 [T49 说明](https://hipparcos-tools.cosmos.esa.int/pstex/sect2_02.pdf#page=20) 中已查无双星迹象的 Y。PPM 赤经自行由时间秒每年换成包含赤纬余弦的毫角秒每年。新旧星表以来源公布年代确定使用下限，实际采用日期保存在各题依据中。

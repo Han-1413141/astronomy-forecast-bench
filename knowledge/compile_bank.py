@@ -5,6 +5,7 @@ from datetime import datetime, timezone, timedelta
 import json
 import re
 from astrobench.files import ROOT, WORK, digest, compact, put, read, jsonl, file_hash, records
+from astrobench.packed import pack_rows
 from . import VERSION
 
 HERE = ROOT / "knowledge"
@@ -12,6 +13,7 @@ VAULT = HERE / "private"
 BANK = VAULT / "bank"
 QUESTIONS = HERE / "blind" / "questions.jsonl"
 ITEMS = VAULT / "keys.jsonl"
+EXPECTED_QUESTIONS = 151  # 1.1.0 手编题簿
 
 
 def source_catalog():
@@ -111,8 +113,15 @@ def assemble(row, source, rotation):
 
 
 def build():
-    sources = source_catalog()
-    data = read_bank(sources)
+    try:
+        sources = source_catalog()
+        if not sources:
+            raise ValueError("sources.psv 来源目录为空")
+        data = read_bank(sources)
+    except (FileNotFoundError, ValueError) as exc:
+        raise ValueError(f"无法读取知识卷资料：{exc}。请使用完整研究包。") from exc
+    if len(data) != EXPECTED_QUESTIONS:
+        raise ValueError(f"知识卷 {VERSION} 的题簿应有 {EXPECTED_QUESTIONS} 题，实际 {len(data)} 题。请使用完整研究包。")
     counters = Counter()
     keys, questions = [], []
     options = Counter()
@@ -128,7 +137,8 @@ def build():
             options[key["reference"]] += 1
         keys.append(key)
         questions.append(question)
-    assert len(set(k["id"] for k in keys))==len(keys)>0
+    if len({k["id"] for k in keys}) != len(keys):
+        raise ValueError("知识卷题号重复，请核对完整研究包中的题簿。")
     jsonl(QUESTIONS,sorted(questions,key=lambda x:digest("83211/"+x["id"])))
     jsonl(ITEMS,sorted(keys,key=lambda x:x["id"]))
     put(VAULT/"sources.json",sources)
@@ -142,9 +152,16 @@ def build():
 def export(path, seed, split=None):
     if path.exists():
         raise FileExistsError(path)
-    ids = {k["id"] for k in records(ITEMS) if not split or k["split"] == split}
-    pool = [q for q in records(QUESTIONS) if q["id"] in ids]
+    try:
+        ids = {k["id"] for k in records(ITEMS) if not split or k["split"] == split}
+        pool = [q for q in records(QUESTIONS) if q["id"] in ids]
+    except FileNotFoundError as exc:
+        raise FileNotFoundError(f"知识卷缺少 {exc.filename}，请使用完整研究包。") from exc
     if not pool:
-        raise ValueError("所选分卷为空")
-    jsonl(path,sorted(pool,key=lambda q:digest(str(seed)+"/"+q["id"])))
+        raise ValueError("所选分卷为空，请核对分卷并使用完整研究包。")
+    ordered = sorted(pool,key=lambda q:digest(str(seed)+"/"+q["id"]))
+    if path.suffix == ".gz":
+        pack_rows(path, ordered)
+    else:
+        jsonl(path, ordered)
     return len(pool)

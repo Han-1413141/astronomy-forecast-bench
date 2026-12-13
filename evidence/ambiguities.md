@@ -1,6 +1,6 @@
 # 争议、排除与互证
 
-原始报告与现代计算回答不同的问题。算法解释分歧时保留原始事实、原始时间制、原档定位和现代计算结果。评分依据不随程序能否命中改变。候选文件在 [candidates（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip) 内，含缺测、重复、同站异道、无法定位与不合质量要求的记录。它们不进入盲卷。
+原始报告与现代计算回答不同的问题。算法解释分歧时保留原始事实、原始时间制、原档定位和现代计算结果。评分依据不随程序能否命中改变。候选文件在 [candidates（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip) 内，含缺测、重复、同站异道、无法定位与不合质量要求的记录。它们不进入盲卷。
 
 ## 月牙
 
@@ -12,7 +12,7 @@
 
 - VI/132C 中的掠掩、双星、组分不明，以及接触类型与月缘运动方向冲突的记录单列。没有可靠的观测区间时，孤立的未掩记录不能变成有观测窗口的分类题。按物理对象及观测日各取一次，早期使用更新后的 XZ 号核身份，实际输入仍取当天以前已有的原星表。
 - Kepler 表 3 的中心时刻按标称时刻加 O−C 还原。另用表 2 周期与零点重新验证 245 个整数期次的对应。先验和后表时标不同，补偿只作用于早期历元。TESS 使用表 3 辅助核对整数期次，后验拟合周期不进入预报。EPW 从 2025 年 9 月快照的过滤标志、观测号、单次参数及独立测光表核时标和中央暗化。原网页的相对路径 formats 并非当前下载路径，按目标页面公开的 datasets 链接取回。原曲线时段与所列事件不对应的通道不入选。
-- PHEMU91 按原始活动日表和测光头日期、JD 定位，保留 CDS 比较字段。71 题中 34 题日期一致，31 题另表日期相差一天，6 题不能凭时刻和减光量唯一配对。报告按这三种情况细分。筛查异常站址时保留原坐标与修订来源。1991 站表转录见 [定位表（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)。原论文 [A&AS 124，1997，DOI 10.1051/aas:1997231](https://doi.org/10.1051/aas:1997231) 的站表位于第 402 页，取自可读全文。出版站 PDF 取回失败，已留 DOI 元数据，不将元数据哈希当作 PDF 原件哈希。
+- PHEMU91 按原始活动日表和测光头日期、JD 定位，保留 CDS 比较字段。71 题中 34 题日期一致，31 题另表日期相差一天，6 题不能凭时刻和减光量唯一配对。报告按这三种情况细分。筛查异常站址时保留原坐标与修订来源。1991 站表转录见 [定位表（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)。原论文 [A&AS 124，1997，DOI 10.1051/aas:1997231](https://doi.org/10.1051/aas:1997231) 的站表位于第 402 页，取自可读全文。出版站 PDF 取回失败，已留 DOI 元数据，不将元数据哈希当作 PDF 原件哈希。
 - PHEMU09、PHEMU15 用观测通量列的分钟中位数。模型列用于核实列序，轨道解和拟合最小值不充当该指标真值。曲线边缘、平移半分钟后最低点不稳定、两端未出现显著暗化、同次测时分散等原因见 [原始测光筛选](check_photometry.json)。
 - 同一对木卫即使给定一个 UTC 日和前后顺序，仍可能出现多次互掩或互食。0.5.0 首试和补测保留在 runs/v05。新增地平线条件以后，从全部 560 个几何轨迹检查出 4 个双解，再查原历表或独立测时。四组都从 0.6.0 起移入候选，涉及所有对应观测通道。太阳和木星高度只用于确定题面能否唯一定位，绝不作为实测时刻。详见 [复核数据](mutual_ambiguities.jsonl)。
 
@@ -36,4 +36,4 @@
 | 1239-06-03 | 托莱多 | 全食 | +0.3640 | 第二托莱多编年史判读 |
 | 1567-04-09 | 罗马 | 非全食 | −1.3287 | 观测者明确以此前的全遮作比较 |
 
-地球自转改正 ΔT、月缘地形、天体半径、地方坐标和文本判读都可能影响边界。历史日食观测本身也参与了 ΔT 的长期研究，回算与记录之间存在依赖。此处不给某一种原因分配归因比例。复核可查 [逐站几何](horizons_geometry.jsonl)、[查询参数](horizons_requests.jsonl)、[校勘原始记录表（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip) 和 [暂不采用的材料（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)。
+地球自转改正 ΔT、月缘地形、天体半径、地方坐标和文本判读都可能影响边界。历史日食观测本身也参与了 ΔT 的长期研究，回算与记录之间存在依赖。此处不给某一种原因分配归因比例。复核可查 [逐站几何](horizons_geometry.jsonl)、[查询参数](horizons_requests.jsonl)、[校勘原始记录表（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip) 和 [暂不采用的材料（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)。

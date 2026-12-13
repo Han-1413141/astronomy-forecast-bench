@@ -21,7 +21,7 @@ Conroy 的[方法第 2.3 节](https://arxiv.org/pdf/1306.0512#page=4)和[研究�
 - 以 [Kirk 等 2016](https://doi.org/10.3847/0004-6256/151/3/68) 后表复核多历元、主次食身份、周期倍数和反射变化。以 [Coughlin 等表 2](https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/147/119) 查混淆源。后期资料只用于证据核查和筛选。与已有 531 个凌星或食双星宿主按编号和位置对照，最小角距 58.12 角秒。新卷内 5 对 120 角秒以内近邻的周期不同，见 [统计](private/counts.json)。
 - 向前后取最近主食，中心测时不确定度各限 150 秒。相邻性的核对、边界和时标条件见[选择标准](../research/kepler_eb_protocol.md)。共核对 Conroy 2,170 行、Gies 1,103 行。仅保留能确认相邻主食的观测机会，不能把缺失观测作阴性。来源校核看过部分数据，不声称前瞻注册。
 - 原偏差出现 40 个 −1439.770 秒与 64 个 +1319.760 秒，恰在字段标明的极值。部分星连续多次完全相同。23 个系统因依赖这样的数值被单列，包含 7 个同时会因误差门槛被剔除的系统。KIC 9851944 两次与另一论文相差约 6.8 分钟，也碰到端点，按论文分歧单独排除。上述计数按首个排除理由去重。
-- [排除表（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)共 771 个系统。入选系统中 25 个有另一论文的同次高精度对照，共 50 次，对照相差中位数 0.634 分钟，最大 2.856 分钟。另从 [Kepler Mission Data](https://registry.opendata.aws/mast-kepler/) 取 15 个产品的 30 个局部字节片段。12 个入选系统在原通量与校正通量均显示下降。两个端点样本局部最低处分别偏离约 103、114 分钟。冲突星局部覆盖不足。29.4 分钟长曝光片段用于交叉检查，保留发表的拟合测时作为真值。
+- [排除表（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)共 771 个系统。入选系统中 25 个有另一论文的同次高精度对照，共 50 次，对照相差中位数 0.634 分钟，最大 2.856 分钟。另从 [Kepler Mission Data](https://registry.opendata.aws/mast-kepler/) 取 15 个产品的 30 个局部字节片段。12 个入选系统在原通量与校正通量均显示下降。两个端点样本局部最低处分别偏离约 103、114 分钟。冲突星局部覆盖不足。29.4 分钟长曝光片段用于交叉检查，保留发表的拟合测时作为真值。
 
 ## 实际程序结果
 
@@ -40,7 +40,7 @@ Conroy 的[方法第 2.3 节](https://arxiv.org/pdf/1306.0512#page=4)和[研究�
 
 ## 使用和复核
 
-在项目根执行。常规评分从 [盲题](blind/questions.jsonl.gz) 与 [私有答案（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip) 分别读入。按每行的说明返回一个带原 id 和数值 mid 的 JSON 对象，或只填 id 和 abstain=true。
+在项目根执行。常规评分从 [盲题](blind/questions.jsonl.gz) 与 [私有答案（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip) 分别读入。按每行的说明返回一个带原 id 和数值 mid 的 JSON 对象，或只填 id 和 abstain=true。
 
 ```powershell
 python bench.py export --track kepler_eb --split holdout --seed 411 --out blind/kepler_eb_411.jsonl.gz
@@ -50,4 +50,4 @@ python -m research.registry verify --suite kepler_eb
 python -m research.kepler_review
 ```
 
-[40 件原件的索引](private/sources.jsonl.gz)列出定位、访问时间及内容摘要。更多查阅的网上出版物见上文，查阅日为 2026-12-13。整篇 PDF 未下载，保留出版物版本和页码。缺件按 `python -m research.registry restore --suite kepler_eb` 取回。[片段索引（完整包）](https://github.com/Han-1413141/astro-calendar/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)单列字节范围、产品 ID、版本、访问时间、SHA-256 与许可。例 `python -m research.kepler_segments --restore-kic 9851944` 仅取相应缺件。可用 `python -m research.kepler_eb` 从星表、片段及既有卷宿主目录按冻结摘要重建。[复核结果](private/review.json)包含 1,026 个前后测时、独立窄窗查询、三个程序的 1,539 条轨迹及逐项灵敏度。
+[40 件原件的索引](private/sources.jsonl.gz)列出定位、访问时间及内容摘要。更多查阅的网上出版物见上文，查阅日为 2026-12-13。整篇 PDF 未下载，保留出版物版本和页码。缺件按 `python -m research.registry restore --suite kepler_eb` 取回。[片段索引（完整包）](https://github.com/Han-1413141/astronomy-forecast-bench/releases/download/v1.0.0/astro-calendar-v1.0.0-full.zip)单列字节范围、产品 ID、版本、访问时间、SHA-256 与许可。例 `python -m research.kepler_segments --restore-kic 9851944` 仅取相应缺件。可用 `python -m research.kepler_eb` 从星表、片段及既有卷宿主目录按冻结摘要重建。[复核结果](private/review.json)包含 1,026 个前后测时、独立窄窗查询、三个程序的 1,539 条轨迹及逐项灵敏度。
